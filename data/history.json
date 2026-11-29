@@ -1,7 +1,79 @@
 {
   "hours": 48,
-  "count": 379,
+  "count": 373,
   "items": [
+    {
+      "title": "Penapurreira consolida su despegue industrial",
+      "description": "Cerca de cuarenta millones de euros servirán para convertir el mayor polígono pontés en un eje fabril de automoción, minería y vehículos militares de Defensa",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/29/penapurreira-consolida-despegue-industrial/0003_202611F29C2991.htm",
+      "time": "2026-11-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Magia, música, espectáculos de teatro y títeres, y mucha luz, el cóctel de As Pontes para la Navidad",
+      "description": "Laura Decibreiro firma el cartel promocional de las fiestas, por iniciativa del Concello",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/as-pontes-de-garcia-rodriguez/2026/11/29/magia-musica-espectaculos-luz-coctel-concello-pontes-navidad/0003_202611F29C2996.htm",
+      "time": "2026-11-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El nacimiento de un titán llamado Megasa",
+      "description": "La historia de la gran metalúrgica de 1.300 trabajadores, contada por su propio fundador desde sus inicios en Narón",
+      "url": "https://www.lavozdegalicia.es/noticia/economia/2026/11/29/nacimiento-titan-llamado-megasa/0003_202611G29P28991.htm",
+      "time": "2026-11-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Más de 53.000 vecinos de Ferrol están llamados a las urnas en las elecciones generales",
+      "description": "Los 40 colegios abren hoy desde las 09.00 a las 20.00 horas",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/29/53000-vecinos-ferrol-llamados-urnas-elecciones-generales/0003_202611F29C4_COPY993.htm",
+      "time": "2026-11-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Una ola solidaria inunda Ferrolterra por Navidad: «Un euro es un mundo»",
+      "description": "Entidades como el Centro de Recursos Solidarios de Narón o Manos Unidas inician sus campañas, con rastrillos y recogidas de abrigo, alimentación y juguetes",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/11/29/ola-solidaria-inunda-ferrolterra-navidad-euro-mundo/0003_202611F29C1991.htm",
+      "time": "2026-11-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Juguetería Din y Don: «Lo hemos intentado todo y más, pero muy a nuestro pesar vamos a cerrar»",
+      "description": "El histórico negocio de Narón sucumbe a internet y a las grandes cadenas y se despedirá después de las fiestas de Navidad",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/11/29/hemos-intentado-pesar-vamos-cerrar/0003_202611F29C12993.htm",
+      "time": "2026-11-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Los 40 años de O Mesón, pionero del marraxo en Cedeira: «Lo mejor es la gente que te dice: 'qué rico' y vuelve»",
+      "description": "Luisa y su madre, María Luisa Suárez, tomaron las riendas del negocio en 2002, tras fallecer su padre, José Manuel Carvajal",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cedeira/2026/11/29/40-anos-meson-cedeira-mejor-gente-dice-rico-vuelve/0003_202611F29C5991.htm",
+      "time": "2026-11-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "De visita en Exponav: la estructura en los buques",
+      "description": "La importancia de la resistencia longitudinal",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/11/29/estructura-buques/0003_202611F29C10992.htm",
+      "time": "2026-11-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Las diez mejores imágenes de la victoria de O Parrulo Ferrol frente al Córdoba",
       "description": "Los de Casas, que encadenan cuatro triunfos consecutivos, volvieron a hacer de A Malata una fiesta",
@@ -3283,132 +3355,6 @@
       "description": "El buque atracará a las 11.00 horas en el muelle 10 de Navantia después de participar en tres maniobras multinacionales y abastecer a barcos de diferentes Armadas aliadas",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/27/patino-vuelve-ferrol-lunes-tras-completar-exito-mision-otan/00031795773473573517580.htm",
       "time": "2026-11-27T10:08:01+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Excarcelada la conductora de un coche que se fue por un desnivel en Fene",
-      "description": "La mujer resultó herida y el vehículo estuvo a punto de empotrarse contra una vivienda",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/fene/2026/11/27/excarcelada-conductora-coche-desnivel-fene/00031795769795820899219.htm",
-      "time": "2026-11-27T09:19:05+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El GES de Mugardos, cada vez más en precario",
-      "description": "El grupo lleva un mes sin equipos de respiración autónoma y tiene dos vehículos en el taller",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/mugardos/2026/11/27/ges-mugardos-precario/0003_202611F27C1991.htm",
-      "time": "2026-11-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El Gobierno multa al Concello de Ferrol por emitir en una frecuencia reservada para catástrofes",
-      "description": "La sanción ascendía a 40.000 euros, pero el Ayuntamiento abonó finalmente 24.000 tras reconocer su responsabilidad",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/11/27/gobierno-multa-concello-emitir-frecuencia-reservada-catastrofes/0003_202611F27C2991.htm",
-      "time": "2026-11-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Un nuevo «cielo» para el Museo de Ferrol",
-      "description": "Colocada la estructura de la cubierta en el Centro Torrente Ballester",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/11/27/nuevo-cielo-museo-ferrol/0003_202611F27C2993.htm",
-      "time": "2026-11-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El PP apura en la calle las últimas horas y el PSOE llama al voto útil en su mitin central en As Pontes",
-      "description": "Los partidos cierran la campaña con encuentros y contacto directo con los ciudadanos",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/27/pp-apura-calle-ultimas-horas-psoe-llama-voto-util-mitin-central-as-pontes/0003_202611F27C2997.htm",
-      "time": "2026-11-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El Torreón de Pontedeume, al fin en obras tras años con goteras y humedades",
-      "description": "El Gobierno central y el Concello cofinancian la rehabilitación, por 364.515 euros",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/pontedeume/2026/11/27/torreon-pontedeume-fin-obras-tras-anos-goteras-humedades/0003_202611F27C5991.htm",
-      "time": "2026-11-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Una banda «salvaje»",
-      "description": "El grupo compostelano liderado por el músico ferrolano Guillermo Vistoso publica nuevo álbum",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/26/bandasalvaje/00031795710438934490512.htm",
-      "time": "2026-11-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Danza contemporánea",
-      "description": "La compañía Cali Danza estrena el sábado en el Jofre la creación «Núa», que reivindica a las mujeres",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/26/danza-contemporanea/00031795710633179253664.htm",
-      "time": "2026-11-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Gabriel Alonso pone voz a la memoria de Las trece rosas",
-      "description": "El barítono ferrolano debuta en el escenario principal del teatro de la Zarzuela de Madrid con una obra sobre las jóvenes fusiladas por Franco en 1939",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/26/gabriel-alonso-pone-voz-memoria-trece-rosas/00031795709721274496745.htm",
-      "time": "2026-11-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El deporte naronés se viste de gala",
-      "description": "Cerca de un millar de personas abarrotarán, este viernes, el Pazo da Cultura",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/11/26/deporte-narones-viste-gala/00031795689878445783264.htm",
-      "time": "2026-11-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Agua, agricultura y electricidad: propuestas de cooperación en Mozambique de universitarios",
-      "description": "Once estudiantes elaboran tres pódcast en los que presentan posibles soluciones a las necesidades de la población de Tsangano",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/27/agua-agricultura-electricidad-propuestas-cooperacion-mozambique-universitarios/0003_202611F27C4992.htm",
-      "time": "2026-11-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Unha xornada de Seitura 22 analiza o impacto das enerxías renovables",
-      "description": "O director xeral de Planificación Enerxética e Minas, Pablo Fernández, foi o encargado de clausurar a sesión",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ortigueira/2026/11/27/unha-xornada-seitura-22-analiza-impacto-das-enerxias-renovables/0003_202611F27C4991.htm",
-      "time": "2026-11-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Medio Rural colabora en la Feira do Mel y la prevención de incendios en Ortigueira",
-      "description": "El alcalde se reunió con la conselleira",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ortigueira/2026/11/27/ortigueira-medio-rural-colabora-feira-do-mel-prevencion-incendios/0003_202611F27C5993.htm",
-      "time": "2026-11-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Carlos Lage, vecino de Narón y con plaza en Ferrol, seguirá al frente del sindicato SUP de la Policía Nacional en Galicia",
-      "description": "Entre las reivindicaciones figuran «la profesión de riesgo o la jubilación digna»",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/27/carlos-lage-seguira-frente-sindicato-sup-galicia/0003_202611F27C3_COPY995.htm",
-      "time": "2026-11-27T04:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
