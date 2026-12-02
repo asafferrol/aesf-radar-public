@@ -1,54 +1,189 @@
 [
   {
+    "title": "Ratas, zorros y socavones en Ferrol: «Los roedores hacen agujeros en los contenedores para comer»",
+    "description": "Vecinos de San Xoán y el Ensanche A denuncian el aumento de animales silvestres en los barrios, y el abandono de parcelas dedicadas a aparcamientos «con agujeros y uralitas»",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/02/ratas-zorros-socavones-ferrol/0003_202612F2C1_COPY992.htm",
+    "time": "2026-12-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Al PP en el centro y al PSOE en Caranza: así votó Ferrol, mesa a mesa",
+    "description": "Los populares se impusieron en todos los distritos menos en el barrio más poblado, donde los socialistas conservan su principal granero de apoyos",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/02/votaron-ferrolanos-mesa-mesa/0003_202612F2C3991.htm",
+    "time": "2026-12-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "¿Cuánto les cuesta a los concellos de Ferrolterra el alumbrado de Navidad?",
+    "description": "Ferrol, Narón, Cedeira o Cabanas encenderán las luces el viernes y el resto de los concellos lo harán entre el 5 y el 11 de diciembre",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/02/comarca-gasta-700000-euros-alumbrado-navidad/0003_202612F2C5991.htm",
+    "time": "2026-12-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Comienza el derribo en la muralla de Navantia dentro de Abrir Ferrol ao Mar",
+    "description": "Operarios y maquinaria pesada ya se encontraban este martes trabajando sobre el terreno",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/02/comienza-derribo-muralla-navantia-dentro-abrir-ferrol-ao-mar/0003_202612F2C4992.htm",
+    "time": "2026-12-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "As Pontes estrena una experiencia turística vinculada al carbón",
+    "description": "A esta iniciativa impulsada por el Ministerio para la Transición Ecológica se suma la aprobación en el Parlamento gallego de una moción para reactivar la mesa de la transición justa",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/02/as-pontes-estrena-ruta-turistica-vinculada-carbon/0003_202612F2C6991.htm",
+    "time": "2026-12-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Comedia vecinal en el barrio de Caranza",
+    "description": "El ciclo Domingos a Escena volvió a reunir a numerosos aficionados al teatro en el centro cívico",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/01/comedia-vecinal-barrio-caranza/00031796153029462297594.htm",
+    "time": "2026-12-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Ferrol sobre ruedas",
+    "description": "Las marcha ciclista popular celebró el pasado domingo su penúltima convocatoria del 2026",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/01/ferrol-sobre-ruedas/00031796153160856642146.htm",
+    "time": "2026-12-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Chus y Samuel, de Narón, hacen historia en el baile inclusivo",
+    "description": "El Club de Baile Deportivo Un Paso Adelante firmó una destacada actuación en el Spanish Open de Guadalajara",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/02/chus-samuel-historia-baile-inclusivo/0003_202612F2C8992.htm",
+    "time": "2026-12-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Magdalena Piñeiro, la segunda centenaria de Cerdido: « Traballou duro na casa e ao xornal, e está coma un roble »",
+    "description": "Nació el 1 de diciembre de 1926 en el lugar de Vilela, donde ha pasado toda la vida",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/cerdido/2026/12/02/magdalena-pineiro-centenaria-cerdido-traballou-duro-na-casa-ao-xornal-coma-roble/0003_202612F2C5993.htm",
+    "time": "2026-12-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "La llegada de cruceristas a Ferrol crecerá un 30 % en 2027 y se rebasarán los 27.000",
+    "description": "El Queen Victoria, con 3.000 ocupantes, abrirá el calendario el 5 de enero",
+    "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/02/llegada-cruceristas-crecera-30-2027-rebasaran-27000/0003_202612F2C2992.htm",
+    "time": "2026-12-02T03:46:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Ares y Mugardos despedirán el año con su tradicional carrera",
+    "description": "La prueba de 10,5 kilómetros se celebrará el 27 de diciembre",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/01/carreras/00031796144248977738827.htm",
+    "time": "2026-12-01T18:06:01+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El Racing remata mucho, pero el gol sigue siendo su asignatura pendiente",
+    "description": "Los ferrolanos acumularon 87 disparos totales en los partidos de noviembre",
+    "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/01/racing/00031796144144777758902.htm",
+    "time": "2026-12-01T18:05:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Rafael Louzán analizará en Ferrol el papel del fútbol en la diplomacia",
+    "description": "El presidente de la RFEF participará este viernes en una charla-coloquio en el Campus Industrial",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/01/louzan/00031796144181971712754.htm",
+    "time": "2026-12-01T18:05:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El Baxi busca cerrar la fase regular europea en A Malata con una victoria",
+    "description": "Lino López destaca el esfuerzo del equipo tras una exigente semana de viajes",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/01/baxi/00031796144205586785962.htm",
+    "time": "2026-12-01T18:05:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Una grúa queda atrapada en O Inferniño al hundirse en el terreno en Ferrol",
+    "description": "La máquina se encontraba en la zona para la ejecución de trabajos de mejora en la cubierta del polideportivo y será necesaria ayuda externa para sacarla",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/01/grua-quedaatrapada-hundirse-terreno-ferrol/00031796143856627409952.htm",
+    "time": "2026-12-01T17:09:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Indra presenta a Defensa el prototipo de vehículo lanzapuentes que fabricará en As Pontes",
+    "description": "La compañía diseñó y fabricó esta primera prueba en un tiempo récord de once meses",
+    "url": "https://www.lavozdegalicia.es/noticia/economia/2026/12/02/indra-presenta-vehiculo-lanzapuentes-fabricara-as-pontes/0003_202612G2P28994.htm",
+    "time": "2026-12-01T16:31:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "La actriz Paula Gallego encenderá el alumbrado de Navidad de Ferrol el viernes",
+    "description": "El mercado navideño tomará la plaza de Armas del 4 de diciembre al 10 de enero y Regalarte se celebrará del 5 al 8 de diciembre",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/01/actriz-paula-gallego-encendera-alumbrado-navidad-ferrol-viernes/00031796138006915625972.htm",
+    "time": "2026-12-01T15:27:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Ferrol Selecto: la ruta gastronómica por las mejores tiendas delicatessen de la ciudad",
+    "description": "De cafés recién tostados a propuestas con toque francés: recorremos las seis paradas imprescindibles de la nueva ruta temática de Cities por el comercio local",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/01/ferrol-selecto-ruta-gastronomica-mejores-tiendas-delicatessen-ciudad/00031796136953500392665.htm",
+    "time": "2026-12-01T15:03:01+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Así ha sido el éxito de Saborea As Pontes 2026: 72.040 euros de impacto y estas son las dos mejores tapas del año",
+    "description": "l jurado profesional premió la propuesta Canto Rodado da Mina (DelaPiccola) y los vecinos eligieron O Lingote (La Tremenda) tras servirse más de 14.400 raciones en los locales participantes.",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/01/exito-saborea-as-pontes-2026-72040-euros-impacto-dos-mejores-tapas-ano/00031796128482099592759.htm",
+    "time": "2026-12-01T12:45:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Investigadoras del Campus Industrial de Ferrol visibilizan la carga invisible de las madres de adolescentes con dermatitis atópica",
+    "description": "La investigación, desarrollada en el marco de una tesis doctoral, es fruto de la colaboración entre la UDC, la USC, el Sergas y el Instituto de Investigación Sanitaria de Santiago de Compostela (IDIS)",
+    "url": "https://www.lavozdegalicia.es/noticia/santiago/santiago/2026/12/01/investigadoras-campus-industrial-ferrol-visibilizan-carga-invisible-madres-adolescentes-dermatitisatopica/00031796123885166825427.htm",
+    "time": "2026-12-01T11:20:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
     "title": "Pillado en el examen de conducir con cámara de vídeo y repetidor wifi en la sudadera, en Narón",
     "description": "El aspirante llevaba todo entre las costuras de la ropa, con conexión a dos terminales de telefonía móvil y un auricular en el oído; la Guardia Civil lo sorprendió in fraganti en la prueba teórica para sacar el carné",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/01/pillado-examen-conducir-camara-video-repetidor-wifi-sudadera-naron/00031796114113624321836.htm",
     "time": "2026-12-01T08:48:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El PP ganó en 17 de los veinte concellos de Ferrolterra, Eume y Ortegal",
-    "description": "El PSOE venció en Fene, Mugardos y A Capela, Vox creció en todos y el BNG solo bajó en As Somozas",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/01/pp-gano-17-veinte-concellos29n/0003_202612F1C2991.htm",
-    "time": "2026-12-01T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "José Manuel Rey Varela (PP): «Feijoo conoce Ferrol y se va a volcar con la ciudad»",
-    "description": "El alcalde repetirá como senador por el PP: «Vamos a seguir trabajando», garantizó",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/01/rey-varela-feijoo-conoce-ferrol-va-volcar-ciudad/0003_202612F1C3991.htm",
-    "time": "2026-12-01T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Julián Reina (PSOE): « Vou traballar sen descanso para conseguir os compromisos pendentes »",
-    "description": "El concejal socialista consiguió un acta de diputado en el Congreso",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/01/julian-reina-span-langglvou-traballar-sen-descanso-conseguir-os-compromisos-pendentesspan/0003_202612F1C3992.htm",
-    "time": "2026-12-01T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Mon Fernández: « O sabor é agridoce »",
-    "description": "El diputado del BNG y candidato a la Alcaldía de Ferrol teme el previsible Gobierno de PP y Vox",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/01/mon-fernandez-sabor-e-agridoce/0003_202612F1C3993.htm",
-    "time": "2026-12-01T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Jorge Suárez: « A división das esquerdas xerou desconfianza »",
-    "description": "El portavoz de FeC lamenta el resultado del Frente Amplio, «que foi moi malo»",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/01/jorge-suarez-span-langgl-division-das-esquerdas-xerou-desconfianzaspan/0003_202612F1C3994.htm",
-    "time": "2026-12-01T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -63,54 +198,9 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "Teatro Ghazafelhos estrena con éxito su nueva obra",
-    "description": "«Pangea» pudo disfrutarse en el Pazo da Cultura de Narón este domingo.",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/01/teatro-ghazafelhos-estrena-exito-nueva-obra/0003_202612F1C8992.htm",
-    "time": "2026-12-01T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Un total de 22 años con CantaJuego",
-    "description": "Su espectáculo «Yo quiero ser» reunió a numerosas familias en el Auditorio Álvaro Lamas",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/11/30/total-22-anos-cantajuego/00031796068998078799427.htm",
-    "time": "2026-12-01T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "Guillermo Llorca: «Ferrol tivo desde espías nazis ata unha forte presenza da frota de EE.UU.»",
     "description": "O escritor e historiador presenta este martes o seu novo libro «Costa Ballena. La caza de la espía»",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/01/ferrol-tivo-espias-nazis-ata-unha-forte-presenza-da-frota-eeuu/0003_202612F1C4991.htm",
-    "time": "2026-12-01T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "«Regala sorrisos»: Narón lanza la campaña de Navidad para la recogida de juguetes y bicicletas",
-    "description": "El CRS y el Concello presentan una nueva edición de esta cita",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/01/regala-sorrisos-naron-lanza-campana-navidad-recogida-juguetes-bicicletas/0003_202612F1C6991.htm",
-    "time": "2026-12-01T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Un vínculo eterno",
-    "description": "El documental «Alwasiyya» habla sobre el proceso de duelo del ferrolano José Luis Díaz tras la muerte de su marido",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/11/30/vinculo-eterno/00031796068724572574766.htm",
-    "time": "2026-12-01T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El barrio de Caranza, en Ferrol, celebra el 19 de diciembre una gran fiesta de Nadal con campanadas",
-    "description": "El objetivo es recaudar fondos para el patrón de agosto",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/30/barrio-caranza-ferrol-celebra-19-diciembre-gran-fiesta-nadal-campanadas/00031796059280104847153.htm",
     "time": "2026-12-01T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -135,19 +225,10 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "O Parrulo Ferrol convierte A Malata en un fortín y prolonga su racha",
-    "description": "Los de Gerard Casas visitan mañana, martes, a las 19.45 horas al 5 Coruña en la Copa Galicia",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/30/parrulo/00031796058887201168545.htm",
-    "time": "2026-11-30T17:23:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El Racing pone a la venta 406 entradas para su visita a León",
-    "description": "Las localidades para el partido del 5 de diciembre tendrán un precio único de 15 euros",
+    "title": "Últimas entradas disponibles para el desplazamiento a León",
+    "description": "Las localidades para el partido del 5 de diciembre tienen un precio único de 15 euros",
     "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/11/30/racingpone-venta-406-entradas-visita-leon/00031796058166855126250.htm",
-    "time": "2026-11-30T17:08:01+00:00",
+    "time": "2026-11-30T17:08:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -156,15 +237,6 @@
     "title": "Álvaro Juan vuelve a sentirse futbolista tras casi seis meses fuera de combate",
     "description": "El extremo reapareció ante el Mérida y da una nueva alternativa al Racing de Ferrol",
     "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/11/30/alvaro-juan/00031796052958782948145.htm",
-    "time": "2026-11-30T16:42:01+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "David Castro: «Hacemos cosas bien, pero no nos llega para sumar los tres puntos»",
-    "description": "El central del Racing reconoce la sensación agridulce tras el empate ante el Mérida y destaca la capacidad de reacción del equipo",
-    "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/11/30/castro/00031796052992749194148.htm",
     "time": "2026-11-30T16:42:01+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -180,19 +252,10 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "Javi Vázquez: «Los resultados no nos condicionan el perder el rumbo de lo que queremos ser»",
-    "description": "El preparador del Racing insistió en la importancia de insistir para desbloquear la falta de acierto goleador",
-    "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/11/29/javi-vazquez/00031795968018833389928.htm",
-    "time": "2026-11-29T16:56:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El Racing se aferra a las tablas de la ley contra la AD Mérida (1-1)",
-    "description": "Hallsson firmó un golazo tempranero y la diana de Eto'o ya en el 64 equilibró un nuevo partido con aluvión de disparos sin premio",
-    "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/11/29/racing-merida/00031795949646745190478.htm",
-    "time": "2026-11-29T13:00:00+00:00",
+    "title": "Amanecer demográfico en Ferrolterra",
+    "description": "La comarca revierte decenios de caída impulsada por las subidas de Ferrol y Narón y las nuevas expectativas laborales de un área con 190.000 vecinos",
+    "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/11/30/amanecer-demografico-ferrolterra/0003_202611G30P38991.htm",
+    "time": "2026-11-30T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -207,15 +270,6 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "El nacimiento de un titán llamado Megasa",
-    "description": "La historia de la gran metalúrgica de 1.300 trabajadores, contada por su propio fundador desde sus inicios en Narón",
-    "url": "https://www.lavozdegalicia.es/noticia/economia/2026/11/29/nacimiento-titan-llamado-megasa/0003_202611G29P28991.htm",
-    "time": "2026-11-29T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "Juguetería Din y Don: «Lo hemos intentado todo y más, pero muy a nuestro pesar vamos a cerrar»",
     "description": "El histórico negocio de Narón sucumbe a internet y a las grandes cadenas y se despedirá después de las fiestas de Navidad",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/11/29/hemos-intentado-pesar-vamos-cerrar/0003_202611F29C12993.htm",
@@ -225,73 +279,19 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "Penapurreira consolida su despegue industrial",
-    "description": "Cerca de cuarenta millones de euros servirán para convertir el mayor polígono pontés en un eje fabril de automoción, minería y vehículos militares de Defensa",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/29/penapurreira-consolida-despegue-industrial/0003_202611F29C2991.htm",
+    "title": "Los 40 años de O Mesón, pionero del marraxo en Cedeira: «Lo mejor es la gente que te dice: 'qué rico' y vuelve»",
+    "description": "Luisa y su madre, María Luisa Suárez, tomaron las riendas del negocio en 2002, tras fallecer su padre, José Manuel Carvajal",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/cedeira/2026/11/29/40-anos-meson-cedeira-mejor-gente-dice-rico-vuelve/0003_202611F29C5991.htm",
     "time": "2026-11-29T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
   },
   {
-    "title": "Una higienista dental de la ría de Ferrol era obligada a limpiar gratis los baños y molestada todos los días por WhatsApp",
-    "description": "La clínica ha sido condenada a indemnizarla por una vulneración del derecho fundamental a la integridad moral",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/29/higienista-dental-sufre-vulneracion-derechos-horas-gratis/0003_202611F29C4_COPY992.htm",
-    "time": "2026-11-28T17:41:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Concurso de belenes",
-    "description": "La cofradía de la Merced abrió el primer nacimiento comunitario en sus instalaciones, mientras se mantiene abierto el plazo para el certamen dedicado a Alfredo Martín",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/27/concurso-belenes/00031795797045242320747.htm",
-    "time": "2026-11-28T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "La cafeína pura coge fuerza como droga en Ferrol: cada dosis esnifada es como 30 cafés",
-    "description": "Se utiliza para cortar coca y heroína, pero también como veloz estimulante",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/11/28/cafeina-pura-convierte-nueva-peligrosa-droga-moda-ferrol/0003_202611F28C3_COPY992.htm",
-    "time": "2026-11-28T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Un fallecido de Narón lleva más de 20 días en la morgue del Marcide sin que nadie lo reclame",
-    "description": "Sanidade confirma que el caso está en vías de judicialización",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/27/fallecido-naron-lleva-20-dias-morgue-marcide-reclame/00031795794946446962457.htm",
-    "time": "2026-11-27T16:15:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El Gobierno multa al Concello de Ferrol por emitir en una frecuencia reservada para catástrofes",
-    "description": "La sanción ascendía a 40.000 euros, pero el Ayuntamiento abonó finalmente 24.000 tras reconocer su responsabilidad",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/11/27/gobierno-multa-concello-emitir-frecuencia-reservada-catastrofes/0003_202611F27C2991.htm",
-    "time": "2026-11-27T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Un repartidor acaba detenido por mandar al hospital a su presunto atacante",
-    "description": "Una discusión por el DNI del receptor del paquete acabó en una trifulca al lado de la Policía Nacional",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/26/repartidor-acaba-detenido-mandar-hospital-presunto-atacante/00031795719464439306755.htm",
-    "time": "2026-11-26T19:18:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Aparece ahorcado en Fene un perro que mordió a dos personas y les causó heridas graves",
-    "description": "La Policía Local indica que se trata de una muerte accidental",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/fene/2026/11/27/aparece-ahorcado-fene-perro-mordio-dos-personas-mandarlas-hospital/0003_202611F27C3994.htm",
-    "time": "2026-11-26T17:21:00+00:00",
+    "title": "El nacimiento de un titán llamado Megasa",
+    "description": "La historia de la gran metalúrgica de 1.300 trabajadores, contada por su propio fundador desde sus inicios en Narón",
+    "url": "https://www.lavozdegalicia.es/noticia/economia/2026/11/29/nacimiento-titan-llamado-megasa/0003_202611G29P28991.htm",
+    "time": "2026-11-29T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
