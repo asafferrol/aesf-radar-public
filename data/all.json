@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T23:03:42.339376+00:00",
-  "count": 304,
+  "generated_at": "2026-12-05T04:13:23.195867+00:00",
+  "count": 309,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
-      "count": 48,
+      "count": 49,
       "name": "La Voz de Galicia · Ferrol"
     },
     "dog": {
@@ -25,6 +25,105 @@
     }
   },
   "items": [
+    {
+      "title": "La fábrica textil de Neda se reorienta a la investigación tras casi 150 años de historia",
+      "description": "Galicia Textil, que hace hasta ahora elaboración directa y cuya dirección admite una «crisis de competitividad», se dedicará a innovar en busca de nuevos tejidos",
+      "url": "https://www.lavozdegalicia.es/noticia/economia/2026/12/05/fabrica-textil-neda-reorienta-investigacion-tras-150-anos-historia/0003_202612G5P31995.htm",
+      "time": "2026-12-05T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Incertidumbre en Ferrol sobre la fecha de reapertura de la piscina de Caranza",
+      "description": "El plazo de la reforma municipal termina en diez días, con obras pendientes y una posible prórroga",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/05/incertidumbre-sobre-fecha-reapertura-piscina-caranza/0003_202612F5C1991.htm",
+      "time": "2026-12-05T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Intervienen por una posible fuga de gas y rescatan a un mastín encerrado",
+      "description": "El SPEIS de Narón realizó dos intervenciones de madrugada",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/05/hallan-segundo-perro-muerto-violencia-casa-hombre-fene-intervienen-posible-fuga-gas-rescatan-mastin-encerrado/0003_202612F5C2992.htm",
+      "time": "2026-12-05T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La Mancomunidade de Ferrol lanza un plan de empleo femenino con 230.000 euros",
+      "description": "Ofrecerá formación, prácticas en empresas y becas de 10 euros diarios",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/05/mancomunidade-lanza-plan-empleo-femenino-230000-euros/0003_202612F5C8992.htm",
+      "time": "2026-12-05T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Galardonan un estudio del Área Sanitaria de Ferrol sobre la soledad no deseada en cuidadores",
+      "description": "Nelson López Anido y Eva Herrero Domínguez son los autores del trabajo",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/05/galardonan-estudio-sobre-soledad-deseada-cuidadores/0003_202612F5C8991.htm",
+      "time": "2026-12-05T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Cambio de imagen",
+      "description": "Los nuevos dueños del hotel Almirante actualizan sus rótulos",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/04/cambio-imagen/00031796403923217650944.htm",
+      "time": "2026-12-05T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Quemar las naves",
+      "description": "El músico ferrolano Andrés Pazos presenta su primer disco en solitario",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/04/quemar-naves/00031796403773474983979.htm",
+      "time": "2026-12-05T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El Concello de Valdoviño anula el estudio urbanístico de la parcela de Covacano",
+      "description": "La medida fue aprobada en pleno y dará seguridad jurídica al PXOM",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/05/concello-valdovino-anula-estudio-urbanistico-covacano/0003_202612F5C3991.htm",
+      "time": "2026-12-05T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El cámping A Lagoa, de Valdoviño, reabre después de un trimestre precintado",
+      "description": "Los gestores han tenido que retirar varios bungalós y han reordenado las parcelas",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/05/camping-lagoa-valdovino-reabre-tras-trimestre-precintado/0003_202612F5C9991.htm",
+      "time": "2026-12-05T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Haz de leña, la tienda efímera que ilumina la Navidad en Pontedeume: «Quería traer aquí los mercados europeos»",
+      "description": "La madrileña Eva Estrada abrió este espacio el 23 de octubre y lo mantendrá durante este mes",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/pontedeume/2026/12/05/haz-lena-tienda-efimera-navidad-sorprende-pontedeume-barren-/0003_202612F5C9993.htm",
+      "time": "2026-12-05T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "As Pontes busca apoyo para que la Feira dos Fungos sea Festa de Interese Turístico",
+      "description": "Poupariña inicia una campaña de recogida de firmas",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/as-pontes-de-garcia-rodriguez/2026/12/05/as-pontes-busca-apoyo-span-langglfeira-dos-fungosspan-span-langglfesta-interese-turisticospan/0003_202612F5C9992.htm",
+      "time": "2026-12-05T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "O Parrulo se queda sin premio en El Ejido tras un segundo tiempo de locura (4-3)",
       "description": "Los de Gerard Casas no aguantaron los ataques rivales y encajaron tres goles en apenas tres minutos",
@@ -48,6 +147,15 @@
       "description": "El ariete, que acumula cuatro goles, ante una gran oportunidad de seguir sumando galones frente a una Cultural con viejos conocidos en sus filas",
       "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/04/eto-leon-indomable-rugido-racing-reino/00031796406403116580569.htm",
       "time": "2026-12-04T17:52:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El belén de Alfredo Martín vuelve a cobrar vida",
+      "description": "El tradicional Nacimiento permanecerá abierto los fines de semana y festivos hasta el día 22; a partir de entonces, atenderá todas las tardes",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/04/belen-alfredo-martin-vuelve-cobrar-vida/00031796403571781486974.htm",
+      "time": "2026-12-04T17:02:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
@@ -84,6 +192,15 @@
       "description": "El atacante y el guardameta amplían el abanico de Javi Vázquez en León ante las ausencias de Blanco, Ger Nóvoa y Arroyo",
       "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/04/lucas-camba-jan-danes-representacion-filial-convocatoria-racing/00031796400062775147516.htm",
       "time": "2026-12-04T16:08:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Más de 800 voluntarios sostienen la atención a pacientes oncológicos y la prevención en A Coruña",
+      "description": "La entidad conmemora el Día Internacional del Voluntariado destacando las 7.000 horas de dedicación registradas en la provincia a lo largo de este año",
+      "url": "https://www.lavozdegalicia.es/noticia/coruna/2026/12/04/800-voluntarios-sostienen-atencion-pacientes-oncologicos-prevencion-coruna/00031796392916741278375.htm",
+      "time": "2026-12-04T14:11:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
@@ -2685,78 +2802,6 @@
       "description": "La Sociedad Española de Neumología acredita la excelencia de la unidad del Complejo Universitario tras impulsar las espirometrías en los centros de salud",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/03/siete-diez-afectados-saben-epoc-hospital-ferrol-referente-nacional-deteccion-precoz/00031796295515381651432.htm",
       "time": "2026-12-03T11:10:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El agua, un recurso aún exiguo en Ferrolterra en diciembre: «Estamos rezando para que llueva»",
-      "description": "Vecinos de A Capela, Valdoviño o Cedeira, pendientes « de que trone e abran todas as fontes »",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/03/agua-bien-escaso-diciembre/0003_202612F3C1991.htm",
-      "time": "2026-12-03T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Valdoviño licita por 611.000 euros la construcción de su primera escuela infantil pública",
-      "description": "La escuela infantil del municipio contará con 45 plazas para niños de entre 0 y 3 años",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/03/valdovino-licita-611000-euros-construccion-primera-escuela-infantil-publica/0003_202612F3C6992.htm",
-      "time": "2026-12-03T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El BNG de Narón pide desratizar San Mateo y las viviendas de Amenadás",
-      "description": "Denuncia la proliferación de roedores especialmente en esas dos zonas",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/03/bng-pide-desratizar-san-mateo-viviendas-amenadas/0003_202612F3C6993.htm",
-      "time": "2026-12-03T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Ferrol en Común denuncia que se usan lastros históricos como entullo de obra",
-      "description": "Reclama ao goberno local que se paralice de xeito urxente esta práctica",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/03/ferrol-comun-denuncia-usan-lastros-historicos-entullo-obra/0003_202612F3C4991.htm",
-      "time": "2026-12-03T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Fernando Romay pregonará la Festa do Marisco do Barqueiro, para chuparse los dedos",
-      "description": "Almejas, buey, nécoras, berberechos y empanada de ostras son las delicias que componen el menú de la cita del sábado",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/manon/2026/12/03/barqueiro-chuparse-dedos-festa-do-marisco/0003_202612F3C5991.htm",
-      "time": "2026-12-03T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Las pescaderías de Ferrol y Cedeira notan el tirón de la Navidad: «Recomendamos cocer la centolla antes de congelar»",
-      "description": "Aunque las encargas para la Nochebuena se contienen por la subida de precios, muchos vecinos llenan ya sus congeladores: «Es un riesgo esperar a esa fecha si quieres asegurarte un producto concreto»",
-      "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/02/pescaderias-ferrol-cedeira-notan-tiron-navidad-centolla-cocerla-congelar/00031796233768209228545.htm",
-      "time": "2026-12-03T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Rastrillo benéfico",
-      "description": "Las Damas del Carmen de Ferrol cerraron el mercadillo de Navidad",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/02/rastrillo-benefico/00031796228597243772618.htm",
-      "time": "2026-12-03T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Flores de Navidad",
-      "description": "La floristería Flores de mis amores organiza talleres para elaborar coronas y adornos",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/02/flores-navidad/00031796228330566993201.htm",
-      "time": "2026-12-03T04:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
