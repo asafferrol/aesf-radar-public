@@ -1,7 +1,79 @@
 {
   "hours": 48,
-  "count": 284,
+  "count": 280,
   "items": [
+    {
+      "title": "Plena disponibilidad y alcance global: los buques de guerra con base en Ferrol elevan su perfil",
+      "description": "Las unidades del Arsenal cierran un año de intensa actividad y cambios estratégicos",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/06/plena-disponibilidad-alcance-globlal-buques-guerra-elevan-perfil/0003_202612F6C2991.htm",
+      "time": "2026-12-06T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El Concello de Ferrol celebra el Día del Voluntariado con una entrega de diplomas",
+      "description": "Se reconoció a una veintena de personas voluntarias en el centro cívico de Caranza",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/06/concello-celebra-dia-voluntariado-entrega-diplomas/0003_202612F6C3993.htm",
+      "time": "2026-12-06T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Cabanas licita las obras de aglomerado del acceso a Irís",
+      "description": "Tiene un costo de 41.688,43 euros, destinados a renovar el firme desde el puente de la AP-9 hasta la Escuela de Irís",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cabanas/2026/12/06/cabanas-licita-obras-aglomerado-acceso-iris/0003_202612F6C7993.htm",
+      "time": "2026-12-06T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Carlos Lage: «La Policía Nacional debe ser profesión de riesgo, en una redada te pueden matar»",
+      "description": "El reelegido secretario general del sindicato SUP, con plaza en Ferrol, también reclama más medios y personal para luchar contra la droga en toda Galicia",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/06/policia-nacional-debe-profesion-riesgo-redada-pueden-matar/0003_202612F6C5_COPY992.htm",
+      "time": "2026-12-06T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Las mejores centollas en Ferrol: «Una campaña extraordinaria»",
+      "description": "La calidad del producto está elevando el precio, que alcanza los 25 euros el kilo",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/06/mejores-centollas-ferrol-campana-extraordinaria/0003_202612F6C1991.htm",
+      "time": "2026-12-06T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La Bola de Oro reabre sus puertas en Ferrol: «Quise darle a la gente la ilusión de volver a esta churrería histórica»",
+      "description": "Al frente del proyecto está José Manuel Arias, que ya rescató otros clásicos como El Sur y La Cañita",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/06/quise-darle-gente-ilusion-volver-churreria-historica/0003_202612F6C7992.htm",
+      "time": "2026-12-06T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Mateo Vizoso, desarrollador de videojuegos de Valdoviño: «Con 7 años me regalaron la Nintendo, pero solo podía jugar los fines de semana»",
+      "description": "Junto a Lorenzo Torres, acaba de lanzar su primer videojuego comercial, «Fraga», con personajes de la mitología gallega",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/06/7-anos-me-regalaron-nintendo-solo-jugar-fines-semana/0003_202612F6C12993.htm",
+      "time": "2026-12-06T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Uxía contra el cáncer, un concierto solidario en homenaje a esta joven de O Barqueiro: «Música, forza e memoria»",
+      "description": "Aló Vai, Punta Norte, Xmaseda65 y la discomóvil Sonorama sonarán el 19 de diciembre en el Bar Queiro, para reunir fondos destinados a la investigación",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/manon/2026/12/06/uxia-contra-cancer-concierto-solidario-homenaje-joven-barqueiro/0003_202612F6C7991.htm",
+      "time": "2026-12-06T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "La endeblez del castillo de naipes del Racing, que cedió en el balón dividido",
       "description": "Dieciséis pérdidas, la derrota en las pugnas a ras de suelo o el índice de entradas ganadas revelan falta de contundencia",
@@ -2446,114 +2518,6 @@
       "description": "Al individuo se le encontraron cadenas y tijeras entre su indumentaria, y el agredido, que se refugió en el cajero de un banco y presentaba lesiones en la cabeza, no quiso presentar denuncia",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/04/detenido-hombre-tras-herir-amenazar-muerte-cuchillo-40-centimetros-ferrol/00031796377347089443275.htm",
       "time": "2026-12-04T10:45:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Niños de Ferrol reciben escolta policial ante la llegada de jabalíes",
-      "description": "Tuvieron que ser respaldados por agentes al salir del entrenamiento del Club Rugby Ferrol en el colegio Juan de Lángara por la presencia de un animal de grandes dimensiones, el Concello trabaja en mejorar los cierres",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/04/ninos-ferrol-reciben-escolta-policial-ante-llegada-jabalies/0003_202612F4C1_COPY993.htm",
-      "time": "2026-12-04T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La ingeniería pública Isdefe llegará a As Pontes ligada a la planta de Indra",
-      "description": "La empresa abrirá una oficina técnica y prestará apoyo a la factoría de la firma en la antigua villa minera y a la de la Armada en el Arsenal de Ferrol",
-      "url": "https://www.lavozdegalicia.es/noticia/economia/2026/12/04/ingenieria-publica-isdefe-llegara-as-pontes-ligada-planta-indra/0003_202612G4P25991.htm",
-      "time": "2026-12-04T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La Xunta llama a aprovechar las oportunidades de la transición energética",
-      "description": "El director xeral de Planificación Enerxética anima a las empresas a aprovechar las oportunidades de la electrificación de la economía",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/04/xunta-llama-aprovechar-oportunidades-transicion-energetica/0003_202612F4C4_COPY994.htm",
-      "time": "2026-12-04T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Obras en la parroquia de Serantes, en Ferrol, para mejorar el saneamiento",
-      "description": "El Concello ha aprovado una inversión de cerca de 400.000 euros para llevar a cabo estos trabajos",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/04/obras-parroquia-serantes-mejorar-saneamiento/0003_202612F4C2993.htm",
-      "time": "2026-12-04T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Álvaro Sampayo, guardarríos jubilado: «Antes pateabas el río, ahora es casi dedicación exclusiva al jabalí y el lobo»",
-      "description": "Este agente medioambiental de la Xunta trabajó durante más de 30 años en la zona de Ortigueira y Mañón",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ortigueira/2026/12/04/guarda-pateaba-rio-dedicacion-exclusiva-jabali-lobo/0003_202612F4C3992.htm",
-      "time": "2026-12-04T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Solicitan la renovación de la jueza de refuerzo para Violencia sobre la Mujer en Ferrol",
-      "description": "El sindicato Alternativas na Xustiza recalca la necesidad de que se mantenga ante el gran número de asuntos en esta sección",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/04/solicitan-renovacion-jueza-refuerzo-violencia-sobre-mujer/0003_202612F4C3_COPY997.htm",
-      "time": "2026-12-04T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Magia navideña",
-      "description": "Ferrol estrena esta tarde la iluminación de las calles por las fiestas",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/03/magia-navidena/00031796317707630686587.htm",
-      "time": "2026-12-04T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Impulso cultural",
-      "description": "La asociación de Amigos del Museo de Ferrol celebra la creación del espacio en el Torrente Ballester",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/03/impulso-cultural/00031796316928530367651.htm",
-      "time": "2026-12-04T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Alcer da voz a los pacientes renales en una gala solidaria",
-      "description": "La asociación recaudó fondos para la atención a los enfermos y sus familiares",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/03/alcer-da-voz-pacientes-renales-gala-solidaria/00031796316487802895765.htm",
-      "time": "2026-12-04T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "As Pontes busca 114 menores para la cabalgata de Reyes",
-      "description": "Las solicitudes se pueden presentar hasta el día 10",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/as-pontes-de-garcia-rodriguez/2026/12/04/as-pontes-busca-114-menores-cabalgata-reyes/0003_202612F4C6993.htm",
-      "time": "2026-12-04T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El Concello busca figurantes que sientan «orgullo de ser de Ferrol» para un vídeo de promoción turística",
-      "description": "Ciudadanos de todas las edades protagonizarán la nueva campaña institucional",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/03/concellobusca-figurantes-video-promocion-turistica-sientanorgullo-ferrol/00031796328411295845409.htm",
-      "time": "2026-12-04T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "San Sadurniño renova a iluminación pública por 360.000 euros, o que suporá un aforro de 45.000 ao ano",
-      "description": "O Concello conta cunha subvención do IDAE e a achega do POS da Deputación",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/san-sadurnino/2026/12/04/san-sadurnino-renova-iluminacion-publica-360000-euros/0003_202612F4C6991.htm",
-      "time": "2026-12-04T04:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
