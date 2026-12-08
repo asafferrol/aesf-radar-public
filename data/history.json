@@ -1,7 +1,889 @@
 {
   "hours": 48,
-  "count": 206,
+  "count": 296,
   "items": [
+    {
+      "title": "El proyecto de la china SAIC para Ferrol salva sus primeros pasos en Europa",
+      "description": "El Gobierno español remitió a la UE la propuesta empresarial, y junto a la compañía y la Xunta trabajan para ampliar la información a Bruselas",
+      "url": "https://www.lavozdegalicia.es/noticia/economia/2026/12/08/proyecto-china-saic-ferrol-salva-primeros-pasos-europa/0003_202612G8P22991.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Vecinos del centro de Ferrol reclaman medidas de control ante las fiestas de « especial proxección »",
+      "description": "Piden que se garantice el cumplimiento de la normativa de ruidos y el libre acceso a viviendas y negocios estas Navidades",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/08/vecinos-centro-reclaman-medidas-control-ante-fiestas-span-langglespecial-proxeccionspan/0003_202612F8C2991.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "CGT denuncia «cambios ocultos» en las bases de las plazas de Navantia",
+      "description": "Avanza modificaciones «numerosas y significativas»",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/08/cgt-denuncia-cambios-ocultos-bases-plazas-navantia/0003_202612F8C3993.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La Xunta financia con 116.000 euros un sistema de aerotermia en el consistorio de Cabanas",
+      "description": "La ayuda busca mejorar la eficiencia energética y ahorrar",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cabanas/2026/12/09/xunta-financia-116000-euros-sistema-aerotermia-consistorio-cabanas/0003_202612F9C5992.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Valdoviño reactiva las instalaciones deportivas de As Forcadas, de la mano del club de fútbol sala",
+      "description": "La entidad realizará en Braxe parte de los entrenamientos y ofrecerá sesiones de ejercicio personales o en grupos reducidos",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/09/valdovino-activa-instalacion-deportiva-as-forcadas/0003_202612F9C5994.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La nueva plaza de Rosalía en Ferrol toma forma",
+      "description": "La reforma avanza ya el resultado final con calles a nivel y un espacio diáfano con suelo de losetas en lugar de los grandes arces, y la expectativa de que se pueda estrenar en semanas",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/08/nueva-plaza-rosalia-toma-forma/0003_202612F8C1991.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Inscritos más de setenta niños de Ferrol en los campamentos de conciliación municipales",
+      "description": "El Concello ofertaba un centenar de plazas para las actividades destinadas a menores de entre tres y trece años de estas Navidades",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/08/inscritos-setenta-ninos-campamentos-conciliacion-municipales/0003_202612F8C2993.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Leyendas Volkswagen",
+      "description": "La Escudería Ferrol organizó una concentración de los míticos «escarabajos»",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/07/leyendas-volkswagen/00031796661483522396177.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Magia que ilusiona",
+      "description": "El teatro Jofre se llenó para disfrutar de un espectáculo de ilusionismo",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/07/magia-ilusiona/00031796661230672217172.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Moda, emoción y solidaridad llenan el Casino Ferrolano",
+      "description": "Desfile de modas a favor de la Asociación Española contra el Cáncer",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/07/moda-emocion-solidaridad-llenan-casino-ferrolano/00031796660720566616589.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "De los Reyes en velero a la «operación juguete»: así era la Navidad en Ferrol hace 20 años",
+      "description": "En el 2006, el Concello de ¡destinó 162.000 euros al programa de las fiestas; la cifra casi se ha triplicado y supera los 450.000 en este ejercicio",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/07/reyes-velero-operacion-juguete-era-navidad-ferrol-20-anos/00031796664894777910420.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Laurel de Cerdido para cocinas de toda Europa: «El gallego es el mejor»",
+      "description": "Dos vecinas surten de hojas a la empresa Central Galaica, igual que ocurre en Ortigueira, Cariño, San Sadurniño o Moeche",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cerdido/2026/12/09/laurel-cerdido-cocinas-europa-mejor/0003_202612F9C5991.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La aldea de O Porto do Cabo, un pequeño Vigo en Navidad",
+      "description": "La asociación de vecinos ha ampliado la iluminación, encendida desde el sábado",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/09/aldea-porto-do-cabo-pequeno-vigo-navidad/0003_202612F9C5995.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El Puerto de Ferrol retira el primer escudo franquista del edificio de Aduanas",
+      "description": "El otro símbolo preconstitucional será eliminado en unos días",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/08/puerto-retira-primer-escudo-franquista-edificio-aduanas/0003_202612F8C3991.htm",
+      "time": "2026-12-08T03:55:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Sumario",
+      "description": "Sumario del diario núm. 304, correspondiente al martes 8 de diciembre de 2026. - Referencia: BOE-S-2026-304 - KBytes: 268",
+      "url": "https://www.boe.es/boe/dias/2026/12/08/",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se resuelve el concurso, convocado por Acuerdo de 22 de septiembre de 2026, en la Secretaría General.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - CONSEJO GENERAL DEL PODER JUDICIAL - Destinos - Referencia: BOE-A-2026-25750 - KBytes: 189 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25750",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 15 de septiembre de 2026.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN - Destinos - Referencia: BOE-A-2026-25751 - KBytes: 199 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25751",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 26 de noviembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de doña Berta Fernández Busta, Fiscal con destino en la Fiscalía de Área de Gijón.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Situaciones - Referencia: BOE-A-2026-25752 - KBytes: 188 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25752",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 27 de noviembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de don Juan Carrau Mellado, Fiscal con destino en la Fiscalía de la Comunidad Autónoma de las Illes Balears.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Situaciones - Referencia: BOE-A-2026-25753 - KBytes: 188 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25753",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 27 de noviembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de doña María Alicia Seco Berciano, Fiscal con destino en la Fiscalía de la Comunidad Autónoma del Principado de Asturias.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Situaciones - Referencia: BOE-A-2026-25754 - KBytes: 188 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25754",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución 430/38477/2026, de 30 de noviembre, de la Subsecretaría, por la que se nombra personal estatutario en la categoría de Técnico/a Medio Sanitario: Cuidados Auxiliares de Enfermería, y se modifica la Resolución 430/38406/2026, de 29 de septiembre.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE DEFENSA - Nombramientos - Referencia: BOE-A-2026-25755 - KBytes: 232 - Páginas: 6",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25755",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 21 de octubre de 2026.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE VIVIENDA Y AGENDA URBANA - Destinos - Referencia: BOE-A-2026-25756 - KBytes: 227 - Páginas: 3",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25756",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Orden CLT/1346/2026, de 23 de noviembre, por la que se dispone el cese y nombramiento de vocal del Real Patronato del Museo Nacional Centro de Arte Reina Sofía.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE CULTURA - Ceses y nombramientos - Referencia: BOE-A-2026-25757 - KBytes: 192 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25757",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 27 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 23 de octubre de 2026.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES - Destinos - Referencia: BOE-A-2026-25758 - KBytes: 208 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25758",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 20 de octubre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se nombra Vocal del Consejo Social a doña Ana Cristina Tirado Blanco.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25759 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25759",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Procedimientos de libre designación - Referencia: BOE-A-2026-25760 - KBytes: 330 - Páginas: 4",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25760",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución 160/38476/2026, de 30 de noviembre, de la Jefatura de Enseñanza de la Guardia Civil, por la que se modifica la Resolución 160/38417/2026, de 6 de octubre, por la que se publica la relación de aspirantes propuestos/as para ingresar como alumnos y alumnas de la convocatoria de pruebas selectivas para el ingreso en los centros docentes de formación, para la incorporación a la Escala de Cabos y Guardias del Cuerpo de la Guardia Civil.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DE DEFENSA - Cuerpo de la Guardia Civil - Referencia: BOE-A-2026-25761 - KBytes: 207 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25761",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución 430/38479/2026, de 1 de diciembre, de la Subsecretaría, por la que se publica la relación de aspirantes que han aprobado el proceso selectivo para el ingreso, por promoción interna, en la Escala de Científicos Superiores de la Defensa, convocado por Resolución 400/38550/2025, de 23 de diciembre.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DE DEFENSA - Escala de Científicos Superiores de la Defensa - Referencia: BOE-A-2026-25762 - KBytes: 217 - Páginas: 4",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25762",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Xàbia/Jávea (Alicante/Alacant), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario - Referencia: BOE-A-2026-25763 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25763",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Cangas (Pontevedra), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario - Referencia: BOE-A-2026-25764 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25764",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 3 de noviembre de 2026, del Ayuntamiento de Cambre (A Coruña), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25765 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25765",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 13 de noviembre de 2026, del Ayuntamiento de Moaña (Pontevedra), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25766 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25766",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 25 de noviembre de 2026, de la Diputación Provincial de Guadalajara, referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25767 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25767",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Esparreguera (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25768 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25768",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, del Cabildo Insular de Gran Canaria (Las Palmas), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25769 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25769",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Bocairent (Valencia/València), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25770 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25770",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Requena (Valencia/València), referente a la convocatoria para proveer una plaza.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25771 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25771",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Lora del Río (Sevilla), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25772 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25772",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Potries (Valencia/València), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25773 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25773",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de La Vall d'Uixó (Castellón/Castelló), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25774 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25774",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Sant Feliu de Llobregat (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25775 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25775",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Elda, Instituto Municipal de Servicios Sociales de Elda (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25776 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25776",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Rivas-Vaciamadrid (Madrid), referente a la convocatoria para proveer una plaza.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25777 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25777",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Los Silos (Santa Cruz de Tenerife), referente a la convocatoria para proveer una plaza.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25778 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25778",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Parla (Madrid), referente a la convocatoria para proveer una plaza.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25779 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25779",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Anglès (Girona), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25780 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25780",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Cangas (Pontevedra), referente a la convocatoria para proveer una plaza.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25781 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25781",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Almonaster la Real (Huelva), referente a la convocatoria para proveer una plaza.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25782 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25782",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Almonaster la Real (Huelva), referente a la convocatoria para proveer una plaza.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25783 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25783",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Posadas (Córdoba), referente a la convocatoria para proveer una plaza.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25784 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25784",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Manresa (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25785 - KBytes: 188 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25785",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Gironella (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25786 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25786",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Puebla de Don Rodrigo (Ciudad Real), referente a la convocatoria para proveer una plaza.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25787 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25787",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Villaralbo (Zamora), referente a la convocatoria para proveer una plaza.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25788 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25788",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Almonaster la Real (Huelva), referente a la convocatoria para proveer una plaza.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25789 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25789",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Ferrol (A Coruña), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25790 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25790",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Castelló de la Plana (Castellón/Castelló), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25791 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25791",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Valladolid, referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25792 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25792",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 3 de diciembre de 2026, del Ayuntamiento de Yaiza (Las Palmas), referente a la convocatoria para proveer varias plazas.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25793 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25793",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 18 de noviembre de 2026, conjunta de la Universidad de Cantabria y la Consejería de Salud del Gobierno de Cantabria, por la que se convoca concurso de acceso a plazas vinculadas de cuerpos docentes universitarios.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2026-25794 - KBytes: 366 - Páginas: 18",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25794",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, de la Universidad de Burgos, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2026-25795 - KBytes: 330 - Páginas: 12",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25795",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, de la Universidad de Burgos, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2026-25796 - KBytes: 328 - Páginas: 13",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25796",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, de la Universidad Autónoma de Madrid, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2026-25797 - KBytes: 272 - Páginas: 9",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25797",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, de la Universidad de Huelva, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2026-25798 - KBytes: 324 - Páginas: 16",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25798",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, de la Universidad de Huelva, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2026-25799 - KBytes: 443 - Páginas: 20",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25799",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, de la Universitat de València, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2026-25800 - KBytes: 269 - Páginas: 13",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25800",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, de la Universidad Rey Juan Carlos, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2026-25801 - KBytes: 324 - Páginas: 17",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25801",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, de la Universidad Rey Juan Carlos, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2026-25802 - KBytes: 319 - Páginas: 19",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25802",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 24 de noviembre de 2026, de la Universidad Carlos III de Madrid, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de personal laboral.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Personal técnico, de gestión y de administración y servicios - Referencia: BOE-A-2026-25803 - KBytes: 333 - Páginas: 18",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25803",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, de la Universidad de Granada, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Básica de Apoyo a la Docencia y a la Investigación, para personas con discapacidad intelectual.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Personal técnico, de gestión y de administración y servicios - Referencia: BOE-A-2026-25804 - KBytes: 245 - Páginas: 10",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25804",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 27 de noviembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre el Instituto Cervantes y la Federación de la Música de España, para el desarrollo del programa de actividades de apoyo a la internacionalización del sector musical en el marco de la iniciativa «Music by Spain».",
+      "description": "III. Otras disposiciones - MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN - Convenios - Referencia: BOE-A-2026-25805 - KBytes: 235 - Páginas: 8",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25805",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 17 de septiembre de 2026, de la Entidad Pública Empresarial ENAIRE, por la que se publica el Convenio con la Universidad de Alcalá, para el desarrollo de programas de cooperación educativa.",
+      "description": "III. Otras disposiciones - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Comunidad de Madrid. Convenio - Referencia: BOE-A-2026-25806 - KBytes: 275 - Páginas: 12",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25806",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 27 de noviembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado matriculado en el Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla.",
+      "description": "III. Otras disposiciones - MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES - Convenios - Referencia: BOE-A-2026-25807 - KBytes: 710 - Páginas: 81",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25807",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Orden EFD/1347/2026, de 27 de noviembre, por la que se homologa el plan de estudios del título de Máster en Enseñanzas Artísticas en Interpretación Musical Avanzada, de la Escuela Superior de Música Reina Sofía de Madrid.",
+      "description": "III. Otras disposiciones - MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES - Enseñanzas artísticas - Referencia: BOE-A-2026-25808 - KBytes: 189 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25808",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Orden EFD/1348/2026, de 27 de noviembre, por la que se homologa el plan de estudios del título de Máster en Enseñanzas Artísticas en Práctica Coral: Interpretación e Investigación, de la Escuela Superior de Canto de Madrid.",
+      "description": "III. Otras disposiciones - MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES - Enseñanzas artísticas - Referencia: BOE-A-2026-25809 - KBytes: 189 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25809",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 26 de noviembre de 2026, de la Confederación Hidrográfica del Guadiana, por la que se publica el Convenio con el Consorcio para la Gestión de Servicios Medioambientales Promedio, para la gestión de infraestructuras hidráulicas declaradas de interés general para el saneamiento y depuración de aguas en La Morera y La Parra (Badajoz).",
+      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Convenios - Referencia: BOE-A-2026-25810 - KBytes: 243 - Páginas: 9",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25810",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 20 de noviembre de 2026, de la Confederación Hidrográfica del Tajo, O.A., sobre revisión de los cánones de ocupación, utilización y aprovechamiento de los bienes del dominio público hidráulico.",
+      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Dominio público hidráulico - Referencia: BOE-A-2026-25811 - KBytes: 271 - Páginas: 7",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25811",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 26 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulos de generación fotovoltaica FV Lucero Fotovoltaicas I, FV Lucero Fotovoltaicas II y FV Lucero Fotovoltaicas III, en la provincia de Toledo y en la Comunidad de Madrid».",
+      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Impacto ambiental - Referencia: BOE-A-2026-25812 - KBytes: 977 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25812",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 27 de noviembre de 2026, de la Dirección General del Libro, del Cómic y de la Lectura, por la que se publica el Convenio con la Sociedad Mercantil Estatal de Acción Cultural, SA, para la colaboración en el proyecto «España País Invitado de Honor en la 51 Feria Internacional del Libro de Buenos Aires de 2027».",
+      "description": "III. Otras disposiciones - MINISTERIO DE CULTURA - Convenios - Referencia: BOE-A-2026-25813 - KBytes: 229 - Páginas: 7",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25813",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, del Instituto Nacional de Estadística, por la que se publica el Convenio con el Eustat-Instituto Vasco de Estadística, para la realización de la Encuesta sobre la Estructura de las Explotaciones Agrícolas y colaborar en la recogida de información necesaria para la Estadística sobre Generación de Residuos en la Agricultura.",
+      "description": "III. Otras disposiciones - MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA - Comunidad Autónoma del País Vasco. Convenio - Referencia: BOE-A-2026-25814 - KBytes: 227 - Páginas: 7",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25814",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 27 de noviembre de 2026, de la Dirección General de Ordenación del Juego, por la que se publica la Adenda de prórroga al Convenio con la Comunidad Autónoma de Cantabria, para la interconexión automatizada de los correspondientes registros de interdicción de acceso al juego a través de una integración funcional y organizativa.",
+      "description": "III. Otras disposiciones - MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030 - Comunidad Autónoma de Cantabria. Convenio - Referencia: BOE-A-2026-25815 - KBytes: 197 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25815",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 27 de noviembre de 2026, del Instituto de Mayores y Servicios Sociales, por la que se publica el Convenio con London School of Economics and Political Science, para la participación en el Observatorio Español de Cuidados de Larga Duración.",
+      "description": "III. Otras disposiciones - MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030 - Convenios - Referencia: BOE-A-2026-25816 - KBytes: 521 - Páginas: 39",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25816",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, del Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, O.A., M.P., por la que se publica el Convenio con la Comunidad de Madrid, para la realización de la fase de formación en empresa u organismo equiparado de los alumnos de los grados D y E de Formación Profesional.",
+      "description": "III. Otras disposiciones - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Comunidad de Madrid. Convenio - Referencia: BOE-A-2026-25817 - KBytes: 400 - Páginas: 19",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25817",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 26 de noviembre de 2026, de la Presidencia de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se publica el Convenio con la Fundación Francisco Luzón y la Fundación «La Caixa», en el marco de la convocatoria «Health Research Call 2026».",
+      "description": "III. Otras disposiciones - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Convenios - Referencia: BOE-A-2026-25818 - KBytes: 282 - Páginas: 15",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25818",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 1113/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Séptima.",
+      "description": "III. Otras disposiciones - MINISTERIO DE IGUALDAD - Recursos - Referencia: BOE-A-2026-25819 - KBytes: 188 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25819",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 826/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Séptima.",
+      "description": "III. Otras disposiciones - MINISTERIO DE IGUALDAD - Recursos - Referencia: BOE-A-2026-25820 - KBytes: 188 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25820",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 820/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Séptima.",
+      "description": "III. Otras disposiciones - MINISTERIO DE IGUALDAD - Recursos - Referencia: BOE-A-2026-25821 - KBytes: 188 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25821",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 30 de noviembre de 2026, del Consejo de Seguridad Nuclear, por la que se publica la Adenda de modificación y prórroga del Convenio con el Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, O.A., M.P., Enusa Industrias Avanzadas, Universidad de Sevilla y Tecnatom, para el desarrollo del proyecto de I+D «Estudio de Técnicas Analíticas para la determinación de emisores alfa por espectrometría de masas y otros métodos de ensayo. Aplicación a la dosimetría de la exposición interna mediante bioensayos y a la vigilancia de área en el lugar de trabajo» (ALMAS).",
+      "description": "III. Otras disposiciones - CONSEJO DE SEGURIDAD NUCLEAR - Comunidad Autónoma de Andalucía. Convenio - Referencia: BOE-A-2026-25822 - KBytes: 254 - Páginas: 7",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25822",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Análisis de Negocios/Master in Business Analytics.",
+      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25823 - KBytes: 217 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25823",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Desarrollo del Lenguaje y Dificultades de la Comunicación.",
+      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25824 - KBytes: 212 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25824",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Estudios Avanzados en Altas Capacidades y Desarrollo del Talento.",
+      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25825 - KBytes: 207 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25825",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Gestión, Planificación y Liderazgo Educativo.",
+      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25826 - KBytes: 217 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25826",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Lingüística Computacional.",
+      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25827 - KBytes: 225 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25827",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Organización y Dirección de Eventos.",
+      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25828 - KBytes: 220 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25828",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Perfilación de Víctimas y Agresores.",
+      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25829 - KBytes: 213 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25829",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Pleno. Sentencia 72/2026, de 3 de noviembre de 2026. Recurso de amparo 7762-2024. Promovido por don Jordi Turull i Negre en relación con los autos dictados por la Sala de lo Penal del Tribunal Supremo denegando el archivo definitivo de la ejecutoria de la sentencia dictada en causa especial. Alegada vulneración de los derechos a la participación y representación políticas, a la tutela judicial efectiva, a un proceso con todas las garantías y a la legalidad penal: extinción del recurso de amparo por pérdida sobrevenida de su objeto.",
+      "description": "T.C. Sección del Tribunal Constitucional - TRIBUNAL CONSTITUCIONAL - Sentencias - Referencia: BOE-A-2026-25830 - KBytes: 328 - Páginas: 25",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25830",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Pleno. Sentencia 73/2026, de 3 de noviembre de 2026. Recurso de amparo 8514-2024. Promovido por don Oriol Junqueras Vies y don Raül Romeva Rueda en relación con los autos dictados por la Sala de lo Penal del Tribunal Supremo denegando el archivo definitivo de la ejecutoria de la sentencia dictada en causa especial. Alegada vulneración de los derechos a la participación y representación políticas, a la tutela judicial efectiva, de defensa y a la legalidad penal: extinción del recurso de amparo por pérdida sobrevenida de su objeto.",
+      "description": "T.C. Sección del Tribunal Constitucional - TRIBUNAL CONSTITUCIONAL - Sentencias - Referencia: BOE-A-2026-25831 - KBytes: 303 - Páginas: 20",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25831",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Pleno. Sentencia 74/2026, de 3 de noviembre de 2026. Recurso de amparo 1894-2025. Promovido por la Unión Sindical Obrera respecto de la sentencia de la Sección Cuarta de la Sala de lo Contencioso-Administrativo del Tribunal Supremo que confirmó en casación la legalidad de la resolución de la Secretaría de Estado de Transportes, Movilidad y Agenda Urbana en la que se fijaron los servicios mínimos esenciales de prestación obligatoria en el marco de una huelga del personal de servicios de asistencia en tierra de dos compañías aéreas. Vulneración del derecho de huelga: resolución administrativa carente de la concreción necesaria de los criterios aplicables para la determinación del personal encargado de cubrir los servicios mínimos (STC 62/2026). Voto particular.",
+      "description": "T.C. Sección del Tribunal Constitucional - TRIBUNAL CONSTITUCIONAL - Sentencias - Referencia: BOE-A-2026-25832 - KBytes: 287 - Páginas: 19",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25832",
+      "time": "2026-12-07T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
     {
       "title": "Una mujer resulta intoxicada por el humo provocado por el incendio de un teléfono inalámbrico en Narón",
       "description": "Ocurrió en Os Canteiros, en la parroquia naronesa de O Val",
@@ -1780,78 +2662,6 @@
       "description": "La triatleta del Náutico Narón superó a Candice Denizot y Eva Daniels en una prueba que la sitúa dentro de las plazas que dan derecho al billete olímpico",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/06/broche-oro-2026-naronesa-sara-guerrero-alza-copa-mundo-dubai/00031796552516215524138.htm",
       "time": "2026-12-06T10:45:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Plena disponibilidad y alcance global: los buques de guerra con base en Ferrol elevan su perfil",
-      "description": "Las unidades del Arsenal cierran un año de intensa actividad y cambios estratégicos",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/06/plena-disponibilidad-alcance-globlal-buques-guerra-elevan-perfil/0003_202612F6C2991.htm",
-      "time": "2026-12-06T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El Concello de Ferrol celebra el Día del Voluntariado con una entrega de diplomas",
-      "description": "Se reconoció a una veintena de personas voluntarias en el centro cívico de Caranza",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/06/concello-celebra-dia-voluntariado-entrega-diplomas/0003_202612F6C3993.htm",
-      "time": "2026-12-06T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Cabanas licita las obras de aglomerado del acceso a Irís",
-      "description": "Tiene un costo de 41.688,43 euros, destinados a renovar el firme desde el puente de la AP-9 hasta la Escuela de Irís",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cabanas/2026/12/06/cabanas-licita-obras-aglomerado-acceso-iris/0003_202612F6C7993.htm",
-      "time": "2026-12-06T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Carlos Lage: «La Policía Nacional debe ser profesión de riesgo, en una redada te pueden matar»",
-      "description": "El reelegido secretario general del sindicato SUP, con plaza en Ferrol, también reclama más medios y personal para luchar contra la droga en toda Galicia",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/06/policia-nacional-debe-profesion-riesgo-redada-pueden-matar/0003_202612F6C5_COPY992.htm",
-      "time": "2026-12-06T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Las mejores centollas en Ferrol: «Una campaña extraordinaria»",
-      "description": "La calidad del producto está elevando el precio, que alcanza los 25 euros el kilo",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/06/mejores-centollas-ferrol-campana-extraordinaria/0003_202612F6C1991.htm",
-      "time": "2026-12-06T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La Bola de Oro reabre sus puertas en Ferrol: «Quise darle a la gente la ilusión de volver a esta churrería histórica»",
-      "description": "Al frente del proyecto está José Manuel Arias, que ya rescató otros clásicos como El Sur y La Cañita",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/06/quise-darle-gente-ilusion-volver-churreria-historica/0003_202612F6C7992.htm",
-      "time": "2026-12-06T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Mateo Vizoso, desarrollador de videojuegos de Valdoviño: «Con 7 años me regalaron la Nintendo, pero solo podía jugar los fines de semana»",
-      "description": "Junto a Lorenzo Torres, acaba de lanzar su primer videojuego comercial, «Fraga», con personajes de la mitología gallega",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/06/7-anos-me-regalaron-nintendo-solo-jugar-fines-semana/0003_202612F6C12993.htm",
-      "time": "2026-12-06T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Uxía contra el cáncer, un concierto solidario en homenaje a esta joven de O Barqueiro: «Música, forza e memoria»",
-      "description": "Aló Vai, Punta Norte, Xmaseda65 y la discomóvil Sonorama sonarán el 19 de diciembre en el Bar Queiro, para reunir fondos destinados a la investigación",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/manon/2026/12/06/uxia-contra-cancer-concierto-solidario-homenaje-joven-barqueiro/0003_202612F6C7991.htm",
-      "time": "2026-12-06T04:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
