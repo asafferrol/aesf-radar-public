@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T07:53:38.486170+00:00",
-  "count": 296,
+  "generated_at": "2026-12-08T19:53:51.878470+00:00",
+  "count": 298,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -25,6 +25,60 @@
     }
   },
   "items": [
+    {
+      "title": "Intervención policial en la visita del Costa Ártabra infantil al Estudiantes de Lugo",
+      "description": "El club ferrolano, que denuncia un partido marcado por la tensión y los insultos, lamenta la dificultad de formar a los jóvenes en valores cuando «algunos adultos no son capaces de darles el mismo ejemplo»",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/08/intervencion-policial-visita-costa-artabra-infantil-estudiantes-lugo/00031796755450498108727.htm",
+      "time": "2026-12-08T19:02:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Gisela Vázquez deslumbra en el Campeonato de Europa de powerlifting",
+      "description": "La deportista ferrolana, que impulsó a la selección femenina al segundo puesto en Eslovenia, se colgó cuatro medallas",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/08/gisela-vazquez-deslumbra-campeonato-europa-powerlifting/00031796753620736906187.htm",
+      "time": "2026-12-08T18:18:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El Baxi Ferrol desafía al cansancio y al Cadí La Seu en una exigente salida",
+      "description": "Una única victoria separa a ambos equipos, que se verán mañana las caras en una nueva jornada de la Liga Femenina Endesa",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/08/baxi-ferrol-desafia-cansancio-cadi-seu-exigente-salida/00031796751101914162362.htm",
+      "time": "2026-12-08T17:35:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Radiografía de una Liga muy igualada, con el Racing en tierra de nadie",
+      "description": "Con solo siete puntos entre el ascenso y el descenso, los ferrolanos están a dos del «playoff» en una Primera Federación en la que el CD Lugo marca el ritmo",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/08/radiografia-liga-igualada-racing-tierra/00031796738785042504683.htm",
+      "time": "2026-12-08T14:17:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Ferrol aprobará los mayores presupuestos de su historia en un pleno extraordinario",
+      "description": "Las cuentas por 120 millones euros llegan a la sesión de este miércoles con los votos garantizados por la mayoría absoluta del PP",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/08/ferrol-aprobara-mayores-presupuestos-historia-pleno-extraordinario/00031796731516783184989.htm",
+      "time": "2026-12-08T12:19:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El patrullero Centinela vuelve a Ferrol tras casi dos meses de despliegue en Mauritania, Ceuta y el Mediterráneo",
+      "description": "Durante su misión, el buque tuvo que monitorizar el paso de varios mercantes escoltados por unidades navales de Rusia",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/08/patrullero-centinela-vuelve-ferrol-tras-tres-meses-despliegue-mauritania-ceuta-mediterraneo/00031796727600377682686.htm",
+      "time": "2026-12-08T11:11:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "El proyecto de la china SAIC para Ferrol salva sus primeros pasos en Europa",
       "description": "El Gobierno español remitió a la UE la propuesta empresarial, y junto a la compañía y la Xunta trabajan para ampliar la información a Bruselas",
@@ -137,6 +191,15 @@
       "title": "La aldea de O Porto do Cabo, un pequeño Vigo en Navidad",
       "description": "La asociación de vecinos ha ampliado la iluminación, encendida desde el sábado",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/09/aldea-porto-do-cabo-pequeno-vigo-navidad/0003_202612F9C5995.htm",
+      "time": "2026-12-08T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Laurel de Cerdido para cocinas de toda Europa: «El gallego es el mejor»",
+      "description": "Dos vecinas surten de hojas a la empresa Central Galaica, igual que ocurre en Ortigueira, Cariño, San Sadurniño o Moeche",
+      "url": "https://www.lavozdegalicia.es/noticia/somosagro/agricultura/2026/12/09/laurel-cerdido-cocinas-europa-mejor/0003_202612F9C5991.htm",
       "time": "2026-12-08T04:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
@@ -965,6 +1028,15 @@
       "title": "Qué hacer esta semana de puente en la zona de Ferrol: los mercados y talleres navideños llegan a toda la comarca",
       "description": "Las comarcas de Ferrolterra, Eume y Ortegal viven una intensa semana en lo que a ocio se refiere, coincidiendo con los festivos de diciembre",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/07/semana-puente-zona-ferrol/00031796638273698339182.htm",
+      "time": "2026-12-07T15:14:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Qué hacer tras el puente en la zona de Ferrol: talleres navideños y espectáculos familiares desde As Pontes hasta Mañón",
+      "description": "Cada rincón de las comarcas de Ferrolterra, Eume y Ortegal se mete de lleno en la magia de las fiestas, con actividades pensadas especialmente para los niños y niñas",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/07/semana-puente-ferrol-actividades-infantiles/00031796638273698339182.htm",
       "time": "2026-12-07T15:14:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
@@ -2634,60 +2706,6 @@
       "source": "BOE",
       "source_id": "boe",
       "type": "OFICIAL"
-    },
-    {
-      "title": "Fabio González, jugador del Racing: «Debemos hacer autocrítica»",
-      "description": "El capitán, que asumió que el equipo no estuvo a la altura en León, quiso mandar un mensaje de aliento al canterano Mario Vega tras el fallecimiento de su padre",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/06/fabio-gonzalez-jugador-racingdebemos-autocritica/00031796585811176231243.htm",
-      "time": "2026-12-06T19:39:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Marejada para despedir el año en el Racing Club Ferrol",
-      "description": "A la mala imagen ofrecida en León y la salida de las plazas de «playoff» se suma el interrogante sobre el estado de Castro y Ojeda",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/06/marejada-despedir-ano-racing-club-ferrol/00031796582493839126498.htm",
-      "time": "2026-12-06T18:51:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El Tondela de Ignacio Rivera empata con el Penafiel de Juan Carlos Escotet",
-      "description": "Los clubes de los accionistas mayoritarios del Racing y el Dépor se vieron las caras este fin de semana en un partido de la Segunda portuguesa",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/06/tondela-ignacio-rivera-sella-tablas-penafiel-juan-carlos-escotet/00031796577198492167630.htm",
-      "time": "2026-12-06T17:22:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Carmen Bermúdez abre paso al Maniños en la selección gallega de fútbol",
-      "description": "Su convocatoria con la sub-14 es la primera a una jugadora del cuadro fenés: «Un premio enorme ao traballo diario»",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/fene/2026/12/06/carmen-bermudez-abre-paso-maninos-seleccion-gallega-sub-14/00031796574194640847674.htm",
-      "time": "2026-12-06T16:26:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Lucas Rodríguez estrena su internacionalidad con un título",
-      "description": "El canterano de O Parrulo Ferrol ganó el Futsal Love Serbia con la selección sub-19 y David Novoa ya partió rumbo a Macedonia con la absoluta",
-      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/06/lucas-rodriguez-estrena-internacionalidad-titulo/00031796570687196166444.htm",
-      "time": "2026-12-06T15:28:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Broche de oro al 2026 para la naronesa Sara Guerrero, que alza la Copa del Mundo en Dubái",
-      "description": "La triatleta del Náutico Narón superó a Candice Denizot y Eva Daniels en una prueba que la sitúa dentro de las plazas que dan derecho al billete olímpico",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/06/broche-oro-2026-naronesa-sara-guerrero-alza-copa-mundo-dubai/00031796552516215524138.htm",
-      "time": "2026-12-06T10:45:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
     }
   ]
 }
