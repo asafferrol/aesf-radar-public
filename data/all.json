@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T19:53:51.878470+00:00",
-  "count": 298,
+  "generated_at": "2026-12-09T04:27:05.706261+00:00",
+  "count": 175,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -25,6 +25,537 @@
     }
   },
   "items": [
+    {
+      "title": "Cuatro meses más de obras en la calle Rubalcava de Ferrol",
+      "description": "Dos tramos continúan pendientes tras el retraso por la aparición del alcatruz y la ejecución de trabajos no previstos",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/09/cuatro-meses-obras-calle-rubalcava/0003_202612F9C1991.htm",
+      "time": "2026-12-09T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El Concello de Ferrol impulsa diversos procesos de promoción interna para reforzar sus servicios",
+      "description": "Cubrirá plaza de administrativo y en los bomberos por el sistema de concurso-oposición",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/09/concello-impulsa-diversos-procesos-promocion-interna-reforzar-servicios/0003_202612F9C2992.htm",
+      "time": "2026-12-09T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "As áreas rurais de Narón crean unha irmandade para traballar en conxunto",
+      "description": "Os representantes de once asociacións veciñais reunironse para denunicar o «abandono e a discriminación» destas zonas",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/08/as-areas-rurais-naron-crean-unha-irmandade-traballar-conxunto/00031796735247292360436.htm",
+      "time": "2026-12-09T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Criar a un hijo con discapacidad sufriendo discapacidad: «Estaba ingresada con mi niño y yo tenía una operación de por medio»",
+      "description": "Dos madres de Narón cuentan su experiencia como cuidadoras de un menor dependiente",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/08/criar-hijo-discapacidad-sufriendo-discapacidad-ingresada-nino-tenia-operacion-medio/00031796745891686864592.htm",
+      "time": "2026-12-09T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Comida con el alcalde",
+      "description": "Las asociaciones de la zona rural celebran en La Torilla la Festa da Veciñanza, a la que no quiso faltar el regidor ferrolano",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/08/comida-alcalde/00031796753517907211540.htm",
+      "time": "2026-12-09T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Cita musical en la Room",
+      "description": "El cuarteto vasco Ibai García Blues Project actuará este viernes en la sala de conciertos de Ferrol",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/08/cita-musical-room/00031796753372096608260.htm",
+      "time": "2026-12-09T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Homenaje a las mujeres que hicieron progresar Ferrol",
+      "description": "La historiadora Esperanza Piñeiro publica un libro que rescata a las féminas que construyeron la ciudad sin recibir honores por ello",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/08/homenaje-mujeres-hicieron-progresar-ferrol/00031796753114313797350.htm",
+      "time": "2026-12-09T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La perfumería Ébano cierra por jubilación y liquida todo al 50 %: «Nos vamos con pena, pero hay que parar»",
+      "description": "Con tiendas en los barrios Santa Icía (Narón) y Ultramar (Ferrol), este negocio pone fin a 34 años de historia",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/08/perfumeria-ebanocierra-jubilacion-liquida-50-vamos-pena-parar/00031796726146637478302.htm",
+      "time": "2026-12-09T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El belén de Hermy, una maravilla en Cedeira: «Es un homenaje a los viejos oficios»",
+      "description": "Esta cedeiresa ha montado un nacimiento que ocupa veinte metros cuadrados, con ayuda de su familia y en memoria de su abuelo Manolo de Cesárea",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cedeira/2026/12/09/belen-hermy-cedeira-homenaje-viejos-oficios/0003_202612F9C6992.htm",
+      "time": "2026-12-09T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La Blas de Lezo, con base en Ferrol, culmina su labor como escudo antiaéreo para la OTAN",
+      "description": "La fragata F-103 encara la recta final de su misión en el mar Tirreno",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/09/blas-lezo-culmina-labor-escudo-antiaereo-otan/0003_202612F9C3991.htm",
+      "time": "2026-12-09T03:55:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La luz del faro de Estaca de Bares, con 175 años de historia, gana potencia y fiabilidad: «Es el más emblemático»",
+      "description": "La Autoridad Portuaria Ferrol-San Cibrao renueva el equipo de la quinta torre más antigua de toda España",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/manon/2026/12/09/luz-faro-estaca-bares-175-anos-gana-potencia-seguridad/0003_202612F9C6991.htm",
+      "time": "2026-12-09T03:50:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "ORDEN de 1 de diciembre de 2026 por la que se dispone la renovación de una vocal del Consejo de Administración de la Autoridad Portuaria de Vilagarcía de Arousa.",
+      "description": "b) Nombramientos Consellería del Mar",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0427-021226-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ORDEN de 2 de diciembre de 2026 por la que se concede la Cruz de plata de la Xunta de Galicia al mérito policial, la Cruz de bronce de la Xunta de Galicia al servicio policial, los distintivos de permanencia y las distinciones honoríficas al personal de la Unidad del Cuerpo Nacional de Policía adscrita a la Comunidad Autónoma de Galicia y a las personas y unidades que colaboran con ella.",
+      "description": "III. Otras disposiciones Consellería de Presidencia, Justicia y Deportes",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0759-021226-0007_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 30 de noviembre de 2026 por la que se adjudican las ayudas destinadas a personas tituladas universitarias en situación de desempleo para la matrícula en un máster universitario oficial ofertado por las universidades del Sistema universitario de Galicia en el curso académico 2026/27, convocadas por la Orden de 5 de agosto de 2026.",
+      "description": "III. Otras disposiciones Consellería de Educación, Ciencia, Universidades y Formación Profesional",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0761-011226-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "CORRECCIÓN DE ERRORES. Resolución de 15 de octubre de 2026, de la Secretaría General de Empleo y Relaciones Laborales, por la que se da publicidad a las fiestas laborales de carácter local para el año 2027, correspondientes a los ayuntamientos de las cuatro provincias de la Comunidad Autónoma de Galicia.",
+      "description": "III. Otras disposiciones Consellería de Empleo, Comercio y Emigración",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0767-021226-0002_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "CORRECCIÓN DE ERRORES. Resolución de 20 de noviembre de 2026 por la que se da publicidad a las ayudas concedidas y denegadas para la mejora de las estructuras de producción de las explotaciones agrarias, correspondientes a la subintervención 68411_01, Inversiones en explotaciones (código de procedimiento MR405D), de la convocatoria del año 2026, al amparo de la Orden de 11 de mayo de 2026.",
+      "description": "III. Otras disposiciones Consellería del Medio Rural",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0426-301126-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 30 de noviembre de 2026 por la que se declara de interés gallego la Fundación Beira y se ordena su inscripción en el Registro de Fundaciones de Interés Gallego.",
+      "description": "III. Otras disposiciones Consellería del Mar",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0427-011226-0002_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 1 de diciembre de 2026, de la Secretaría General Técnica de la Consellería del Mar, por la que se da publicidad a cuatro encargos al medio propio Fundación Centro Tecnológico del Mar (Cetmar) para ejecutar durante los años 2026, 2027, 2028 y 2029.",
+      "description": "III. Otras disposiciones Consellería del Mar",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0427-011226-0003_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 26 de noviembre de 2026, conjunta de la Agencia para la Modernización Tecnológica de Galicia y de la Secretaría General Técnica de la Consellería de Presidencia, Justicia y Deportes, por la que se declaran actuaciones administrativas automatizadas en el ámbito de los trámites realizados en la sede electrónica de la Xunta de Galicia por personal funcionario público habilitado.",
+      "description": "III. Otras disposiciones Agencia para la Modernización Tecnológica de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0177-011226-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 2 de diciembre de 2026 por la que se da publicidad a la resolución de concesión de las ayudas a proyectos de descarbonización y renovación industrial de industrias tractoras en las comarcas afectadas por el cierre de las centrales térmicas, cofinanciadas por la Unión Europea en el marco del Programa del Fondo de Transición Justa de España 2021-2027. Territorio P2 A Coruña, para el año 2026 (código de procedimiento IG408N).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioO92-031226-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 2 de diciembre de 2026, de la Dirección General de Empleo Público y Administración de Personal, por la que se aprueban y se hacen públicos los listados provisionales de personas admitidas y excluidas en el proceso selectivo para el ingreso, mediante el sistema de oposición, por el turno de acceso libre y promoción interna, en el cuerpo facultativo superior de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo A1, escala de ingenieros/as, especialidad de ingeniería de caminos, canales y puertos, convocado por la Resolución de 3 de julio de 2026 (Diario Oficial de Galicia número 128, de 10 de julio).",
+      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0597-021226-0005_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 3 de diciembre de 2026 por la que se resuelve el concurso específico para la provisión de puestos de trabajo vacantes en la Consellería de Hacienda y Administración Pública, convocado por la Resolución de 12 de mayo de 2026 (Diario Oficial de Galicia número 92, de 20 de mayo).",
+      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0597-031226-0002_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 3 de diciembre de 2026 por la que se resuelve el concurso específico para la provisión de puestos de trabajo vacantes en la Agencia Tributaria de Galicia convocado por la Resolución de 12 de mayo de 2026 (Diario Oficial de Galicia número 92, de 20 de mayo).",
+      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0597-031226-0003_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 1 de diciembre de 2026, de la Gerencia del Área Sanitaria de Ferrol, por el que se da publicidad a la resolución de la misma fecha para la provisión, por el sistema de concurso de méritos, de un puesto de jefe/a de grupo (Punto de Acreditación Electrónica).",
+      "description": "IV. Oposiciones y concursos Servicio Gallego de Salud",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0003-011226-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 1 de diciembre de 2026 por la que se anuncia la convocatoria pública para la provisión de tres puestos mediante el sistema de libre designación.",
+      "description": "IV. Oposiciones y concursos Universidad de A Coruña",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG2017-021226-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 18 de noviembre de 2026 por el que se da publicidad a la resolución de la misma fecha, por la que se convoca un concurso público de una plaza de profesorado asociado.",
+      "description": "IV. Oposiciones y concursos Universidad de A Coruña",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG2017-011226-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 25 de noviembre de 2026 por el que se da publicidad a la resolución de la misma fecha por la que se convoca un concurso público para la elaboración de bolsas de empleo para profesorado sustituto.",
+      "description": "IV. Oposiciones y concursos Universidad de A Coruña",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG2017-011226-0002_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ACUERDO de 12 de noviembre de 2026, del Departamento Territorial de A Coruña, de redacción de las actas previas a la ocupación de bienes y derechos afectados por una instalación eléctrica en el ayuntamiento de Narón (expediente IN407A 2026/139-1).",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0763-171126-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ACUERDO de 13 de noviembre de 2026, del Departamento Territorial de Ourense, por el que se someten a información pública las solicitudes de autorización administrativa previa, de autorización administrativa de construcción y de declaración de utilidad pública, en concreto, con la necesidad de urgente ocupación, de una instalación eléctrica en el ayuntamiento de O Barco de Valdeorras (expediente IN407A 2026/134-3).",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0763-181126-0003_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ACUERDO de 13 de noviembre de 2026, del Departamento Territorial de Ourense, por el que se someten a información pública las solicitudes de autorización administrativa previa, de autorización administrativa de construcción y de declaración de utilidad pública, en concreto, con la necesidad de urgente ocupación, de una instalación eléctrica en el ayuntamiento de Cartelle (expediente IN407A 2026/133-3).",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0763-171126-0010_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ACUERDO de 13 de noviembre de 2026, del Departamento Territorial de Ourense, por el que se someten a información pública las solicitudes de autorización administrativa previa, de autorización administrativa de construcción y de declaración de utilidad pública, en concreto, con la necesidad de urgente ocupación, de una instalación eléctrica en el ayuntamiento de San Cibrao das Viñas (expediente IN407A 2026/132-3).",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0763-171126-0004_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ACUERDO de 16 de noviembre de 2026, del Departamento Territorial de A Coruña, de redacción de las actas previas a la ocupación de bienes y derechos afectados por una instalación eléctrica, en el ayuntamiento de Boiro (expediente IN407A 2024/277-1).",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0763-181126-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 27 de octubre de 2026, del Departamento Territorial de Pontevedra, por la que se concede la autorización administrativa previa y de construcción de una instalación eléctrica en el ayuntamiento de Tui (expediente IN407A 2026/137-4).",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0763-281026-0004_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 11 de noviembre de 2026, del Departamento Territorial de Pontevedra, por la que se concede la autorización administrativa previa y de construcción de una instalación eléctrica en el ayuntamiento de Sanxenxo (expediente IN407A 2026/205-4).",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0763-121126-0005_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 12 de noviembre de 2026, del Departamento Territorial de Pontevedra, por la que se concede la autorización administrativa previa y de construcción de una instalación eléctrica en el ayuntamiento de Sanxenxo (expediente IN407A 2026/174-4).",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0763-171126-0007_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 12 de noviembre de 2026, del Departamento Territorial de Pontevedra, por la que se concede la autorización administrativa previa y de construcción de una instalación eléctrica en el ayuntamiento de Vigo (expediente IN407A 2026/173-4).",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0763-171126-0006_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 12 de noviembre de 2026, del Departamento Territorial de Pontevedra, por la que se concede la autorización administrativa previa y de construcción de una instalación eléctrica en el ayuntamiento de Tui (expediente IN407A 2026/136-4).",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0763-161126-0003_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 13 de noviembre de 2026, del Departamento Territorial de Pontevedra, por la que se conceden las autorizaciones administrativas previa y de construcción de una instalación eléctrica en el ayuntamiento de Crecente (expediente IN407A 2026/186-4).",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0763-171126-0008_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 16 de noviembre de 2026, del Departamento Territorial de Pontevedra, por la que se concede la autorización administrativa previa y de construcción de una instalación eléctrica en el ayuntamiento de Mos (expediente IN407A 2026/158-4).",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0763-171126-0009_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 13 de noviembre de 2026, de la Dirección General de Energías Renovables y Cambio Climático, por la que se somete a información pública la solicitud de las autorizaciones administrativas previa y de construcción, y el estudio de impacto ambiental (EIA), del proyecto de modificación sustancial del parque eólico Repotenciación Careón y de sus infraestructuras de evacuación, sitos en los ayuntamientos de Melide y Toques (A Coruña) y Palas de Rei (Lugo), promovido por Energías Especiales de Careón, S.A. (expediente IN408A/2026/004).",
+      "description": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0760-161126-0003_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 23 de noviembre de 2026, del Departamento Territorial de A Coruña, por el que se emplaza a las personas interesadas para ser notificadas por comparecencia en el expediente en materia de residuos CO-RES-2026-052 y tres más.",
+      "description": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0760-251126-0003_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 25 de noviembre de 2026, del Departamento Territorial de Lugo, por el que se comunica a los posibles titulares de derechos e intereses el inicio del procedimiento de segregación de terrenos del Tecor O Faisán (LU10180) (expediente 2025_02).",
+      "description": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0760-251126-0008_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 10 de noviembre de 2026, de la Dirección General de Ganadería, Agricultura e Industrias Agroalimentarias, por el que se somete a información pública el proyecto de ampliación de una explotación avícola en régimen intensivo hasta las 73.530 plazas de pollos de engorde, en el lugar de Santo Estevo, parroquia de Couso de Limia, ayuntamiento de Sandiás (expediente MR2025/008).",
+      "description": "a) Administración autonómica Consellería del Medio Rural",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0426-101126-0002_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 6 de noviembre de 2026, del Servicio Territorial de la Zona Hidrográfica de Galicia Sur, por el que se somete a información pública una solicitud de concesión de aguas en el ayuntamiento de Cuntis (expediente DH.A36.110641).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioO143-091126-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 10 de noviembre de 2026, del Servicio Territorial de la Zona Hidrográfica de Galicia Centro, por el que se somete a información pública la modificación de una solicitud de concesión de aguas en el ayuntamiento de O Porto do Son (expediente DH.A15.95519).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioO143-131126-0004_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 18 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se publica la resolución por la que se autoriza la modificación de las características de la concesión relativa al aprovechamiento hidroeléctrico de Santa Uxía, en el río Xallas, ayuntamiento de Dumbría, A Coruña.",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioO143-191126-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 24 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifican los trámites de audiencia de expedientes de extinción de concesiones de aguas (expediente E-2010-C y dos más).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioO143-251126-0014_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 24 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifica el trámite de audiencia de expediente de extinción de concesión de aguas (expediente E-1178-P).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioO143-251126-0013_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 24 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifica el trámite de audiencia de expediente de extinción de concesión de aguas (expediente DH.A36.12009).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioO143-251126-0012_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 24 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se somete a información pública los expedientes de extinción por caducidad de concesiones de aguas (expediente E-36-709-C y nueve más).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioO143-251126-0011_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 24 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se somete a información pública los expedientes de extinción por caducidad de concesiones de aguas (expediente E-965-C y seis más).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioO143-251126-0010_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 25 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifican las comunicaciones de la información existente en el Registro de Aguas (expediente DH.C15.1091 y setenta y cuatro más).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioO143-251126-0016_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 2 de diciembre de 2026, de la Dirección General de Recursos Humanos, por la que se emplaza a las partes interesadas en el recurso contencioso-administrativo que se tramita en el Tribunal Superior de Justicia de Galicia, Sala de lo Contencioso-Administrativo, Sección Primera, procedimiento ordinario 313/2026.",
+      "description": "a) Administración autonómica Servicio Gallego de Salud",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0003-031226-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "EDICTO de publicidad de las bases de la convocatoria para proveer una plaza de trabajador/a social incluida en la oferta pública de empleo de 2026.",
+      "description": "b) Administración local Ayuntamiento de Ares",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioL104-171126-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de ejecución subsidiaria de orden de gestión de la biomasa.",
+      "description": "b) Administración local Ayuntamiento de Arteixo",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioL105-181126-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de nombramiento de funcionario de carrera técnica de la Administración general.",
+      "description": "b) Administración local Ayuntamiento de Chantada",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioL416-171126-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de notificación de la comunicación y requerimiento para recordar el cumplimiento del deber de gestión de la biomasa vegeral y retirada de especies arbóreas de notificaciones a personas desconocidas (expediente 2026040319).",
+      "description": "b) Administración local Ayuntamiento de Ourense",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioL354-171126-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de convocatoria para proveer varias plazas de personal de la oferta de empleo público 2026.",
+      "description": "b) Administración local Mancomunidad Intermunicipal Voluntaria de O Ribeiro",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0417-021226-0001_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de disolución de la cooperativa y nombramiento de liquidadores.",
+      "description": "c) Otros anuncios Funeraria Pena da Sela, S. Coop. Galega",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0997-171126-1_es.html",
+      "time": "2026-12-08T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
     {
       "title": "Intervención policial en la visita del Costa Ártabra infantil al Estudiantes de Lugo",
       "description": "El club ferrolano, que denuncia un partido marcado por la tensión y los insultos, lamenta la dificultad de formar a los jóvenes en valores cuando «algunos adultos no son capaces de darles el mismo ejemplo»",
@@ -1068,1644 +1599,6 @@
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
-    },
-    {
-      "title": "Ferrol se llena por el puente: «Hay un ambiente entrañable, la ciudad está preciosa»",
-      "description": "Vecinos y visitantes disfrutan del puente de diciembre con cuatro mercadillos instalados a la vez",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/07/ambiente-entranable-ferrol-precioso/0003_202612F7C1992.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Ares lanza la campaña «MercAres» para dinamizar el comercio local",
-      "description": "Se repartirán vales-rasca con premios directos de hasta 500 euros para reinvertir en los establecimientos adheridos",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/07/ares-lanza-campana-mercares-dinamizar-comercio-local/0003_202612F7C4993.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Neda pone en servicio la nueva calle que une O Camiño Vello y A Bacela",
-      "description": "El antiguo acceso peatonal dio paso a una calle de algo más de 50 metros de longitud",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/neda/2026/12/07/neda-pone-servicio-nueva-calle-une-camino-vello-bacela/0003_202612F7C4992.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Jóvenes atrapados en los extremos",
-      "description": "La polarización de los adolescentes es reflejo de un malestar global",
-      "url": "https://www.lavozdegalicia.es/noticia/coruna/coruna/2026/12/07/jovenes-atrapados-extremos/0003_202612H7C4991.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El Cuarteto Gerhard inaugura el Año Beethoven en Ferrol",
-      "description": "La Filarmónica Ferrolana organiza un concierto para este miércoles",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/07/musica-cuarteto-gerhard-inaugura-miercoles-ano-beethoven/0003_202612F7C2992.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Ignacio Fernández, uno de los últimos veinte fareros que quedan en España: «La luz de un faro nunca debe apagarse»",
-      "description": "Este madrileño se jubila tras 40 años velando por las señales marítimas de la Autoridad Portuaria Ferrol-San Cibrao",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/07/luz-faro-nunca-debe-apagarse/0003_202612F7C3991.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Elena Brozos, oncóloga: «El ejercicio evita que una persona con cáncer sienta que está enferma»",
-      "description": "Ofrecerá una charla este jueves en Fene sobre la importancia de mantenerse activo antes, durante y después de un proceso oncológico",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/06/elena-brozos-oncologa-ejercicio-evita-persona-cancer-sienta-enferma/00031796564353948968983.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Presentación del nuevo libro de Alfredo Vigo Trasancos",
-      "description": "«Cuando todo en Ferrol comenzó» profundiza en los orígenes urbanísticos y arquitectónicos de la ciudad en el siglo XVIII",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/07/literatura-presentacion-nuevo-libro-alfredo-vigo-trasancos/0003_202612F7C2_COPY993.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La Navidad se enciende en el puerto de Ferrol",
-      "description": "La Autoridad Portuaria ha puesto en marcha la decoración en Curuxeiras, que incluye un árbol de seis metros de altura y un trineo de Papa Noel",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/07/navidad-enciende-puerto/0003_202612F7C2991.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El doctor Pereira, Hijo Predilecto de Pontedeume, «pola súa dedicación, proximidade e compromiso coa veciñanza»",
-      "description": "Originario de Becerreá, agradeció el reconocimiento y las múltiples muestras de cariño recibidas",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/pontedeume/2026/12/05/doctor-pereira-hijo-predilecto-pontedeume-span-langglpola-sua-dedicacion-proximidade-compromiso-coa-vecinanzaspan/00031796509616373188670.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Magia en el teatro Jofre con Galicia Ilusiona",
-      "description": "Ferrol acogió cuatro galas del festival a lo largo del fin de semana",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/07/galicia-ilusiona-magia-jofre/0003_202612F7C8991.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Día del Voluntario en Ferrol",
-      "description": "Un total de 20 personas fueron homenajeadas el pasado sábado en el centro cívico de Caranza",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/06/dia-voluntario-ferrol/00031796589000552737546.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El nuevo Mufer: un museo para presumir de Ferrol",
-      "description": "La ciudad abrirá a principios de año su nuevo exponente cultural con lo mejor de la pintura del siglo XIX y XX, de Pérez Villamil a Máximo Ramos",
-      "url": "https://www.lavozdegalicia.es/noticia/cultura/2026/12/07/museo-presumir-ferrol/0003_202612O7P28991.htm",
-      "time": "2026-12-07T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "ORDEN de 3 de diciembre de 2026 por la que se nombra director territorial en la provincia de Ourense a Juan José Gómez Fernández.",
-      "description": "b) Nombramientos Consellería de Medio Ambiente y Cambio Climático",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-031226-0002_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "CORRECCIÓN DE ERRORES. Orden de 10 de noviembre de 2026 por la que se clasifica de interés para el desarrollo rural de Galicia la Fundación Montes de Vigo 2046.",
-      "description": "III. Otras disposiciones Consellería de Presidencia, Justicia y Deportes",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0759-301126-0002_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 24 de noviembre de 2026, de la Dirección General de Relaciones Exteriores y con la Unión Europea, por la que se hacen públicas las becas concedidas al amparo de la Orden de 20 de marzo de 2026 por la que se establecen las bases reguladoras para la concesión de becas para la formación de personas expertas en cooperación internacional para el desarrollo, y se procede a su convocatoria para el año 2026 (código de procedimiento PR809A).",
-      "description": "III. Otras disposiciones Consellería de Presidencia, Justicia y Deportes",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0759-271126-0005_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 1 de diciembre de 2026, de la Dirección General de Familia, Infancia y Dinamización Demográfica, por la que se publica la Resolución de 26 de noviembre de 2026 de selección de entidad privada sin ánimo de lucro en el procedimiento de asignación del concierto social para la ejecución del Programa de adopciones especiales (código de procedimiento BS214F).",
-      "description": "III. Otras disposiciones Consellería de Política Social e Igualdad",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0762-011226-0005_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 26 de noviembre de 2026, de la Dirección General de Centros y Recursos Humanos, por la que se dispone la publicación en el Diario Oficial de Galicia del convenio firmado entre el Ministerio de Educación, Formación Profesional y Deportes y la Xunta de Galicia para la continuidad de los estudios de lengua y literatura gallega en el centro Vicente Cañada Blanch de Londres.",
-      "description": "III. Otras disposiciones Consellería de Educación, Ciencia, Universidades y Formación Profesional",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0761-301126-0002_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 27 de noviembre de 2026 por la que se renueva la vigencia de la acreditación del Campus Auga como campus de especialización del Sistema universitario de Galicia, de acuerdo con el procedimiento establecido en la Orden de 10 de septiembre de 2019 y las modificaciones establecidas en la Orden de 17 de abril de 2024 que regulan el procedimiento.",
-      "description": "III. Otras disposiciones Consellería de Educación, Ciencia, Universidades y Formación Profesional",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0761-301126-0001_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 30 de noviembre de 2026 por la que se modifica parcialmente la Resolución de 24 de julio de 2026 de concesión de las ayudas convocadas por la Orden de 19 de diciembre de 2025 que estableció las bases para la concesión, en régimen de concurrencia competitiva, de las ayudas de apoyo a la etapa predoctoral en las universidades del Sistema universitario de Galicia (SUG), en los organismos públicos de investigación de Galicia y en otras entidades del Sistema gallego de I+D+i, y por la que se procede a su convocatoria para el ejercicio 2026 (códigos de procedimiento ED481A e IN606A).",
-      "description": "III. Otras disposiciones Consellería de Educación, Ciencia, Universidades y Formación Profesional",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0761-301126-0003_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 30 de noviembre de 2026 por la que se modifica parcialmente la Resolución de 24 de julio de 2026 por la que se adjudican las ayudas de la Orden de 17 de diciembre de 2025 por la que se establecen las bases para la concesión, en régimen de concurrencia competitiva, de las ayudas de apoyo a la etapa de formación posdoctoral en las universidades del SUG, en los organismos públicos de investigación de Galicia y en otras entidades del Sistema de I+D+i gallego, y se procede a su convocatoria para el año 2026 (códigos de procedimiento ED481B e IN606B).",
-      "description": "III. Otras disposiciones Consellería de Educación, Ciencia, Universidades y Formación Profesional",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0761-301126-0004_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 24 de noviembre de 2026 por la que se da publicidad a las ayudas concedidas al amparo de la Orden de 14 de julio de 2026 por la que se establecen las bases reguladoras para la concesión de subvenciones a empresas privadas, en régimen de concurrencia competitiva, para el fomento de la sostenibilidad en el desarrollo de la actividad industrial del sector de los recursos naturales en Galicia, y se convocan para el año 2026 (código de procedimiento IN308D).",
-      "description": "III. Otras disposiciones Consellería de Economía e Industria",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0763-271126-0001_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ORDEN de 30 de noviembre de 2026 por la que se resuelve la convocatoria pública para la provisión, por el sistema de libre designación, de un puesto de trabajo vacante en la Delegación Territorial de Vigo, anunciada por la Orden de 27 de octubre de 2026 (código del puesto PX.C99.00.000.36560.010).",
-      "description": "IV. Oposiciones y concursos Consellería de Presidencia, Justicia y Deportes",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0759-301126-0001_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 25 de noviembre de 2026, de la Dirección General de Empleo Público y Administración de Personal, por la que se excluye a una persona aspirante del proceso selectivo para el ingreso, por el turno de acceso libre y de promoción interna, en el cuerpo de auxiliares de carácter técnico de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo C2, escala de auxiliar de archivos, bibliotecas y museos, especialidad de archivos y bibliotecas, convocado mediante la Resolución de 15 de noviembre de 2023 (Diario Oficial de Galicia número 221, de 21 de noviembre).",
-      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0597-021226-0008_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 2 de diciembre de 2026, del tribunal encargado de calificar el proceso selectivo para el ingreso, por el turno de acceso libre y de promoción interna, en el cuerpo de auxiliares de carácter técnico de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo C2, escala de auxiliar de archivos, bibliotecas y museos, especialidad de archivos y bibliotecas, convocado mediante la Resolución de 15 de noviembre de 2023 (Diario Oficial de Galicia número 221, de 21 de noviembre), por la que se hace pública la relación de una nueva persona aspirante que superó el proceso selectivo y se modifica el orden en la relación de aspirantes que lo superaron.",
-      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0597-021226-0009_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 3 de diciembre de 2026 por la que se modifica la Resolución de 25 de noviembre de 2026 por la que se convoca para la elección de destino definitivo a las personas aspirantes que superaron el proceso selectivo para el ingreso mediante el sistema de oposición, por los turnos de acceso libre y promoción interna, en el cuerpo de ayudantes de carácter facultativo de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo C1, escala operativa del Servicio de Guardacostas de Galicia, especialidad de patrón, convocado por la Resolución de 14 de mayo de 2025 (Diario Oficial de Galicia número 98, de 23 de mayo).",
-      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0597-041226-0001_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 3 de diciembre de 2026 por la que se nombra el tribunal que deberá calificar el proceso selectivo para el ingreso, mediante el sistema de oposición, por el turno de acceso libre y promoción interna, en el cuerpo facultativo superior de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo A1, escala de ingenieros/as, especialidad ingeniería de caminos, canales y puertos.",
-      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0597-031226-0006_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 3 de diciembre de 2026 por la que se nombra el tribunal que deberá calificar el proceso selectivo para el ingreso, por el turno de acceso libre y de promoción interna, en el cuerpo de ayudantes de carácter facultativo de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo C1, escala técnica de análisis de laboratorio.",
-      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0597-031226-0007_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 4 de diciembre de 2026, de la Dirección General de Empleo Público y Administración de Personal, por la que se aprueba la relación provisional de personas admitidas y excluidas del concurso para la provisión de puestos de trabajo vacantes del cuerpo superior, escala superior de sistemas y tecnologías de la información; cuerpo de gestión, escala de gestión de sistemas y tecnologías de la información; y cuerpo administrativo, escala de técnica/o especialista en tecnologías y sistemas de la información de la Administración general de la Comunidad Autónoma de Galicia.",
-      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0597-021226-0006_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 30 de noviembre de 2026, de la Gerencia del Área Sanitaria de Vigo, por el que se da publicidad a la Resolución CM 15/2026, de la misma fecha, por la que se convoca la provisión, por el sistema de concurso de méritos, de un puesto de jefe/a de grupo de personal de gestión y servicios de centros de salud.",
-      "description": "IV. Oposiciones y concursos Servicio Gallego de Salud",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0003-301126-0001_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 20 de noviembre de 2026, del Departamento Territorial de Pontevedra, por el que se notifica la resolución de inscripción en el Registro de Parejas de Hecho de Galicia (expediente PO-PR212A/2026/03376).",
-      "description": "a) Administración autonómica Consellería de Presidencia, Justicia y Deportes",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0759-241126-0002_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 23 de noviembre de 2026, del Departamento Territorial de Lugo, por el que se notifica a las personas solicitantes del derecho de asistencia jurídica gratuita el requerimiento de documentación acordado por la Comisión de Asistencia Jurídica Gratuita de Lugo en el expediente PR204A 2026/4639-2 y uno más.",
-      "description": "a) Administración autonómica Consellería de Presidencia, Justicia y Deportes",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0759-241126-0003_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 26 de noviembre de 2026, del Departamento Territorial de Lugo, por el que se notifica la propuesta de resolución del expediente sancionador de personas usuarias de los servicios sociales de Galicia (expediente 2026-08).",
-      "description": "a) Administración autonómica Consellería de Política Social e Igualdad",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0762-021226-0002_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ACUERDO de 12 de noviembre de 2026, del Departamento Territorial de A Coruña, de redacción de las actas previas a la ocupación de bienes y derechos afectados por una instalación eléctrica en el ayuntamiento de A Pobra do Caramiñal (expediente IN407A 2025/126-1).",
-      "description": "a) Administración autonómica Consellería de Economía e Industria",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0763-161126-0009_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 12 de noviembre de 2026, del Departamento Territorial de Pontevedra, por la que se conceden las autorizaciones administrativas previa y de construcción de una instalación eléctrica en el ayuntamiento de Vilaboa (expediente IN407A 2026/165-4).",
-      "description": "a) Administración autonómica Consellería de Economía e Industria",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0763-161126-0008_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 12 de noviembre de 2026, del Departamento Territorial de Pontevedra, por la que se conceden las autorizaciones administrativas previa y de construcción de una instalación eléctrica en el ayuntamiento de O Porriño (expediente IN407A 2026/163-4).",
-      "description": "a) Administración autonómica Consellería de Economía e Industria",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0763-161126-0007_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 12 de noviembre de 2026, del Departamento Territorial de Pontevedra, por la que se conceden las autorizaciones administrativas previa y de construcción de una instalación eléctrica en el ayuntamiento de Sanxenxo (expediente IN407A 2026/149-4).",
-      "description": "a) Administración autonómica Consellería de Economía e Industria",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0763-161126-0006_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 12 de noviembre de 2026, del Departamento Territorial de Pontevedra, por la que se conceden las autorizaciones administrativas previa y de construcción de una instalación eléctrica en el ayuntamiento de O Campo Lameiro (expediente IN407A 2026/145-4).",
-      "description": "a) Administración autonómica Consellería de Economía e Industria",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0763-161126-0005_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 12 de noviembre de 2026, del Departamento Territorial de Pontevedra, por la que se conceden las autorizaciones administrativas previa y de construcción de una instalación eléctrica en el ayuntamiento de Vigo (expediente IN407A 2026/035-4).",
-      "description": "a) Administración autonómica Consellería de Economía e Industria",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0763-161126-0002_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "EXTRACTO de la Resolución de 24 de noviembre de 2026, de la Dirección General de Energías Renovables y Cambio Climático, por la que se archiva el expediente instruido para el parque eólico Nao 19, emplazado en el ayuntamiento de Oia (Pontevedra) y promovido por Savanna Power Solar 22, S.L. (expediente IN408A/2024/011).",
-      "description": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0007_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "EXTRACTO de la Resolución de 24 de noviembre de 2026, de la Dirección General de Energías Renovables y Cambio Climático, por la que se archiva el expediente instruido para el parque eólico Cote 25, emplazado en el ayuntamiento de Oia (Pontevedra) y promovido por Arena Power Solar 9, S.L.U. (expediente IN408A 2024/013).",
-      "description": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0006_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "EXTRACTO de la Resolución de 24 de noviembre de 2026, de la Dirección General de Energías Renovables y Cambio Climático, por la que se archiva el expediente instruido para el parque eólico Galera 25, emplazado en el ayuntamiento de Oia (Pontevedra) y promovido por Arena Power Solar 9, S.L.U. (expediente IN408A 2024/014).",
-      "description": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0005_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "EXTRACTO de la Resolución de 24 de noviembre de 2026, de la Dirección General de Energías Renovables y Cambio Climático, por la que se archiva el expediente instruido para el parque eólico Margarita 18, emplazado en el ayuntamiento de Oia (Pontevedra) y promovido por Savanna Power Solar 21, S.L. (expediente IN408A/2024/012).",
-      "description": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0004_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 23 de noviembre de 2026, de la Dirección General de Calidad Ambiental y Sostenibilidad, por el que se da publicidad a la resolución de caducidad de la autorización ambiental integrada otorgada a Ganadería Federico, S.C., para la explotación de ceba de cerdos en Pazos, en el municipio de Rodeiro (Pontevedra).",
-      "description": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0002_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 24 de noviembre de 2026, del Departamento Territorial de A Coruña, por el que se notifica la resolución del expediente sancionador en el orden social RL 2026/0534-1.",
-      "description": "a) Administración autonómica Consellería de Empleo, Comercio y Emigración",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0767-251126-0001_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 18 de noviembre de 2026 por el que se publica la resolución de las ayudas concedidas y desestimadas al amparo de la Orden de 19 de diciembre de 2025 por la que se establecen las bases reguladoras de las ayudas, en concurrencia competitiva, para la silvicultura productiva de coníferas y para las actuaciones silvícolas con objetivos medioambientales y no productivos en frondosas y en la rehabilitación de sotos de castaños, cofinanciadas por el Fondo Europeo Agrícola de Desarrollo Rural (Feader) en el marco del Plan estratégico de la política agrícola común de España para el período 2023-2027, y se convocan para el año 2026 (código de procedimiento MR605C).",
-      "description": "a) Administración autonómica Consellería del Medio Rural",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0426-201126-0001_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 20 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifican los trámites de audiencia de expedientes de extinción de concesiones de aguas (expediente DH.A36.09616 y dos más).",
-      "description": "a) Administración autonómica Augas de Galicia",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0005_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 20 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifica el trámite de audiencia de expediente de extinción de concesión de aguas (expediente E-53-456-C).",
-      "description": "a) Administración autonómica Augas de Galicia",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0004_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 20 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifican los trámites de audiencia de expedientes de extinción de concesiones de aguas (expediente DH.A15.8986 y uno más).",
-      "description": "a) Administración autonómica Augas de Galicia",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0003_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 20 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifican los trámites de audiencia de expedientes de extinción de concesiones de aguas (expediente DH.A36.5425 y uno más).",
-      "description": "a) Administración autonómica Augas de Galicia",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0002_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 23 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se somete a información pública el expediente de extinción por caducidad de concesión de aguas correspondiente al expediente E-159-C (DH.T15.8467).",
-      "description": "a) Administración autonómica Augas de Galicia",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0007_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 23 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se somete a información pública el expediente de extinción por la caducidad de la concesión de aguas (expediente 1894-F-341).",
-      "description": "a) Administración autonómica Augas de Galicia",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0006_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 23 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifican las comunicaciones de la información existente en el Registro de Aguas (expediente DH.C15.1056 y setenta y cuatro más).",
-      "description": "a) Administración autonómica Augas de Galicia",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0001_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 24 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifican los oficios de citación de visitas de reconocimiento sobre el terreno de expedientes de extinción de concesiones de aguas (expediente E-1772-C y veinte más).",
-      "description": "a) Administración autonómica Augas de Galicia",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0009_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "RESOLUCIÓN de 23 de noviembre de 2026, del Servicio Provincial de Ourense, por la que se señala la fecha para el levantamiento de actas previas a la ocupación y formalización de actas de ocupación de los bienes y derechos afectados por el proyecto de trazado de la mejora de la seguridad viaria en la OU-540 en A Manchica, de clave OU/23/099.06, en el ayuntamiento de A Merca.",
-      "description": "a) Administración autonómica Agencia Gallega de Infraestructuras",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0181-241126-0001_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 23 de noviembre de 2026, del Área Provincial de A Coruña, por el que se emplaza a las personas interesadas para ser notificadas por comparecencia en el expediente con número de credencial/expediente VI428C-100152 y diecisiete más.",
-      "description": "a) Administración autonómica Instituto Gallego de la Vivienda y Suelo",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioC3Q2-241126-0001_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de 24 de noviembre de 2026, del Área Provincial de A Coruña, por el que se emplaza a las personas interesadas para ser notificadas por comparecencia en varios expedientes sancionadores.",
-      "description": "a) Administración autonómica Instituto Gallego de la Vivienda y Suelo",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioC3Q2-241126-0004_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de notificación del requerimiento de la gestión de la biomasa a varios titulares previa notificación infructuosa.",
-      "description": "b) Administración local Ayuntamiento de Moaña",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioL229-101126-0001_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de la convocatoria para cubrir, por personal funcionario de carrera, una plaza de técnico/a de personal.",
-      "description": "b) Administración local Ayuntamiento de Oleiros",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioL158-161126-0001_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de disolución de la cooperativa.",
-      "description": "c) Otros anuncios Alvariza Colaborativas, S. Coop. Galega",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0996-171126-1_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "ANUNCIO de disolución, liquidación y extinción de la cooperativa.",
-      "description": "c) Otros anuncios 3C Calidad y Control, S. Coop. Galega en liquidación",
-      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG2463-021226-1_es.html",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "DOG · Xunta de Galicia",
-      "source_id": "dog",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Sumario",
-      "description": "Sumario del diario núm. 303, correspondiente al lunes 7 de diciembre de 2026. - Referencia: BOE-S-2026-303 - KBytes: 318",
-      "url": "https://www.boe.es/boe/dias/2026/12/07/",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Entrada en vigor del Acuerdo entre el Gobierno del Reino de España y el Gobierno de Granada sobre supresión recíproca de visados para titulares de pasaportes diplomáticos, hecho en Nueva York el 22 de septiembre de 2014.",
-      "description": "I. Disposiciones generales - MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN - Tratados internacionales - Referencia: BOE-A-2026-25630 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25630",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Corrección de errores de la Orden TRM/1034/2026, de 1 de octubre, por la que se establecen adaptaciones y concreciones relativas a las ayudas a los sectores del transporte terrestre por ferrocarril contempladas en el artículo 3 del Real Decreto-ley 9/2026, de 14 de abril, de medidas urgentes en materia de transporte, y en el artículo 28 del Real Decreto-ley 18/2026, de 29 de junio, por el que se adoptan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio, en materia de adecuación al régimen de ayudas de Estado.",
-      "description": "I. Disposiciones generales - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Transporte de mercancías por ferrocarril - Referencia: BOE-A-2026-25631 - KBytes: 189 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25631",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Orden CNU/1340/2026, de 27 de noviembre, por la que se crean y regulan el Consejo Asesor y la Alianza de la Estrategia Deep Tech España 2026-2030, y se establecen sus funciones, su composición y su régimen de funcionamiento.",
-      "description": "I. Disposiciones generales - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Organización - Referencia: BOE-A-2026-25632 - KBytes: 258 - Páginas: 12",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25632",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Orden CNU/1341/2026, de 27 de noviembre, por la que se establecen los requisitos para la verificación de los planes de estudios conducentes a la obtención de los títulos universitarios oficiales que habiliten para el ejercicio de la profesión de Dentista.",
-      "description": "I. Disposiciones generales - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25633 - KBytes: 279 - Páginas: 15",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25633",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Orden CNU/1342/2026, de 27 de noviembre, por la que se establecen los requisitos para la verificación de los planes de estudios conducentes a la obtención de los títulos universitarios oficiales que habiliten para el ejercicio de la profesión de Farmacéutico o Farmacéutica.",
-      "description": "I. Disposiciones generales - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25634 - KBytes: 293 - Páginas: 17",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25634",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se declara la jubilación de la Magistrada doña María Ángeles Vivas Larruy.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - CONSEJO GENERAL DEL PODER JUDICIAL - Situaciones - Referencia: BOE-A-2026-25635 - KBytes: 187 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25635",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se declara la jubilación del Magistrado don Enrique José Peralta Prieto.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - CONSEJO GENERAL DEL PODER JUDICIAL - Situaciones - Referencia: BOE-A-2026-25636 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25636",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 25 de noviembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación del notario de Rota, don Jesús Anselmo Rodilla Rodilla.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Situaciones - Referencia: BOE-A-2026-25637 - KBytes: 187 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25637",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación de don Perfecto Blanes Pérez, registrador de la propiedad de Adeje.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Situaciones - Referencia: BOE-A-2026-25638 - KBytes: 188 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25638",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución 430/38478/2026, de 30 de noviembre, de la Subsecretaría, por la que se nombra personal estatutario fijo, en la categoría de Enfermero/a en la Red Hospitalaria de la Defensa, y se modifica la Resolución 430/38395/2026, de 22 de septiembre.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE DEFENSA - Nombramientos - Referencia: BOE-A-2026-25639 - KBytes: 204 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25639",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Orden EFD/1343/2026, de 26 de noviembre, por la que, a propuesta de la Consejería de Educación, Ciencia y Universidades de la Comunidad de Madrid, se nombra personal funcionario de carrera del Cuerpo de Maestros a las personas seleccionadas en el procedimiento selectivo, convocado por Resolución de 1 de febrero de 2024.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES - Nombramientos - Referencia: BOE-A-2026-25640 - KBytes: 238 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25640",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por el sistema general de acceso libre, del Cuerpo de Astrónomos.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA - Nombramientos - Referencia: BOE-A-2026-25641 - KBytes: 215 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25641",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Decreto de 18 de noviembre de 2026, de la Fiscal General del Estado, por el que se nombra Fiscal Delegado de la Fiscalía Especial Antidroga en la Fiscalía Provincial de Santa Cruz de Tenerife a don Andrés Velasco Hernández.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO FISCAL - Nombramientos - Referencia: BOE-A-2026-25642 - KBytes: 196 - Páginas: 2",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25642",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 8 de octubre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se dispone el cese de doña Beatriz García Ruiz como Vocal del Consejo Social.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Ceses - Referencia: BOE-A-2026-25643 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25643",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 24 de noviembre de 2026, de la Universidad de Lleida, por la que se nombran Catedráticas y Catedráticos de Universidad.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25644 - KBytes: 194 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25644",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 25 de noviembre de 2026, de la Universidad Autónoma de Barcelona, por la que se nombran Catedráticas de Universidad.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25645 - KBytes: 190 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25645",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 25 de noviembre de 2026, de la Universidad de Alicante, por la que se nombra Profesor Titular de Universidad a don Francisco Javier Escaplés Jover.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25646 - KBytes: 187 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25646",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 25 de noviembre de 2026, de la Universidad de Alicante, por la que se nombra Profesora Titular de Universidad a doña Amelia Peral Crespo.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25647 - KBytes: 188 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25647",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, de la Universidad de León, por la que se nombra Profesor Titular de Universidad a don Alberto González García.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25648 - KBytes: 187 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25648",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, de la Universidad de Barcelona, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25649 - KBytes: 187 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25649",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, de la Universidad de La Laguna, por la que se nombra Profesor Titular de Universidad a don Ignacio de la Cruz Muros.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25650 - KBytes: 187 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25650",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, de la Universidad de León, por la que se nombra Catedrático de Universidad a don José Ramiro González Montaña.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25651 - KBytes: 187 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25651",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, de la Universidad de Salamanca, por la que se nombra Catedrática de Universidad a doña Araceli Mateos Díaz.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25652 - KBytes: 188 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25652",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, de la Universitat de València, por la que se nombra Profesor Titular de Universidad a don Vicente Manuel Claramonte Sanz.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25653 - KBytes: 187 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25653",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Universidad de Granada, por la que se nombran Catedráticas y Catedráticos de Universidad.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25654 - KBytes: 193 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25654",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Universidad de Granada, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25655 - KBytes: 195 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25655",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se nombra Catedrática de Universidad a doña Clara Isabel Martínez Cantón.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25656 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25656",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 2 de diciembre de 2026, de la Universidad de País Vasco/Euskal Herriko Unibertsitatea, por la que se corrigen errores en la de 12 de noviembre de 2026, por la que se nombra Profesor Titular de Universidad a don Asier Herrero Méndez.",
-      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-25657 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25657",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas en la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Diplomados Comerciales del Estado, convocado por Resolución de 22 de diciembre de 2025.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA - Cuerpo de Diplomados Comerciales del Estado - Referencia: BOE-A-2026-25658 - KBytes: 218 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25658",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de aspirantes que han superado la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Farmacéuticos Titulares, convocado por Resolución de 4 de diciembre de 2025.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DE SANIDAD - Cuerpo de Farmacéuticos Titulares - Referencia: BOE-A-2026-25659 - KBytes: 284 - Páginas: 4",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25659",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas en el proceso selectivo para ingreso, por promoción interna, en el Cuerpo de Gestión de la Administración de la Seguridad Social, convocado por Resolución de 22 de diciembre de 2025.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES - Cuerpo de Gestión de la Administración de la Seguridad Social - Referencia: BOE-A-2026-25660 - KBytes: 239 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25660",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas en la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Gestión de la Administración de la Seguridad Social, convocado por Resolución de 22 de diciembre de 2025.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES - Cuerpo de Gestión de la Administración de la Seguridad Social - Referencia: BOE-A-2026-25661 - KBytes: 455 - Páginas: 9",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25661",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de aspirantes que han superado la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Superior de Actuarios, Estadísticos y Economistas de la Seguridad Social, convocado por Resolución de 2 de diciembre de 2025.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES - Cuerpo Superior de Actuarios, Estadísticos y Economistas de la Seguridad Social - Referencia: BOE-A-2026-25662 - KBytes: 205 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25662",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 25 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de aspirantes que han superado la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Superior de Letrados de la Administración de la Seguridad Social, convocado por Resolución de 27 de noviembre de 2025.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES - Cuerpo Superior de Letrados de la Administración de la Seguridad Social - Referencia: BOE-A-2026-25663 - KBytes: 215 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25663",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 25 de noviembre de 2026, de la Subsecretaría, por la que se aprueba la relación definitiva de aspirantes admitidos y excluidos y se anuncia fecha, hora y lugar de celebración de los ejercicios de la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, como personal laboral fijo, en los grupos profesionales M3, M2, M1, E2 y E1, sujetos al IV Convenio colectivo único para el personal laboral de la Administración General del Estado, convocado por Resolución de 2 de julio de 2026.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES - Personal laboral - Referencia: BOE-A-2026-25664 - KBytes: 705 - Páginas: 22",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25664",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 4 de diciembre de 2026, de la Dirección General de la Función Pública, por la que se corrigen errores en la de 16 de noviembre de 2026, por la que se convoca concurso unitario de provisión de puestos de trabajo reservados a personal funcionario de administración local con habilitación de carácter nacional para el año 2026.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA - Funcionarios de administración local con habilitación de carácter nacional - Referencia: BOE-A-2026-25665 - KBytes: 238 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25665",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Ronda (Málaga), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario - Referencia: BOE-A-2026-25666 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25666",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Bareyo (Cantabria), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25667 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25667",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Bullas (Murcia), referente a la convocatoria para proveer varias plazas.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25668 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25668",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de María (Almería), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25669 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25669",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Madrid, referente a la convocatoria para proveer varias plazas.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25670 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25670",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 30 de noviembre de 2026, del Cabildo Insular de Gran Canaria (Las Palmas), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25671 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25671",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 30 de noviembre de 2026, de la Diputación Provincial de Lleida, referente a la convocatoria para proveer varias plazas.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25672 - KBytes: 185 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25672",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Narón (A Coruña), referente a la convocatoria para proveer varias plazas.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25673 - KBytes: 187 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25673",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Tuineje (Las Palmas), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25674 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25674",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Sant Sadurní d'Anoia (Barcelona), referente a la convocatoria para proveer varias plazas.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25675 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25675",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Villa del Río (Córdoba), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25676 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25676",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Alcalá de Guadaíra (Sevilla), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25677 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25677",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de El Ejido (Almería), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25678 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25678",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Muras (Lugo), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25679 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25679",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Masquefa (Barcelona), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25680 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25680",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de La Puebla de Cazalla (Sevilla), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25681 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25681",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Baza (Granada), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25682 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25682",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Ares (A Coruña), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25683 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25683",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Puerto Real (Cádiz), referente a la convocatoria para proveer varias plazas.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25684 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25684",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Balmaseda (Bizkaia), referente a la convocatoria para proveer varias plazas.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25685 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25685",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Galindo y Perahuy (Salamanca), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25686 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25686",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Guadarrama (Madrid), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25687 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25687",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, de la Comarca de la Litera (Huesca), referente a la convocatoria para proveer varias plazas.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25688 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25688",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Isla Mayor (Sevilla), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25689 - KBytes: 187 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25689",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Errenteria (Gipuzkoa), referente a la convocatoria para proveer una plaza.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25690 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25690",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Torres de Albánchez (Jaén), referente a la convocatoria para proveer varias plazas.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-25691 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25691",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 30 de noviembre de 2026, de la Universidad de Sevilla, por la que se declara concluido el procedimiento y desierta plaza de Profesor Titular de Universidad.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2026-25692 - KBytes: 186 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25692",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, de la Universidad de Salamanca, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2026-25693 - KBytes: 293 - Páginas: 15",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25693",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 2 de diciembre de 2026, conjunta de la Universidad Autónoma de Barcelona y el Instituto Catalán de la Salud, por la que se corrigen errores en la de 24 de noviembre de 2026, por la que se convoca concurso de acceso a plaza vinculada de cuerpos docentes universitarios.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2026-25694 - KBytes: 201 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25694",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Universidad de Cádiz, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Técnico Auxiliar de Laboratorio.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Personal técnico, de gestión y de administración y servicios - Referencia: BOE-A-2026-25695 - KBytes: 270 - Páginas: 14",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25695",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 30 de noviembre de 2026, de la Universidad de Zaragoza, por la que se publica la rectificación del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Técnicos Superiores de Informática.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Personal técnico, de gestión y de administración y servicios - Referencia: BOE-A-2026-25696 - KBytes: 187 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25696",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Universidad de Cantabria, por la que se corrigen errores en la de 5 de noviembre de 2026, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de personal laboral de la Escala A.",
-      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Personal técnico, de gestión y de administración y servicios - Referencia: BOE-A-2026-25697 - KBytes: 195 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25697",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Acuerdo de 24 de noviembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se dejan sin efecto los Acuerdos de especialización de los antiguos Juzgados de Familia que constituyen la actual Sección de Familia, Infancia y Capacidad del Tribunal de Instancia de Vitoria-Gasteiz.",
-      "description": "III. Otras disposiciones - CONSEJO GENERAL DEL PODER JUDICIAL - Tribunales de Instancia - Referencia: BOE-A-2026-25698 - KBytes: 188 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25698",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Acuerdo de 24 de noviembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de la Sala de Gobierno del Tribunal Superior de Justicia de la Región de Murcia de 27 de octubre de 2025, por el que se aprueban las normas de reparto de asuntos entre los Magistrados de la Sala de lo Civil y Penal para el año 2027.",
-      "description": "III. Otras disposiciones - CONSEJO GENERAL DEL PODER JUDICIAL - Tribunales Superiores de Justicia - Referencia: BOE-A-2026-25699 - KBytes: 213 - Páginas: 5",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25699",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, de la Secretaría General Técnica, por la que se publica la Adenda del Convenio entre la Secretaría de Estado de Cooperación Internacional y la Universidad Politécnica de Madrid, para la colaboración en la realización de acciones sobre financiación del desarrollo sostenible.",
-      "description": "III. Otras disposiciones - MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN - Comunidad de Madrid. Convenio - Referencia: BOE-A-2026-25700 - KBytes: 239 - Páginas: 4",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25700",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Dirección General del Catastro, por la que se publica el Convenio con el Ayuntamiento de Cuadros.",
-      "description": "III. Otras disposiciones - MINISTERIO DE HACIENDA - Convenios - Referencia: BOE-A-2026-25701 - KBytes: 259 - Páginas: 11",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25701",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 30 de noviembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y La Liga Nacional de Fútbol Profesional, en materia de personas desaparecidas, para la sensibilización, prevención y protección de las personas mayores y menores en situación de especial vulnerabilidad.",
-      "description": "III. Otras disposiciones - MINISTERIO DEL INTERIOR - Convenios - Referencia: BOE-A-2026-25702 - KBytes: 466 - Páginas: 16",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25702",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Aínsa-Sobrarbe, para la creación y funcionamiento del Servicio de Atención al Turista Extranjero.",
-      "description": "III. Otras disposiciones - MINISTERIO DEL INTERIOR - Convenios - Referencia: BOE-A-2026-25703 - KBytes: 233 - Páginas: 7",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25703",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 1 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y la Asociación Síndrome de Down de Granada, para la realización de actividades formativas y otras orientadas a la inserción laboral y a la plena inclusión social de las personas con síndrome de Down y otras discapacidades intelectuales.",
-      "description": "III. Otras disposiciones - MINISTERIO DEL INTERIOR - Convenios - Referencia: BOE-A-2026-25704 - KBytes: 228 - Páginas: 7",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25704",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 2 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de La Mojonera, en materia de seguridad.",
-      "description": "III. Otras disposiciones - MINISTERIO DEL INTERIOR - Convenios - Referencia: BOE-A-2026-25705 - KBytes: 220 - Páginas: 6",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25705",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 2 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Sant Antoni de Portmany, en materia de seguridad.",
-      "description": "III. Otras disposiciones - MINISTERIO DEL INTERIOR - Convenios - Referencia: BOE-A-2026-25706 - KBytes: 220 - Páginas: 6",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25706",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 30 de noviembre de 2026, de la Dirección General de la Marina Mercante, por la que se convocan pruebas específicas para el reconocimiento de la capacitación profesional para prestar servicios portuarios de practicaje en los puertos de Barcelona, San Cibrao, Castellón, Algeciras, Cádiz y Arrecife.",
-      "description": "III. Otras disposiciones - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Practicaje portuario - Referencia: BOE-A-2026-25707 - KBytes: 215 - Páginas: 5",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25707",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Dirección General de Producciones y Mercados Agrarios, por la que se publica el Convenio con la Asociación Extremeña de Criadores de Ganado Caprino de Raza Verata, para el depósito y custodia de material genético de animales de razas puras, consignado en el Banco Nacional de Germoplasma Animal.",
-      "description": "III. Otras disposiciones - MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN - Convenios - Referencia: BOE-A-2026-25708 - KBytes: 215 - Páginas: 5",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25708",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Dirección General de Producciones y Mercados Agrarios, por la que se publica el Convenio con la Asociación Extremeña de Criadores de Ganado Caprino de Raza Retinta Extremeña, para el depósito y custodia de material genético de animales de razas puras, consignado en el Banco Nacional de Germoplasma Animal.",
-      "description": "III. Otras disposiciones - MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN - Convenios - Referencia: BOE-A-2026-25709 - KBytes: 217 - Páginas: 5",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25709",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 30 de noviembre de 2026, de la Dirección General de Sanidad de la Producción Agroalimentaria y Bienestar Animal, por la que se publica el Convenio con el Ayuntamiento de Barcelona, en materia de aplicación del Reglamento Delegado (UE) n.º 2026/131, de la Comisión, de 20 de enero de 2026, relativo a los desplazamientos de animales de compañía sin ánimo comercial, por el que se establece como centro designado autorizado, a efectos del control de entrada de animales de compañía por el Aeropuerto Josep Tarradellas-Barcelona-El Prat y el Puerto de Barcelona, al Centro de Acogida de Animales de Compañía de Barcelona.",
-      "description": "III. Otras disposiciones - MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN - Convenios - Referencia: BOE-A-2026-25710 - KBytes: 335 - Páginas: 13",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25710",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se publica el Convenio con la Universidad de Huelva, para la creación de la «Cátedra de María Luisa Muñoz de Vargas de Memoria Democrática».",
-      "description": "III. Otras disposiciones - MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA - Comunidad Autónoma de Andalucía. Convenio - Referencia: BOE-A-2026-25711 - KBytes: 236 - Páginas: 8",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25711",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Novasol Invest La Isla, SL, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías «Hibridación La Isla», de 16,5 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «La Isla», de 157,5 MW de potencia instalada, en Alcalá de Guadaíra (Sevilla).",
-      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Instalaciones eléctricas - Referencia: BOE-A-2026-25712 - KBytes: 226 - Páginas: 7",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25712",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 5 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Octante, SL, de autorización administrativa previa de las modificaciones, autorización administrativa de construcción y declaración, en concreto, de utilidad pública para el parque eólico Octante y sus infraestructuras de evacuación, en la provincia de Huesca.",
-      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Instalaciones eléctricas - Referencia: BOE-A-2026-25713 - KBytes: 233 - Páginas: 8",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25713",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Canopus, SL, de autorización administrativa previa de la instalación fotovoltaica Canopus, de 49,5 MW de potencia instalada, y de su infraestructura de evacuación, en la provincia de Huesca.",
-      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Instalaciones eléctricas - Referencia: BOE-A-2026-25714 - KBytes: 222 - Páginas: 6",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25714",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Delta, de 14 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Delta, de 114,976 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba, Valluércanes y Cerezo de Río Tirón (Burgos).",
-      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Instalaciones eléctricas - Referencia: BOE-A-2026-25715 - KBytes: 259 - Páginas: 12",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25715",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Gamma, de 63 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Gamma, de 140,127 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba y Briviesca (Burgos).",
-      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Instalaciones eléctricas - Referencia: BOE-A-2026-25716 - KBytes: 256 - Páginas: 12",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25716",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Generalitat de Cataluña, para la ejecución del Plan Estatal de Vivienda 2026-2030.",
-      "description": "III. Otras disposiciones - MINISTERIO DE VIVIENDA Y AGENDA URBANA - Comunidad Autónoma de Cataluña. Convenio - Referencia: BOE-A-2026-25717 - KBytes: 476 - Páginas: 19",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25717",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 29 de noviembre de 2026, de la Dirección General de Patrimonio Cultural y Bellas Artes, por la que se publica el Convenio con la Comunidad de Castilla y León, para la realización de prácticas profesionales y externas en los museos de titularidad estatal adscritos a la Dirección General de Patrimonio Cultural y Bellas Artes, por parte del alumnado que cursa enseñanzas artísticas superiores en las Escuelas de Arte en la Comunidad de Castilla y León.",
-      "description": "III. Otras disposiciones - MINISTERIO DE CULTURA - Comunidad de Castilla y León. Convenio - Referencia: BOE-A-2026-25718 - KBytes: 238 - Páginas: 9",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25718",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, del Instituto Nacional de las Artes Escénicas y de la Música, por la que se publica el Convenio con el Ayuntamiento de León, para la organización conjunta del «XXIV Ciclo de Músicas Históricas de León», el «XV Curso Internacional de Interpretación Vocal Barroca» y el «XVI curso de Extensión Universitaria al hilo del ciclo de Músicas Históricas de León», en el marco de la programación del Centro Nacional de Difusión Musical 2026-2027.",
-      "description": "III. Otras disposiciones - MINISTERIO DE CULTURA - Convenios - Referencia: BOE-A-2026-25719 - KBytes: 242 - Páginas: 9",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25719",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Orden CLT/1344/2026, de 23 de noviembre, por la que se conceden los Premios Nacionales convocados por la Dirección General de Artes Escénicas y Música, correspondientes al año 2026.",
-      "description": "III. Otras disposiciones - MINISTERIO DE CULTURA - Premios - Referencia: BOE-A-2026-25720 - KBytes: 202 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25720",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, de ICEX España Exportación e Inversiones, E.P.E., por la que se publica el Convenio con la Asociación Española de Fabricantes de Juguetes, para la organización de la misión inversa de compradores del sector del juguete a celebrar en la Feria del Juguete de Madrid Edición 2027.",
-      "description": "III. Otras disposiciones - MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA - Convenios - Referencia: BOE-A-2026-25721 - KBytes: 238 - Páginas: 9",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25721",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 4 de diciembre de 2026, de la Dirección General del Tesoro y Política Financiera, por la que se disponen determinadas emisiones de Bonos y Obligaciones del Estado en el mes de diciembre de 2026 y se convocan las correspondientes subastas.",
-      "description": "III. Otras disposiciones - MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA - Deuda del Estado - Referencia: BOE-A-2026-25722 - KBytes: 297 - Páginas: 7",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25722",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Sanidad, por la que se publica la Adenda de prórroga y modificación del Convenio con el Consejo General de Colegios de Ópticos-Optometristas, por el que se regulan las condiciones de colaboración entre ambas partes en el marco del programa de ayudas directas para la obtención de equipos de ayuda visual dirigido a la población menor de dieciséis años inclusive con problemas de refracción.",
-      "description": "III. Otras disposiciones - MINISTERIO DE SANIDAD - Convenios - Referencia: BOE-A-2026-25723 - KBytes: 358 - Páginas: 31",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25723",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, del Instituto de Mayores y Servicios Sociales, por la que se publica el Convenio con la Comunidad Autónoma de Andalucía, para el desarrollo del Marco de cooperación interadministrativa previsto en la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia y para el establecimiento y financiación del nivel de protección acordado para el ejercicio 2026.",
-      "description": "III. Otras disposiciones - MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030 - Comunidad Autónoma de Andalucía. Convenio - Referencia: BOE-A-2026-25724 - KBytes: 372 - Páginas: 19",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25724",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, del Instituto de Mayores y Servicios Sociales, por la que se publica el Convenio con la Comunidad Autónoma de las Illes Balears, para el desarrollo del Marco de cooperación interadministrativa previsto en la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia y para el establecimiento y financiación del nivel de protección acordado para el ejercicio 2026.",
-      "description": "III. Otras disposiciones - MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030 - Comunidad Autónoma de las Illes Balears. Convenio - Referencia: BOE-A-2026-25725 - KBytes: 392 - Páginas: 20",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25725",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, del Instituto de Mayores y Servicios Sociales, por la que se publica el Convenio con el Principado de Asturias, por el que se formaliza la encomienda de gestión de determinados servicios y programas del Centro de Referencia Estatal para Personas con Discapacidades Neurológicas en Langreo (Asturias).",
-      "description": "III. Otras disposiciones - MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030 - Comunidad Autónoma del Principado de Asturias. Convenio - Referencia: BOE-A-2026-25726 - KBytes: 289 - Páginas: 16",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25726",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Derechos Sociales, por la que se publica el Convenio con el Gobierno de Navarra, en el marco del Programa de Inclusión Social, Garantía Infantil y Lucha contra la Pobreza, cofinanciado con el Fondo Social Europeo Plus (FSE+).",
-      "description": "III. Otras disposiciones - MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030 - Comunidad Foral de Navarra. Convenio - Referencia: BOE-A-2026-25727 - KBytes: 421 - Páginas: 32",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25727",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Orden CNU/1345/2026, de 27 de noviembre, por la que se aprueban las bases reguladoras para la concesión de ayudas públicas correspondientes a varias de las actuaciones del Plan Estatal de Investigación Científica y Técnica y de Innovación 2024-2027, cuya gestión corresponde a la Agencia Espacial Española.",
-      "description": "III. Otras disposiciones - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Ayudas - Referencia: BOE-A-2026-25728 - KBytes: 574 - Páginas: 61",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25728",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 25 de noviembre de 2026, de la Presidencia de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se publica el Convenio con la Universidad Antonio de Nebrija, para el desarrollo de Programas de Máster Universitario, prácticas académicas externas y trabajos fin de máster.",
-      "description": "III. Otras disposiciones - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Convenios - Referencia: BOE-A-2026-25729 - KBytes: 426 - Páginas: 14",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25729",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 26 de noviembre de 2026, del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la sede Española de la Fuente Europea de Neutrones por Espalación, por la que se publica el Convenio con la Fundación BCMaterials-Basque Center for Materials, Applications and Nanostructures, para la cooperación científica, técnica y tecnológica en ámbitos de interés común.",
-      "description": "III. Otras disposiciones - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Convenios - Referencia: BOE-A-2026-25730 - KBytes: 227 - Páginas: 6",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25730",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 27 de noviembre de 2026, de la Presidencia del Consejo de Transparencia y Buen Gobierno, A.A.I., por la que se publica el Convenio con el Comité Español de Representantes de Personas con Discapacidad, para favorecer la cooperación institucional, técnica, formativa, comunicativa y de toma de conciencia social y política en materia de transparencia y buen gobierno.",
-      "description": "III. Otras disposiciones - CONSEJO DE TRANSPARENCIA Y BUEN GOBIERNO - Convenios - Referencia: BOE-A-2026-25731 - KBytes: 233 - Páginas: 7",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25731",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Comunicación Empresarial y Medios Digitales/Bachelor in Business Communication and Digital Media.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25732 - KBytes: 249 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25732",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Derecho.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25733 - KBytes: 307 - Páginas: 4",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25733",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Dirección y Gestión de la Ciberseguridad.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25734 - KBytes: 249 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25734",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Diseño Digital y Multimedia/Bachelor in Digital and Multimedia Design.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25735 - KBytes: 277 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25735",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Empresa y Tecnología/Bachelor in Business and Technology.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25736 - KBytes: 257 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25736",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Filosofía, Política y Economía/Bachelor in Philosophy, Politics and Economics.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25737 - KBytes: 258 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25737",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Ingeniería de la Energía/Bachelor in Energy Engineering.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25738 - KBytes: 259 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25738",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Ingeniería Mecánica/Bachelor in Mechanical Engineering.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25739 - KBytes: 265 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25739",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Formación del Profesorado de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanza de Idiomas.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25740 - KBytes: 358 - Páginas: 5",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25740",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Investigación para el Desarrollo de Competencias Steam (Ciencia, Tecnología, Ingeniería, Artes y Matemáticas).",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25741 - KBytes: 204 - Páginas: 1",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25741",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Ingeniería en Tecnologías Industriales/Bachelor in Industrial Technology Engineering.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25742 - KBytes: 248 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25742",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Administración, Gestión y Contratación en el Ámbito Aeroespacial de la Defensa.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25743 - KBytes: 221 - Páginas: 2",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25743",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Conflictos y Crisis Internacionales/Master in International Conflicts and Crises.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25744 - KBytes: 222 - Páginas: 2",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25744",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Derecho Internacional Humanitario, Derechos Humanos y Derecho Operacional.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25745 - KBytes: 220 - Páginas: 2",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25745",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 16 de noviembre de 2026, de la Universidad Europea de Canarias, por la que se publica la modificación del plan de estudios de Graduado o Graduada en Administración y Dirección de Empresas.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25746 - KBytes: 265 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25746",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 16 de noviembre de 2026, de la Universidad Europea de Canarias, por la que se publica la modificación del plan de estudios de Graduado o Graduada en Fundamentos de la Arquitectura.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25747 - KBytes: 257 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25747",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 16 de noviembre de 2026, de la Universidad Europea de Canarias, por la que se publica la modificación del plan de estudios de Graduado o Graduada en Marketing.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25748 - KBytes: 263 - Páginas: 3",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25748",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
-    },
-    {
-      "title": "Resolución de 16 de noviembre de 2026, de la Universidad Europea de Canarias, por la que se publica la modificación del plan de Máster Universitario en Energías Renovables.",
-      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2026-25749 - KBytes: 207 - Páginas: 2",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25749",
-      "time": "2026-12-06T23:00:00+00:00",
-      "source": "BOE",
-      "source_id": "boe",
-      "type": "OFICIAL"
     }
   ]
 }
