@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T23:29:10.819586+00:00",
-  "count": 214,
+  "generated_at": "2026-12-13T10:11:32.488305+00:00",
+  "count": 209,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -25,6 +25,60 @@
     }
   },
   "items": [
+    {
+      "title": "A la venta los últimos once chalés de Ciudad Jardín: «Grandes familias de toda España mostraron su interés»",
+      "description": "Todo el lote se ofrece a 1,2 millones de euros, y cada casa también se vende a título individual por 119.000 en esta urbanización de Ferrol",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/13/venta-paquetes-once-chales-quedan-ciudad-jardin/0003_202612F13C1_COPY993.htm",
+      "time": "2026-12-13T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El párking de Porta Nova en Ferrol aguarda su reapertura tras más de siete años tapiado",
+      "description": "Los vecinos y la oposición urgen la puesta en servicio de un aparcamiento con 340 plazas y el gobierno local dice que lo hará, pero cuando haya «garantías»",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/13/parking-porta-nova-aguarda-reapertura-tras-siete-anos-tapiado/0003_202612F13C2991.htm",
+      "time": "2026-12-13T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El tren a Caneliñas encara su recta final con el montaje de las vías en el viaducto",
+      "description": "La estructura ferroviaria en el interior del túnel ya está completamente instalada y los trabajos se centran ahora en culminar el tramo sobre la ensenada",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/13/tren-canelinas-encara-recta-final-montaje-vias-viaducto/0003_202612F13C4992.htm",
+      "time": "2026-12-13T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Cabanas subsana requerimientos ministeriales para su plan urbanístico",
+      "description": "El expediente incorpora ya planimetría detallada de Vilar do Colo",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cabanas/2026/12/13/cabanas-subsana-requerimientos-ministeriales-plan-urbanistico/0003_202612F13C6992.htm",
+      "time": "2026-12-13T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La finca A Panda da Dá, el laboratorio de pruebas de Finsa en As Pontes",
+      "description": "La multinacional gallega adquirió hace 37 años en O Freixo 410 hectáreas de terreno, donde conviven pinos, frondosas, setas, colmenares y ganado",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/as-pontes-de-garcia-rodriguez/2026/12/13/finca-panda-da-da-as-pontes-laboratorio-pruebas-finsa/0003_202612F13C3991.htm",
+      "time": "2026-12-13T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Las pioneras de Ferrol: ellas caminaron para que todas las demás pudiesen correr",
+      "description": "La ciudad fue la primera en impulsar el matrimonio civil, como muestra el último libro de Esperanza Piñeiro",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/13/pioneras-ferrol-caminaron-demas-pudiesen-correr/0003_202612F13C7993.htm",
+      "time": "2026-12-13T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Las diez mejores imágenes de la victoria de O Parrulo Ferrol frente al Jimbee Cartagena",
       "description": "Los de Casas siguen marcando diferencias con el impulso de A Malata",
@@ -1848,105 +1902,6 @@
       "description": "Voluntarios de Protección Civil Ferrol impartieron este seminario práctico dirigido al alumnado de primer curso",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/11/practicas-salvan-vidas-47-alumnos-enfermeria-ferrol-forman-rcp-proteccion-civil/00031796984827905577496.htm",
       "time": "2026-12-11T10:34:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El incendio de un coche en Narón provoca el confinamiento de una persona",
-      "description": "Efectivos del SPEIS se encargaron de apagar el incendio en el entorno del colegio Virxe do Mar",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/11/incendio-coche-naron-provoca-confinamiento-persona/00031796981117526887989.htm",
-      "time": "2026-12-11T09:35:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Conciertos hasta las diez de la noche durante la Navidad en Ferrol",
-      "description": "El gobierno local aprueba el convenio con la hostelería que permitirá actuaciones « de pequeno formato » en la calle, con horarios y ubicaciones limitados y un máximo de tres horas de duración",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/11/conciertos-diez-navidad/0003_202612F11C1991.htm",
-      "time": "2026-12-11T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El último perro muerto en Fene sufrió rotura de costillas y acabó con el corazón reventado",
-      "description": "La necropsia apunta que el fallecimiento no fue accidental, la Policía Local continúa investigando los hechos de Perlío",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/fene/2026/12/11/ultimo-perro-muerto-fene-sufrio-rotura-costillas-acabo-corazon-reventado/0003_202612F11C3_COPY992.htm",
-      "time": "2026-12-11T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Una mujer que vivió 34 años con su compañero se queda sin pensión de viudedad en Ferrol",
-      "description": "El TSXG recuerda que solo estuvieron un año como pareja de hecho y que el hombre falleció cuando acababan de pedir cita para iniciar un expediente matrimonial",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/11/mujer-vivio-34-anos-pareja-pension-viudedad/0003_202612F11C3_COPY993.htm",
-      "time": "2026-12-11T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Dos ferrolanos admiten que se agredieron en una pelea por el mando del garaje",
-      "description": "Aceptan las condenas en una conformidad en el Tribunal de Instancia de Ferrol, los hechos ocurrieron en Esteiro",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/11/dos-ferrolanos-admiten-agredieron-pelea-mando-garaje/0003_202612F11C3_COPY991.htm",
-      "time": "2026-12-11T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La cafetería de Narón donde el chocolate se bebe dentro de cruasanes de torrija, pistacho o «red velvet»",
-      "description": "En Ritual cuentan con 18 sabores de este dulce y 11 de chocolate a la taza, con propuestas como mango o licor café",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/11/cafeteria-chocolate-bebe-dentro-cruasanes-torrija-pistacho-red-velvet/0003_202612F11C6993.htm",
-      "time": "2026-12-11T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Piden apoyo para que las terapias contra el síndrome de Rett lleguen a Europa: «Es fundamental inscribirse en el registro europeo»",
-      "description": "Lucía García, la madre de Julieta, mueve una iniciativa para solicitar en el Congreso que los sean los pediatras quienes informen a las familias",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/11/recogen-firmas-tratamiento-contra-sindrome-rett-llegue-europa/0003_202612F11C5993.htm",
-      "time": "2026-12-11T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Un belén que cambia",
-      "description": "La Cofradía de la Merced monta su tradicional Nacimiento",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/10/belen-cambia/00031796921783097690858.htm",
-      "time": "2026-12-11T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Una nueva generación",
-      "description": "Seis niños son los «muevefiguras» y pajes que dan vida a los personajes del belén de la Orden Tercera",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/10/nueva-generacion/00031796921596477444907.htm",
-      "time": "2026-12-11T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La Navidad cobra vida en Ferrolterra entre luces y belenes",
-      "description": "Los Carpente Rico de Neda inauguraron el tradicional encendido de su espectacular decoración navideña",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/10/navidad-cobra-vida-ferrolterra-luces-belenes/00031796921222996631208.htm",
-      "time": "2026-12-11T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "O Concello de Cabanas deberá entregar 16 expedientes ao edil veciñal",
-      "description": "O Tribunal de Instancia de Ferrol anulou por ilegal a actuación municipal que lle impediu a Xosé Manuel Pérez Sardiña examiñalos",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cabanas/2026/12/11/concello-cabanas-debera-entregar-16-expedientes-ao-edil-vecinal/0003_202612F11C5994.htm",
-      "time": "2026-12-11T04:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
