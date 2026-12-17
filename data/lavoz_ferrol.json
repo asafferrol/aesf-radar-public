@@ -1,5 +1,50 @@
 [
   {
+    "title": "El 4x400 femenino sub-16 del Ferrol Atletismo, récord gallego",
+    "description": "Sali Ganou, Noa Seoane, Carla Rioseco y Lorena Piñeiro brillaron en Ourense en una cita en la que el equipo masculino del Atletismo Narón también se colgó el oro",
+    "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/17/4x400-femenino-sub-16-ferrol-atletismo-record-gallego/00031797535383632452952.htm",
+    "time": "2026-12-17T19:25:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Mateo García de los Reyes, al máster europeo sub-12",
+    "description": "El ferrolano, clasificado al estar entre las ocho mejores parejas de su franja de edad, arranca la competición este viernes en Portugal",
+    "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/17/mateo-garcia-reyes-master-europeo-sub-12/00031797531835257243376.htm",
+    "time": "2026-12-17T18:36:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Aluvión de autógrafos y fotos con las reinas del Uni Ferrol",
+    "description": "Melia, Doogan, Castedo y Sandra Martínez fueron las protagonistas de esta iniciativa conjunta con Carrefour Parque Ferrol",
+    "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/17/aluvion-autografos-fotos-reinas-uni-ferrol/00031797530000026419189.htm",
+    "time": "2026-12-17T18:02:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Aparece una planeadora con cuatro motores quemada en la playa de Vilela, en la ría de O Barqueiro",
+    "description": "La embarcación, de 12 metros de eslora, fue encontrada a última hora de la mañana en el arenal",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/manon/2026/12/17/aparece-planeadora-tres-motores-quemada-playa-vilela-ria-barqueiro/00031797526939194312750.htm",
+    "time": "2026-12-17T17:29:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El hospital Arquitecto Marcide, Ferrolán do Ano 2026",
+    "description": "Las insignias recaen en Raquel Marzoa, Miguel Vázquez, Alfonso López, Fernando Suárez, Obradoiropara neofalantes e Yglesias",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/18/hospital-arquitecto-marcide-ferrolan-do-ano-2026/0003_202612F18C2996.htm",
+    "time": "2026-12-17T17:04:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
     "title": "O Parrulo Ferrol, mente fría para caldear más los ánimos de Copa",
     "description": "Los de Gerard Casas, con una única derrota en los últimos seis duelos, visitan al Inter con la convicción de competir de tú a tú",
     "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/17/parrulo-ferrol-mente-fria-caldear-animos-copa/00031797522685536610442.htm",
@@ -30,7 +75,7 @@
     "title": "Tres cuartos de siglo de historia viva en Fene: así será el emotivo acto con el que el Círculo Unidade celebrará su aniversario",
     "description": "La celebración tendrá lugar el domingo a partir de las 18.30 horas",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/17/tres-cuartos-siglo-historia-viva-fene-sera-emotivo-acto-circulo-unidade-celebrara-aniversario/00031797506576563995105.htm",
-    "time": "2026-12-17T11:31:01+00:00",
+    "time": "2026-12-17T11:31:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -63,15 +108,6 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "En marcha la cesión de suelo para la nueva comisaría de la Policía Nacional en Ferrol",
-    "description": "Primer dictamen favorable a la mutación demanial que permitirá al Ministerio del Interior construir la nueva sede",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/17/marcha-cesion-suelo-sanchez-aguilera-comisaria/0003_202612F17C2991.htm",
-    "time": "2026-12-17T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "Más de 60 casos de víctimas del franquismo pasarán en 2027 por los juzgados de Ferrol",
     "description": "A mayores, Memoria Histórica quiere exhumar la fosa común del cementerio de San Mateo (Narón) con 30 fusilados: «Ahora vamos a contrarreloj»",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/17/60-casos-victimas-franquismo-pasaran-2027-juzgados-ferrol/0003_202612F17C5_COPY993.htm",
@@ -84,15 +120,6 @@
     "title": "Condenada una ferrolana que solo pagó 253 euros de un préstamo bancario de 26.000",
     "description": "Tendrá que devolver el resto de las cantidades como fiadora solidaria de la sociedad de su marido",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/17/condenada-ferrolana-solo-pago-253-euros-prestamo-bancario-26000/0003_202612F17C5_COPY992.htm",
-    "time": "2026-12-17T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El Ayuntamiento de Narón destina 465.000 euros a la red de saneamiento en Sedes",
-    "description": "Las obras previstas darán servicio a la totalidad de viviendas ubicadas en la zona",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/17/ayuntamiento-naron-destina-465000-euros-red-saneamiento-sedes/0003_202612F17C4993.htm",
     "time": "2026-12-17T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -180,15 +207,6 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "El ferrolano Jorge Bruquetas, campeón del circuito nacional máster de bodyboard: «Sigo al pie del cañón»",
-    "description": "Ganó la prueba de casa y quedó séptimo en Gáldar para hacerse con un título que siente como colectivo por el «nivelazo» que hay en Doniños",
-    "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/16/ferrolano-jorge-bruquetascampeon-nacional-master-bodyboardsigo-pie-canon/00031797427097123918737.htm",
-    "time": "2026-12-16T13:28:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "El infierno de diez años con una vecina de Cedeira: «Abandona mascotas, causa inundaciones, peor que una pesadilla»",
     "description": "Tras la sentencia que condena a esta mujer a dos años sin pisar el piso, los residentes en el edificio lamentan que «sigue allí con los animales, con malos olores y ruidos»",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/cedeira/2026/12/16/infierno-diez-anos-vecina-cedeiraabandona-mascotas-causa-inundaciones-peor-pesadilla/00031797417706335972910.htm",
@@ -202,15 +220,6 @@
     "description": "El almirante general Antonio Piñeiro ha desembarcado en ambas ciudades autónomas a bordo de uno de los buques de escolta más avanzados de la Flota, con base en Ferrol, para respaldar a las dotaciones destinadas en el norte de África",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/16/fragata-alvaro-bazan-lleva-ajema-ceuta-melilla-simbolo-presencia-naval-compromiso-estrategico/00031797416030913542721.htm",
     "time": "2026-12-16T10:38:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Últimas plazas para el Chiquibásquet Nadal de Ares",
-    "description": "El campus se desarrollará del 28 a 30 de diciembre, con el perfeccionamiento de tiro como plato fuerte",
-    "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/16/ultimas-plazas-chiquibasquet-nadal-ares/00031797414944087552461.htm",
-    "time": "2026-12-16T09:59:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -256,15 +265,6 @@
     "description": "El Tribunal de Instancia de Ferrol condena al banco a devolver esa cantidad, la víctima recibió por SMS un hilo de mensajes, pinchó en el enlace y le llevaron el dinero; fue representada por Ignacio Meizoso",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/15/abogado-as-pontes-logra-clienta-recupere-6000-euros-estafaron-banco-reino-unido/00031797350719928795705.htm",
     "time": "2026-12-15T16:44:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El Racing vuelve a llenar A Malata de solidaridad",
-    "description": "El club, junto a la OJE Ferrol y el Concello, pone en marcha una nueva campaña de recogida de juguetes y libros",
-    "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/15/recogida-juguetes/00031797332068847445757.htm",
-    "time": "2026-12-15T16:19:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
