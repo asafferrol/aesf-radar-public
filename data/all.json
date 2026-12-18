@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T10:24:16.200620+00:00",
-  "count": 614,
+  "generated_at": "2026-12-18T16:25:04.600788+00:00",
+  "count": 615,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -13,9 +13,10 @@
       "name": "DOG · Xunta de Galicia"
     },
     "boe": {
-      "ok": true,
-      "count": 226,
-      "name": "BOE"
+      "ok": false,
+      "count": 0,
+      "name": "BOE",
+      "error": "<urlopen error timed out>"
     },
     "youtube": {
       "ok": true,
@@ -25,6 +26,60 @@
     }
   },
   "items": [
+    {
+      "title": "Los abonados del Racing afectados por las obras de A Malata, con la posibilidad de reubicarse",
+      "description": "El club activará un protocolo medido para el cambio de asientos frente al Zamora, con ánimo de evitar las molestias sin comprometer la seguridad",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/18/abonados-racing-afectados-obras-malata-posibilidad-reubicarse/00031797608930620775295.htm",
+      "time": "2026-12-18T15:55:01+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Valdoviño cortará el acceso al faro de Punta Frouxeira por el temporal del fin de semana",
+      "description": "La medida se aplicará desde el sábado al mediodía hasta la tarde del domingo",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/18/valdovino-cortara-acceso-faro-punta-frouxeira-temporal-fin-semana/00031797609090057961879.htm",
+      "time": "2026-12-18T15:55:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El Baxi Ferrol busca dar un golpe de autoridad frente al Zaragoza",
+      "description": "Lino López reclama mayor regularidad defensiva para competir ante un rival invicto en Euroliga",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/baxi-busca-dar-golpe-autoridad-frente-zaragoza/00031797607383564656552.htm",
+      "time": "2026-12-18T15:28:01+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Qué hacer este fin de semana: pista de hielo en Ferrol y visita del Apalpador por toda la comarca",
+      "description": "Ferrolterra, Eume y Ortegal viven ya su Navidad con música, teatro, mercados, festivales solidarios e incluso rutas moteras; todo ello pendiente del temporal que llegará el sábado",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/fin-semana-zona-ferrol/00031797586120233474502.htm",
+      "time": "2026-12-18T14:47:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Ferrol cierra este sábado los parques y suspende actividades por un temporal con alerta roja por fuertes vientos en la costa",
+      "description": "Se esperan rachas de hasta 80 kilómetros por hora y las medidas de prevención se mantendrán activadas desde las diez de la mañana a medianoche",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/18/ferrol-cierra-sabado-parques-suspende-actividades-temporal-alerta-roja-fuertes-vientos-costa/00031797602250653256178.htm",
+      "time": "2026-12-18T14:21:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Una narcolancha quemada en la ría de O Barqueiro: «Aquí nadie vio nada»",
+      "description": "La aparición de una planeadora destruida en la playa de Vilela mantiene en vilo a los vecinos y al Concello de Mañón",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/manon/2026/12/18/narcolancha-quemada-ria-barqueiro-vio-/00031797593010526759288.htm",
+      "time": "2026-12-18T12:20:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Defensa cede a Exponav dos antiguos aljibes en Ferrol: así será la nueva vida de estos espacios históricos junto a Herrerías",
       "description": "La Fundación acondicionará los inmuebles para talleres infantiles y almacenaje mientras activa su horario de temporada alta con visitas guiadas gratuitas y actividades navideñas en el Museo de la Construcción Naval",
@@ -5502,51 +5557,6 @@
       "description": "La ciudad deportiva y las obras de A Malata, los grandes activos del curso para una propiedad que sigue aspirando a regresar al fútbol profesional",
       "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/16/accionistas-racing-club-ferrol-ratificaron-cuentas-estabilidad-patrimonial/00031797456585996683687.htm",
       "time": "2026-12-16T21:43:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Suma y sigue de Amado y Vázquez para el Factory Gym de Ferrol",
-      "description": "Ambos brillaron en el certamen Míster Universo Portugal y la International Cup José Monteiro de culturismo, cosechando una ingente cantidad de medallas",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/16/suma-sigue-vazquez-amado-factory-gym-ferrol/00031797431934182901756.htm",
-      "time": "2026-12-16T14:46:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El ferrolano Jorge Bruquetas, campeón del circuito nacional máster de bodyboard: «Sigo al pie del cañón»",
-      "description": "Ganó la prueba de casa y quedó séptimo en Gáldar para hacerse con un título que siente como colectivo por el «nivelazo» que hay en Doniños",
-      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/16/ferrolano-jorge-bruquetascampeon-nacional-master-bodyboardsigo-pie-canon/00031797427097123918737.htm",
-      "time": "2026-12-16T13:28:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El CIFP Rodolfo Ucha de Ferrol celebra este jueves una jornada de orientación",
-      "description": "Cerca de 300 estudiantes participarán en unas jornadas dedicadas al empleo público, las oportunidades europeas y el acceso a la universidad",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/16/cifp-rodolfo-ucha-ferrol-celebra-jueves-jornada-orientacion/00031797421891566956801.htm",
-      "time": "2026-12-16T12:07:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El infierno de diez años con una vecina de Cedeira: «Abandona mascotas, causa inundaciones, peor que una pesadilla»",
-      "description": "Tras la sentencia que condena a esta mujer a dos años sin pisar el piso, los residentes en el edificio lamentan que «sigue allí con los animales, con malos olores y ruidos»",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cedeira/2026/12/16/infierno-diez-anos-vecina-cedeiraabandona-mascotas-causa-inundaciones-peor-pesadilla/00031797417706335972910.htm",
-      "time": "2026-12-16T11:37:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La fragata Álvaro de Bazán lleva al Ajema a Ceuta y Melilla como símbolo de presencia naval y compromiso estratégico",
-      "description": "El almirante general Antonio Piñeiro ha desembarcado en ambas ciudades autónomas a bordo de uno de los buques de escolta más avanzados de la Flota, con base en Ferrol, para respaldar a las dotaciones destinadas en el norte de África",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/16/fragata-alvaro-bazan-lleva-ajema-ceuta-melilla-simbolo-presencia-naval-compromiso-estrategico/00031797416030913542721.htm",
-      "time": "2026-12-16T10:38:01+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
