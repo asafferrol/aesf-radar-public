@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T16:25:04.600788+00:00",
-  "count": 615,
+  "generated_at": "2026-12-18T20:40:19.282750+00:00",
+  "count": 618,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -13,10 +13,9 @@
       "name": "DOG · Xunta de Galicia"
     },
     "boe": {
-      "ok": false,
-      "count": 0,
-      "name": "BOE",
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 226,
+      "name": "BOE"
     },
     "youtube": {
       "ok": true,
@@ -26,6 +25,33 @@
     }
   },
   "items": [
+    {
+      "title": "Mateo García de los Reyes avanza en el Máster Europeo sub-12",
+      "description": "El ferrolano suma una victoria por 7-5 y 6-1 y afronta mañana dos nuevos partidos en la competición europea",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/mateo-garcia-reyes-avanza-master-europeo-sub-12/00031797615589696542460.htm",
+      "time": "2026-12-18T17:52:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El Racing encajó casi la mitad de sus goles en los últimos cuatro partidos",
+      "description": "Los ferrolanos, que compartían con la SD Ponferradina la vitola de combinados más sólidos, acumula siete dianas en contra en los últimos 360 minutos de juego",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/18/racing-encajo-mitad-goles-ultimos-cuatro-partidos/00031797614825163384575.htm",
+      "time": "2026-12-18T17:36:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Francisco García Riesgo arbitrará el encuentro de los ferrolanos en A Malata",
+      "description": "El asturiano presenta un balance de tres victorias, un empate y dos derrotas con los verdes; el Zamora no ha perdido con él",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/18/francisco-garcia-riesgo-arbitrara-encuentro-ferrolanos-malata/00031797613573187661599.htm",
+      "time": "2026-12-18T17:09:01+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Los abonados del Racing afectados por las obras de A Malata, con la posibilidad de reubicarse",
       "description": "El club activará un protocolo medido para el cambio de asientos frente al Zamora, con ánimo de evitar las molestias sin comprometer la seguridad",
