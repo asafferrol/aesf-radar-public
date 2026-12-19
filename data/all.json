@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T09:15:34.648145+00:00",
-  "count": 555,
+  "generated_at": "2026-12-19T15:01:18.447434+00:00",
+  "count": 556,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -25,6 +25,42 @@
     }
   },
   "items": [
+    {
+      "title": "Abierto de forma provisional durante la Navidad el aparcamiento en Esteiro habilitado con las obras para abrir Ferrol al mar",
+      "description": "El antiguo estacionamiento de Navantia ofrece 151 plazas gratuitas y podrá utilizarse hasta el 10 de enero",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/19/abierto-forma-provisional-durante-navidad-aparcamiento-esteiro-abrir-ferrol-mar/00031797691438053632135.htm",
+      "time": "2026-12-19T14:52:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Javi Vázquez, entrenador del Racing: «Ya me he cansado de merecer ganar, hay que hacerlo»",
+      "description": "El técnico apela a la fortaleza mental del vestuario para cerrar el año con una victoria ante el Zamora: «En el peor de los casos me echarán a mí»",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/19/javi-vazquez-me-cansado-merecer-ganar-merecemos-ganar-hacerlo/00031797676602839571945.htm",
+      "time": "2026-12-19T11:32:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La historia oculta del gigantesco edificio de hormigón que ves desde la AP-9 en Fene y lleva más de 40 años abandonado",
+      "description": "Nació en los años 70 como un ambicioso colegio de élite y hoy, convertido en un icono brutalista en ruinas, vuelve al mercado por 290.000 euros",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/17/hexagonos-historia-abandono-vuelve-palestra/0003_202612SL17F26991.htm",
+      "time": "2026-12-19T11:30:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Una atracción de feria en riesgo y derribo de vallas y mobiliario, las primeras huellas de la borrasca Diane en la zona de Ferrol",
+      "description": "La estación de Meteogalicia en el CIS midió vientos que superan los 80 kilómetros por hora. Ferrol mantiene cerrados este sábado los parques y suspende las actividades deportivas y culturales al aire libre",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/19/borrasca-diane-deja-primeros/00031797671649830797229.htm",
+      "time": "2026-12-19T09:39:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Un edificio tomado por la humedad en Ferrol: «Cae el agua a raudales»",
       "description": "Vecinos de un bloque de 13 viviendas en Recimil urgen al Concello arreglos tras agravarse las filtraciones del tejado y causar desprendimientos y daños",
@@ -155,6 +191,15 @@
       "title": "As Pontes firma con la Secretaría de Seguridade el convenio para el sistema VioGén",
       "description": "La incorporación al sistema permitirá a los efectivos de la Policía Local, debidamente habilitados, consultar información de los casos",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/19/as-pontes-firma-secretaria-seguridade-convenio-sistema-viogen/0003_202612F19C10993.htm",
+      "time": "2026-12-19T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Desplome de contenedores y rescate financiero: así resiste el gigante turco Yilport en el puerto exterior de Ferrol",
+      "description": "El tráfico cayó un 54,2 % hasta octubre por el desvío de rutas internacionales, obligando a Yilport Holding a reequilibrar el balance de su filial",
+      "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/19/geopolitica-lastra-contenedores-yilport-fia-despegue-ferrocarril/0003_202612F19C3993.htm",
       "time": "2026-12-19T04:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
@@ -4980,42 +5025,6 @@
       "description": "La cita celebrada este jueves sirvió para abordar todas las salidas tras la Formación Profesional, más allá del empleo en una empresa",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/18/jornada-organizada-alumnado-mes-trabajo/0003_202612F18C3992.htm",
       "time": "2026-12-17T15:56:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Esquerdo, «uñas y dientes» al servicio del Racing para comerse al Zamora CF",
-      "description": "El mediocentro, que enlaza cuatro titularidades, admite que recuperar la solidez defensiva será capital para cerrar el 2026 con buen pie",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/17/esquerdo-unas-dientes-servicio-racing-comerse-zamora/00031797516549871984823.htm",
-      "time": "2026-12-17T14:17:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Tres cuartos de siglo de historia viva en Fene: así será el emotivo acto con el que el Círculo Unidade celebrará su aniversario",
-      "description": "La celebración tendrá lugar el domingo a partir de las 18.30 horas",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/17/tres-cuartos-siglo-historia-viva-fene-sera-emotivo-acto-circulo-unidade-celebrara-aniversario/00031797506576563995105.htm",
-      "time": "2026-12-17T11:31:01+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Madrugones, cafés y el pulso al jabalí: el ritual invernal que mantiene vivas las parroquias de Ferrolterra",
-      "description": "Los cotos cinegéticos de las tres comarcas encaran el tramo decisivo de la temporada",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/17/becada-dominio-jabali/0003_202612SL17F24991.htm",
-      "time": "2026-12-17T09:53:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "De 100.000 euros a 1,14 millones: la operación redonda de Aleksa Puric en el Racing Club Ferrol",
-      "description": "Su venta al United Football Club por parte del Atlético de Madrid reportará 540.000 euros en variables al cuadro naval esta temporada; situándose como el segundo traspaso más alto de la historia verde solo superado por Losada",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/17/100000-euros-114-millones-operacion-redonda-aleksa-puric-racing-club-ferrol/00031797497697730611303.htm",
-      "time": "2026-12-17T09:16:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
