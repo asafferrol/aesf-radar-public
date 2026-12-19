@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T19:03:08.834190+00:00",
-  "count": 554,
+  "generated_at": "2026-12-19T22:00:08.357929+00:00",
+  "count": 557,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -25,6 +25,42 @@
     }
   },
   "items": [
+    {
+      "title": "El Baxi se estrella ante el poderío del Casademont Zaragoza (89-65)",
+      "description": "Las ferrolanas no pudieron frenar el acierto exterior de las aragonesas, que fueron ampliando su ventaja hasta firmar una victoria contundente",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/19/baxi/00031797713206318252631.htm",
+      "time": "2026-12-19T21:44:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La UD Somozas golea al Arenteiro y se acerca a la zona media de la tabla (5-1)",
+      "description": "Los de Stili, que cerraron el año por todo lo alto en el Manolo Candocia, dominaron el encuentro de principio a fin",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/19/somozas-golea-arenteiro-acerca-zona-media-tabla-5-1/00031797711271782670220.htm",
+      "time": "2026-12-19T20:21:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El Racing volverá al trabajo el domingo 27 de diciembre tras seis días de descanso",
+      "description": "El primer partido del 2027 está previsto para el domingo 3 de enero frente al Coria",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/19/racing-volvera-trabajo-domingp-27-diciembre-tras-seis-dias-descanso/00031797710244785462365.htm",
+      "time": "2026-12-19T20:04:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Fin a la aventura europea de Mateo García de los Reyes: «Fue una experiencia muy bonita»",
+      "description": "El ferrolano, que acudió al Máster Europeo de pádel sub-12 y ganó su primer partido pese a ser de primer año, se despide de Portugal con la mochila llena de aprendizajes",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/19/fin-aventura-europea-mateo-garcia-reyes-experiencia-bonita/00031797706458044624199.htm",
+      "time": "2026-12-19T19:07:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "La ferrolana María Ventureira, bronce en Guadalajara para conservar el número uno del ránking nacional",
       "description": "Lía Penabad, adscrita al Grupo Bazán y quinta clasificada en la final de la Liga Iberdrola en kumite júnior de menos de 48 kilos, cayó frente a ella en la repesca inferior por el bronce",
@@ -5001,15 +5037,6 @@
       "source": "BOE",
       "source_id": "boe",
       "type": "OFICIAL"
-    },
-    {
-      "title": "El 4x400 femenino sub-16 del Ferrol Atletismo, récord gallego",
-      "description": "Sali Ganou, Noa Seoane, Carla Rioseco y Lorena Piñeiro brillaron en Ourense en una cita en la que el equipo masculino del Atletismo Narón también se colgó el oro",
-      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/17/4x400-femenino-sub-16-ferrol-atletismo-record-gallego/00031797535383632452952.htm",
-      "time": "2026-12-17T19:25:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
     }
   ]
 }
