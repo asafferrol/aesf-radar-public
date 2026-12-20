@@ -1,7 +1,88 @@
 {
   "hours": 48,
-  "count": 276,
+  "count": 271,
   "items": [
+    {
+      "title": "El nuevo pulmón verde que ya respira en Ferrol",
+      "description": "El antiguo polígono de tiro de Catabois estrenó su reconversión como parque y zonas de paseo a falta de remates y de su inauguración oficial en enero",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/20/nuevo-pulmon-verde-respira-ferrol/0003_202612F20C2996.htm",
+      "time": "2026-12-20T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "En marcha las obras para construir el nuevo Eroski de la carretera de Cedeira, en Narón",
+      "description": "Todavía sin fecha de apertura, será el cuarto supermercado de esta vía",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/marcha-obras-construir-nuevo-eroski-carretera-cedeira/0003_202612F20C7992.htm",
+      "time": "2026-12-20T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La caída de los divorcios y separaciones sigue en Ferrol: un 44 % menos en cuatro años",
+      "description": "Las mayores cifras se registraron en 2022, cuando había 125 en un trimestre; ahora son 70 en tres meses según los juzgados",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/caida-divorcios-separaciones-sigue-ferrol-44-cuatro-anos/0003_202612F20C4993.htm",
+      "time": "2026-12-20T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El PSdeG denuncia que alumnos de A Solaina tienen que ir con mantas por falta de calefacción",
+      "description": "El deficiente aislamiento del edificio limita la eficacia de los radiadores eléctricos",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/psdeg-denuncia-alumnos-solaina-ir-mantas-falta-calefaccion/0003_202612F20C4995.htm",
+      "time": "2026-12-20T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El percebe cierra un buen año en la lonja de Cedeira pese al temporal: «El gordo ya nos tocó por anticipado»",
+      "description": "El crustáceo supone el 26,8 % de la facturación anual de la rula en la que también venden los profesionales de Cariño",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cedeira/2026/12/20/percebe-cierra-buen-ano-pese-temporal-gordo-toco-/0003_202612F20C9991.htm",
+      "time": "2026-12-20T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La futura alianza naval de la Armada: así operará el eje Ferrol-Rota con las fragatas F-100 y las nuevas F-110",
+      "description": "Defensa antiaérea de largo alcance frente a guerra antisubmarina sigilosa: las claves de la convivencia entre las dos series de buques escolta",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/f-100-f-110-tandem-antiaereo-antisubmarino-defensa-naval/0003_202612F20C1991.htm",
+      "time": "2026-12-20T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Quique Vega, dueño de Popland: «Nuestro plan de vida era abrir aquí»",
+      "description": "Tras 27 años en Malasaña, traslada a Ferrol su tienda de artículos retro y pop",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/20/plan-vida-era-abrir-/0003_202612F20C12993.htm",
+      "time": "2026-12-20T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El encanto ferrolano de Andrés Freire se extiende por el resto de Galicia",
+      "description": "El recordado artista tiene una muestra en la casa museo María Antonia Dans de Cuntis, gracias al trabajo de sus familiares",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/20/encanto-ferrolano-andres-freire-extiende-resto-galicia/0003_202612F20C4991.htm",
+      "time": "2026-12-20T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El zorro que juega en el campo de fútbol A Gándara, en Pontedeume, y distrae incluso al portero: «Coge la pelota y la mueve con la cabeza»",
+      "description": "El raposo lleva mes y media paseándose por el césped durante entrenamientos y partidos",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/pontedeume/2026/12/20/zorro-juega-campo-futbol-gandara-pontedeume/0003_202612F20C9994.htm",
+      "time": "2026-12-20T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "El Baxi se estrella ante el poderío del Casademont Zaragoza (89-65)",
       "description": "Las ferrolanas no pudieron frenar el acierto exterior de las aragonesas, que fueron ampliando su ventaja hasta firmar una victoria contundente",
@@ -2356,132 +2437,6 @@
       "description": "La Fundación acondicionará los inmuebles para talleres infantiles y almacenaje mientras activa su horario de temporada alta con visitas guiadas gratuitas y actividades navideñas en el Museo de la Construcción Naval",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/defensa-cede-exponav-dos-antiguos-aljibes-ferrol-sera-nueva-vida-espacios-historicos-junto-herrerias/00031797587063143759662.htm",
       "time": "2026-12-18T09:54:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Ferrol pone la lupa sobre los incumplimientos de los patinetes eléctricos",
-      "description": "El Concello adquiere un aparato para demostrar alteraciones de las características técnicas de estos vehículos para superar los límites de velocidad ante el aumento de los accidentes",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/18/patinetes-electricos-bajo-lupa/0003_202612F18C1991.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La Diputación destina 95.000 euros a impulsar la candidatura de Ferrol a patrimonio mundial",
-      "description": "La aportación financiará el 80 % del plan de acción de este año",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/18/diputacion-destina-95000-euros-impulsar-candidatura-ferrol-patrimonio-mundial/0003_202612F18C4991.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El PSOE exige al gobierno local de Ferrol un calendario de reapertura de la piscina de Caranza",
-      "description": "Afea que destine esfuerzos para acelerar las obras en Irmandiños mientras sigue sin fecha el regreso de los escolares y los vecinos al vaso",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/psoe-exige-gobierno-local-calendario-reapertura-piscina-caranza/0003_202612F18C4992.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Un gemelo digital inteligente en As Pontes para plantas de tratamiento de aguas residuales",
-      "description": "La empresa Intacta Gestión Ambiental, que trabaja en el desarrollo de este prototipo, fue una de las beneficiarias de las ayudas de inteligencia artificial del Igape",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/gemelo-digital-inteligente-plantas-tratamiento-aguas-residuales/0003_202612F18C3993.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "De la mina al futuro: As Pontes exporta su modelo de reinvención turística",
-      "description": "La villa, en el Encuentro de la Red de Experiencias del Carbón",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/mina-futuro-as-pontes-exporta-modelo-reinvencion-turistica/0003_202612F18C6991.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El PP de Narón pide «luz y taquígrafos» en el Plan Estratégico de Subvenciones",
-      "description": "Reclama un sistema« riguroso» de valoración técnica y económica",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/18/pp-naron-pide-luz-taquigrafos-plan-estrategico-subvenciones/0003_202612F18C6993.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Os Faladoiros Literarios volven a Ferrol no 2027 con cinco escritores de renome",
-      "description": "A segunda edición contará con Manuel Jabois, Medos Romero, Chus Pato, Juan Carlos Mestre e Arantza Portabales",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/18/os-faladoiros-literarios-volven-ferrol-2027-cinco-escritores-renome/0003_202612F18C3991.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "The New Orleans Gospel Choir llena Narón de ritmo",
-      "description": "El concierto arrancó con un aplauso especial para Luciano Fernández, director técnico del Padroado da Cultura, por su jubilación",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/18/the-new-orleans-gospel-choir-llena-naron-ritmo/0003_202612F18C8992.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Mestizaje popero con la DaviGi Band",
-      "description": "La banda actuará el sábado en la plaza de eventos del centro comercial Odeón",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/17/mestizaje-popero-davigi-band/00031797535120263411135.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Música tradicional y espectáculo de luz en Navantia",
-      "description": "Los proyectores dan color a las grúas y se sincronizan con el ritmo de la gaita",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/17/musica-tradicional-espectaculo-luz-navantia/00031797535242778525793.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Cogami recibe el premio solidario Cidade de Ferrol",
-      "description": "El regidor felicitó a las siete organizaciones que participaron en este galardón",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/cogami-recibe-premio-solidario-cidade-ferrol/0003_202612F18C2994.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Entrega de la placa de Ferrol como Cidade da Memoria",
-      "description": "Asistió al acto el delegado do Goberno en Galicia, Pedro Blanco",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/18/entrega-placa-ferrol-cidade-da-memoria/0003_202612F18C2992.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El comercio y la hostelería de As Pontes sortean por Navidad un viaje a Disneyland París y 54 vales de compra de 50 euros",
-      "description": "Cohempo lanza su campaña, para compras efectuadas hasta el 6 de enero",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/as-pontes-de-garcia-rodriguez/2026/12/18/cohempo-sortea-navidad-viaje-disneyland-paris-54-vales-compra/0003_202612F18C5992.htm",
-      "time": "2026-12-18T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Las obras de la ponte de Pedra, entre Pontedeume y Cabanas, en el aire",
-      "description": "Apenas se ha avanzado en el proyecto adjudicado en 2023 por 6,8 millones",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/pontedeume/2026/12/18/obras-ponte-pedra-pontedeume-cabanas-aire/0003_202612F18C5991.htm",
-      "time": "2026-12-18T03:55:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
