@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T11:09:19.971645+00:00",
-  "count": 271,
+  "generated_at": "2026-12-20T16:06:01.128101+00:00",
+  "count": 268,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
-      "count": 50,
+      "count": 49,
       "name": "La Voz de Galicia · Ferrol"
     },
     "dog": {
@@ -25,6 +25,33 @@
     }
   },
   "items": [
+    {
+      "title": "Una persona herida en un accidente ocurrido en la AP-9 en Pontedeume",
+      "description": "Aunque inicialmente quedó atrapada en el vehículo, cuando llegaron los bomberos ya se encontraba fuera del vehículo",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/pontedeume/2026/12/20/persona-herida-accidente-ocurrido-ap-9-pontedeume/00031797779695878203511.htm",
+      "time": "2026-12-20T15:46:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El «1x1» de la victoria del Racing Club Ferrol frente al Zamora CF",
+      "description": "Los de Javi Vázquez aprovecharon el penalti para llevarse los tres puntos, pese a terminar sufriendo en los compases finales",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/20/1x1-victoria-racing-club-ferrol-frente-zamora-cf/00031797779746816462314.htm",
+      "time": "2026-12-20T15:26:01+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Resistencia y cotillón para el Racing, que cierra el 2026 con victoria frente al Zamora (1-0)",
+      "description": "Ropero transformó un penalti antes del descanso para un cuadro ferrolano que aguantó en inferioridad más de media hora y volvió a sumar de tres en casa dos meses después",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/20/racing-zamora/00031797763311671825253.htm",
+      "time": "2026-12-20T13:05:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Los coletazos de la borrasca Diane dejan un reguero de árboles y postes derribados y múltiples intervenciones nocturnas en la zona de Ferrol",
       "description": "Una parte de la parroquia de Nogueirosa, en Pontedeume, permanece sin suministro eléctrico desde la madrugada",
@@ -2406,60 +2433,6 @@
       "description": "El asturiano presenta un balance de tres victorias, un empate y dos derrotas con los verdes; el Zamora no ha perdido con él",
       "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/18/francisco-garcia-riesgo-arbitrara-encuentro-ferrolanos-malata/00031797613573187661599.htm",
       "time": "2026-12-18T17:09:01+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Los abonados del Racing afectados por las obras de A Malata, con la posibilidad de reubicarse",
-      "description": "El club activará un protocolo medido para el cambio de asientos frente al Zamora, con ánimo de evitar las molestias sin comprometer la seguridad",
-      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/18/abonados-racing-afectados-obras-malata-posibilidad-reubicarse/00031797608930620775295.htm",
-      "time": "2026-12-18T15:55:01+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Valdoviño cortará el acceso al faro de Punta Frouxeira por el temporal del fin de semana",
-      "description": "La medida se aplicará desde el sábado al mediodía hasta la tarde del domingo",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/18/valdovino-cortara-acceso-faro-punta-frouxeira-temporal-fin-semana/00031797609090057961879.htm",
-      "time": "2026-12-18T15:55:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El Baxi Ferrol busca dar un golpe de autoridad frente al Zaragoza",
-      "description": "Lino López reclama mayor regularidad defensiva para competir ante un rival invicto en Euroliga",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/baxi-busca-dar-golpe-autoridad-frente-zaragoza/00031797607383564656552.htm",
-      "time": "2026-12-18T15:28:01+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Qué hacer este fin de semana: pista de hielo en Ferrol y visita del Apalpador por toda la comarca",
-      "description": "Ferrolterra, Eume y Ortegal viven ya su Navidad con música, teatro, mercados, festivales solidarios e incluso rutas moteras; todo ello pendiente del temporal que llegará el sábado",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/fin-semana-zona-ferrol/00031797586120233474502.htm",
-      "time": "2026-12-18T14:47:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Ferrol cierra este sábado los parques y suspende actividades por un temporal con alerta roja por fuertes vientos en la costa",
-      "description": "Se esperan rachas de hasta 80 kilómetros por hora y las medidas de prevención se mantendrán activadas desde las diez de la mañana a medianoche",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/18/ferrol-cierra-sabado-parques-suspende-actividades-temporal-alerta-roja-fuertes-vientos-costa/00031797602250653256178.htm",
-      "time": "2026-12-18T14:21:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Una narcolancha quemada en la ría de O Barqueiro: «Aquí nadie vio nada»",
-      "description": "La aparición de una planeadora destruida en la playa de Vilela mantiene en vilo a los vecinos y al Concello de Mañón",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/manon/2026/12/18/narcolancha-quemada-ria-barqueiro-vio-/00031797593010526759288.htm",
-      "time": "2026-12-18T12:20:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
