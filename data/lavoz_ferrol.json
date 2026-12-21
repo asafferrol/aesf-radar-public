@@ -1,5 +1,41 @@
 [
   {
+    "title": "La Compañía despide con el corazón a Juan Vidal",
+    "description": "Alumnos y profesores del colegio ferrolano se vuelcan con el profesor de Matemáticas y director durante tres décadas, que se jubila",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/compania-despide-corazon-juan-vidal/00031797868462430596439.htm",
+    "time": "2026-12-21T15:58:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Suspendido el servicio de tren entre Ferrol y A Coruña",
+    "description": "Renfe ha habilitado un transporte alternativo por carretera",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/interrumpida-circulacion-tren-ferrol-coruna/00031797852924084850797.htm",
+    "time": "2026-12-21T13:06:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El fuego de una cocina provoca un incendio en un piso de Narón",
+    "description": "Sucedió este domingo por la noche y los bomberos tardaron casi una hora en extinguirlo",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/21/fuego-cocina-provoca-incendio-piso-naron/00031797851282884584989.htm",
+    "time": "2026-12-21T11:30:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El Concello de Valdoviño convoca dos plazas de administrativo",
+    "description": "Creará también una lista de aspirantes para futuras coberturas como funcionario interino",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/21/concello-valdovino-saca-dos-plazas-administrativo/00031797850236758488936.htm",
+    "time": "2026-12-21T10:59:01+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
     "title": "El centro de Ferrol se cerrará al tráfico en las jornadas clave de la Navidad",
     "description": "El Concello activará un plan de comercio seguro en A Magdalena que vetará el paso de vehículos en Nochebuena y Nochevieja y que podrá extenderse a otras siete tardes",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/magdalena-cerrara-trafico-jornadas-clave-navidad/0003_202612F21C1991.htm",
@@ -12,33 +48,6 @@
     "title": "El pleno de Ferrol aprobará hoy la cesión de la parcela para la nueva comisaría",
     "description": "La sesión votará dará luz verde a las distinciones por el día de San Xoán y debatirá también la ejecución presupuestaria del tercer trimestre del año",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/21/pleno-ferrol-aprobara-hoy-cesion-parcela-nueva-comisaria/0003_202612F21C3992.htm",
-    "time": "2026-12-21T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Gala de las mujeres emprendedoras de Galicia en el Pazo do Monte",
-    "description": "El alcalde ferrolano ensalzó el papel de las féminas en el progreso económico y social de la ciudad",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/21/gala-mujeres-emprendedoras-galicia-pazo-do-monte/0003_202612F21C2991.htm",
-    "time": "2026-12-21T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El BNG de Narón revela parte de la lista para las municipales",
-    "description": "Estará encabezada por Geno Carballeira",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/bng-naron-revela-parte-lista-municipales/0003_202612F21C69910.htm",
-    "time": "2026-12-21T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "La provincia de A Coruña guarda 58 joyas naturales entre árboles y formaciones singulares",
-    "description": "El olivar del pazo de Santa Cruz, en Vedra, es el más extenso y el de más ejemplares entre las formaciones que recoge el Catálogo de Árbores Senlleiras de Galicia",
-    "url": "https://www.lavozdegalicia.es/noticia/santiago/santiago/2026/12/21/provincia-guarda-58-joyas-naturales-arboles-formaciones-singulares/0003_202612S21C5991.htm",
     "time": "2026-12-21T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -66,6 +75,15 @@
     "title": "Monfero sorteará vales descuento para fomentar el comercio y la hostelería local",
     "description": "Los clientes que compren en los establecimientos del municipio podrán participar en esta iniciativa",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/monfero/2026/12/21/monfero-sorteara-vales-descuento-fomentar-comercio-hosteleria-local/0003_202612F21C6999.htm",
+    "time": "2026-12-21T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El BNG de Narón revela parte de la lista para las municipales",
+    "description": "Estará encabezada por Geno Carballeira",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/bng-naron-revela-parte-lista-municipales/0003_202612F21C69910.htm",
     "time": "2026-12-21T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -135,15 +153,6 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "Los coletazos de la borrasca Diane dejan un reguero de árboles y postes derribados y múltiples intervenciones nocturnas en la zona de Ferrol",
-    "description": "La circulación del tren entre Xuvia y San Sadurniño está suspendida por la caída de un tronco en la vía",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/20/coletazos-borrasca-diane-dejan-reguero-arboles-tirados-postes-caidos-multiples-intervenciones-nocturnas-zona-ferrol/00031797756152429779552.htm",
-    "time": "2026-12-20T09:20:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "Indemnizan a un paciente en Ferrol con 200.000 euros tras sufrir un ictus y no ser atendido a tiempo",
     "description": "Su abogado Javier Pascual recuerda que la sentencia, de los juzgados ferrolanos, confirma negligencia médica grave por parte de un hospital y una aseguradora",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/indemnizan-paciente-200000-euros-tras-sufrir-ictus-atendido-tiempo/0003_202612F20C4994.htm",
@@ -189,27 +198,9 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "La futura alianza naval de la Armada: así operará el eje Ferrol-Rota con las fragatas F-100 y las nuevas F-110",
-    "description": "Defensa antiaérea de largo alcance frente a guerra antisubmarina sigilosa: las claves de la convivencia entre las dos series de buques escolta",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/f-100-f-110-tandem-antiaereo-antisubmarino-defensa-naval/0003_202612F20C1991.htm",
-    "time": "2026-12-19T13:23:01+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "El nuevo pulmón verde que ya respira en Ferrol",
     "description": "El antiguo polígono de tiro de Catabois estrenó su reconversión como parque y zonas de paseo a falta de remates y de su inauguración oficial en enero",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/20/nuevo-pulmon-verde-respira-ferrol/0003_202612F20C2996.htm",
-    "time": "2026-12-19T13:23:01+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "La caída de los divorcios y separaciones sigue en Ferrol: un 44 % menos en cuatro años",
-    "description": "Las mayores cifras se registraron en 2022, cuando había 125 en un trimestre; ahora son 70 en tres meses según los juzgados",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/caida-divorcios-separaciones-sigue-ferrol-44-cuatro-anos/0003_202612F20C4993.htm",
     "time": "2026-12-19T13:23:01+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -220,6 +211,15 @@
     "description": "Todavía sin fecha de apertura, será el cuarto supermercado de esta vía",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/marcha-obras-construir-nuevo-eroski-carretera-cedeira/0003_202612F20C7992.htm",
     "time": "2026-12-19T13:23:01+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "La futura alianza naval de la Armada: así operará el eje Ferrol-Rota con las fragatas F-100 y las nuevas F-110",
+    "description": "Defensa antiaérea de largo alcance frente a guerra antisubmarina sigilosa: las claves de la convivencia entre las dos series de buques escolta",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/f-100-f-110-tandem-antiaereo-antisubmarino-defensa-naval/0003_202612F20C1991.htm",
+    "time": "2026-12-19T13:23:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -261,18 +261,18 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "El PSOE de Narón propone que el Pazo da Cultura lleve el nombre de Xoán Gato",
-    "description": "Terra Galega, partido fundado por el exregidor, se limita a señalar que la propuesta « abordarase e debatirase no pleno »",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/psoe-naron-propone-pazo-da-cultura-lleve-nombre-xoan-gato/00031797588549165530259.htm",
+    "title": "San Andrés de Teixido: el salto a la red de la aldea de 45 vecinos que seduce a casi cien mil viajeros",
+    "description": "Nace una ventana digital para descubrir el santuario, el entorno o el folclore",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/cedeira/2026/12/19/teixido-salto-red-aldea-45-vecinos-seduce-cien-mil-viajeros/0003_202612F19C4991.htm",
     "time": "2026-12-19T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
   },
   {
-    "title": "San Andrés de Teixido: el salto a la red de la aldea de 45 vecinos que seduce a casi cien mil viajeros",
-    "description": "Nace una ventana digital para descubrir el santuario, el entorno o el folclore",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/cedeira/2026/12/19/teixido-salto-red-aldea-45-vecinos-seduce-cien-mil-viajeros/0003_202612F19C4991.htm",
+    "title": "El PSOE de Narón propone que el Pazo da Cultura lleve el nombre de Xoán Gato",
+    "description": "Terra Galega, partido fundado por el exregidor, se limita a señalar que la propuesta « abordarase e debatirase no pleno »",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/psoe-naron-propone-pazo-da-cultura-lleve-nombre-xoan-gato/00031797588549165530259.htm",
     "time": "2026-12-19T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -344,7 +344,7 @@
   {
     "title": "Agustín, Nené, padrino",
     "description": "",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/30/agustin-nene-padrino/0003_202611F7C4991.htm",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/07/agustin-nene-padrino/0003_202611F7C4991.htm",
     "time": "2026-11-06T11:46:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",

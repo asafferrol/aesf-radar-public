@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T08:42:54.979254+00:00",
-  "count": 393,
+  "generated_at": "2026-12-21T18:14:00.283824+00:00",
+  "count": 390,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -25,6 +25,42 @@
     }
   },
   "items": [
+    {
+      "title": "La Compañía despide con el corazón a Juan Vidal",
+      "description": "Alumnos y profesores del colegio ferrolano se vuelcan con el profesor de Matemáticas y director durante tres décadas, que se jubila",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/compania-despide-corazon-juan-vidal/00031797868462430596439.htm",
+      "time": "2026-12-21T15:58:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Suspendido el servicio de tren entre Ferrol y A Coruña",
+      "description": "Renfe ha habilitado un transporte alternativo por carretera",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/interrumpida-circulacion-tren-ferrol-coruna/00031797852924084850797.htm",
+      "time": "2026-12-21T13:06:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El fuego de una cocina provoca un incendio en un piso de Narón",
+      "description": "Sucedió este domingo por la noche y los bomberos tardaron casi una hora en extinguirlo",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/21/fuego-cocina-provoca-incendio-piso-naron/00031797851282884584989.htm",
+      "time": "2026-12-21T11:30:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El Concello de Valdoviño convoca dos plazas de administrativo",
+      "description": "Creará también una lista de aspirantes para futuras coberturas como funcionario interino",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/21/concello-valdovino-saca-dos-plazas-administrativo/00031797850236758488936.htm",
+      "time": "2026-12-21T10:59:01+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "El centro de Ferrol se cerrará al tráfico en las jornadas clave de la Navidad",
       "description": "El Concello activará un plan de comercio seguro en A Magdalena que vetará el paso de vehículos en Nochebuena y Nochevieja y que podrá extenderse a otras siete tardes",
@@ -3495,69 +3531,6 @@
       "description": "Lía Penabad, adscrita al Grupo Bazán y quinta clasificada en la final de la Liga Iberdrola en kumite júnior de menos de 48 kilos, cayó frente a ella en la repesca inferior por el bronce",
       "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/19/ferrolana-maria-ventureira-bronce-guadalajara-escalar-numero-ranking-nacional/00031797703711998300235.htm",
       "time": "2026-12-19T18:19:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Dani Ojeda y Miguel Morro, las ausencias en las filas del Racing",
-      "description": "En el extremo contrario, Raúl Blanco regresa a la lista de disponibles tras cinco semanas de ausencia",
-      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/19/dani-ojeda-miguel-morro-ausencias-filas-racing/00031797696361506461518.htm",
-      "time": "2026-12-19T16:45:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Así es el espectacular crucero de casi 300 metros que despedirá el año en Ferrol tras sobrevivir a un aparatoso choque en Alemania",
-      "description": "El buque alemán Mein Schiff 3, que también cuenta con una piscina olímpica y una sala filarmónica flotante, atracará por primera vez en la ría el 27 de diciembre con más de 2.000 pasajeros a bordo",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/19/espectacular-crucero-300-metros-despedira-ano-ferrol-tras-sobrevivir-aparatoso-choque-alemania/00031797693440770527913.htm",
-      "time": "2026-12-19T15:29:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El 2026 merece un final en verde para el Racing",
-      "description": "Los ferrolanos, sumidos en la irregularidad, despiden el año en A Malata ante un Zamora al alza con la urgencia de reencontrarse con la victoria en casa",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/19/2026-merece-final-verde-racing/00031797692118674563274.htm",
-      "time": "2026-12-19T15:07:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Abierto de forma provisional durante la Navidad el aparcamiento en Esteiro habilitado con las obras para abrir Ferrol al mar",
-      "description": "El antiguo estacionamiento de Navantia ofrece 151 plazas gratuitas y podrá utilizarse hasta el 10 de enero",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/19/abierto-forma-provisional-durante-navidad-aparcamiento-esteiro-abrir-ferrol-mar/00031797691438053632135.htm",
-      "time": "2026-12-19T14:52:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Javi Vázquez, entrenador del Racing: «Ya me he cansado de merecer ganar, hay que hacerlo»",
-      "description": "El técnico apela a la fortaleza mental del vestuario para cerrar el año con una victoria ante el Zamora: «En el peor de los casos me echarán a mí»",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/19/javi-vazquez-me-cansado-merecer-ganar-merecemos-ganar-hacerlo/00031797676602839571945.htm",
-      "time": "2026-12-19T11:32:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La historia oculta del gigantesco edificio de hormigón que ves desde la AP-9 en Fene y lleva más de 40 años abandonado",
-      "description": "Nació en los años 70 como un ambicioso colegio de élite y hoy, convertido en un icono brutalista en ruinas, vuelve al mercado por 290.000 euros",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/17/hexagonos-historia-abandono-vuelve-palestra/0003_202612SL17F26991.htm",
-      "time": "2026-12-19T11:30:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Una atracción de feria en riesgo y derribo de vallas y mobiliario, las primeras huellas de la borrasca Diane en la zona de Ferrol",
-      "description": "La estación de Meteogalicia en el CIS midió vientos que superan los 80 kilómetros por hora. Ferrol mantiene cerrados este sábado los parques y suspende las actividades deportivas y culturales al aire libre",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/19/borrasca-diane-deja-primeros/00031797671649830797229.htm",
-      "time": "2026-12-19T09:39:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
