@@ -1,5 +1,77 @@
 [
   {
+    "title": "El centro de Ferrol se cerrará al tráfico en las jornadas clave de la Navidad",
+    "description": "El Concello activará un plan de comercio seguro en A Magdalena que vetará el paso de vehículos en Nochebuena y Nochevieja y que podrá extenderse a otras siete tardes",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/magdalena-cerrara-trafico-jornadas-clave-navidad/0003_202612F21C1991.htm",
+    "time": "2026-12-21T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El pleno de Ferrol aprobará hoy la cesión de la parcela para la nueva comisaría",
+    "description": "La sesión votará dará luz verde a las distinciones por el día de San Xoán y debatirá también la ejecución presupuestaria del tercer trimestre del año",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/21/pleno-ferrol-aprobara-hoy-cesion-parcela-nueva-comisaria/0003_202612F21C3992.htm",
+    "time": "2026-12-21T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Gala de las mujeres emprendedoras de Galicia en el Pazo do Monte",
+    "description": "El alcalde ferrolano ensalzó el papel de las féminas en el progreso económico y social de la ciudad",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/21/gala-mujeres-emprendedoras-galicia-pazo-do-monte/0003_202612F21C2991.htm",
+    "time": "2026-12-21T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El BNG de Narón revela parte de la lista para las municipales",
+    "description": "Estará encabezada por Geno Carballeira",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/bng-naron-revela-parte-lista-municipales/0003_202612F21C69910.htm",
+    "time": "2026-12-21T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "La provincia de A Coruña guarda 58 joyas naturales entre árboles y formaciones singulares",
+    "description": "El olivar del pazo de Santa Cruz, en Vedra, es el más extenso y el de más ejemplares entre las formaciones que recoge el Catálogo de Árbores Senlleiras de Galicia",
+    "url": "https://www.lavozdegalicia.es/noticia/santiago/santiago/2026/12/21/provincia-guarda-58-joyas-naturales-arboles-formaciones-singulares/0003_202612S21C5991.htm",
+    "time": "2026-12-21T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El regreso a la normalidad en la piscina de Caranza se aplaza hasta febrero",
+    "description": "Aprobada una prórroga que fija la conclusión de las obras a finales de enero, aunque el gobierno local de Ferrol prevé permitir el uso parcial del vaso en semanas",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/regreso-normalidad-piscina-caranza-aplaza-febrero/0003_202612F21C3991.htm",
+    "time": "2026-12-21T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El turismo rural de A Coruña ya agota fechas para el año santo",
+    "description": "La provincia alcanzó este año los 77.000 visitantes, la mitad extranjeros",
+    "url": "https://www.lavozdegalicia.es/noticia/coruna/2026/12/18/turismo-rural-agota-fechas-ano-santo-tras-sumar-buen-2026/00031797612225749335480.htm",
+    "time": "2026-12-21T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Monfero sorteará vales descuento para fomentar el comercio y la hostelería local",
+    "description": "Los clientes que compren en los establecimientos del municipio podrán participar en esta iniciativa",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/monfero/2026/12/21/monfero-sorteara-vales-descuento-fomentar-comercio-hosteleria-local/0003_202612F21C6999.htm",
+    "time": "2026-12-21T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
     "title": "Ferrol y sus barcos",
     "description": "Los nombres de las fragatas de la serie F-110 que construye Navantia siguen fieles a la tradición naval",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/21/ferrol-barcos/0003_202612F21C8991.htm",
@@ -72,9 +144,9 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "Quique Vega, dueño de Popland: «Nuestro plan de vida era abrir aquí»",
-    "description": "Tras 27 años en Malasaña, traslada a Ferrol su tienda de artículos retro y pop",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/20/plan-vida-era-abrir-/0003_202612F20C12993.htm",
+    "title": "Indemnizan a un paciente en Ferrol con 200.000 euros tras sufrir un ictus y no ser atendido a tiempo",
+    "description": "Su abogado Javier Pascual recuerda que la sentencia, de los juzgados ferrolanos, confirma negligencia médica grave por parte de un hospital y una aseguradora",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/indemnizan-paciente-200000-euros-tras-sufrir-ictus-atendido-tiempo/0003_202612F20C4994.htm",
     "time": "2026-12-20T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -90,9 +162,9 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "El encanto ferrolano de Andrés Freire se extiende por el resto de Galicia",
-    "description": "El recordado artista tiene una muestra en la casa museo María Antonia Dans de Curtis, gracias al trabajo de sus familiares",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/20/encanto-ferrolano-andres-freire-extiende-resto-galicia/0003_202612F20C4991.htm",
+    "title": "Quique Vega, dueño de Popland: «Nuestro plan de vida era abrir aquí»",
+    "description": "Tras 27 años en Malasaña, traslada a Ferrol su tienda de artículos retro y pop",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/20/plan-vida-era-abrir-/0003_202612F20C12993.htm",
     "time": "2026-12-20T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -117,27 +189,9 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "En marcha las obras para construir el nuevo Eroski de la carretera de Cedeira, en Narón",
-    "description": "Todavía sin fecha de apertura, será el cuarto supermercado de esta vía",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/marcha-obras-construir-nuevo-eroski-carretera-cedeira/0003_202612F20C7992.htm",
-    "time": "2026-12-19T13:23:01+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "La caída de los divorcios y separaciones sigue en Ferrol: un 44 % menos en cuatro años",
-    "description": "Las mayores cifras se registraron en 2022, cuando había 125 en un trimestre; ahora son 70 en tres meses según los juzgados",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/caida-divorcios-separaciones-sigue-ferrol-44-cuatro-anos/0003_202612F20C4993.htm",
-    "time": "2026-12-19T13:23:01+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Abierto de forma provisional durante la Navidad el aparcamiento en Esteiro habilitado con las obras para abrir Ferrol al mar",
-    "description": "El antiguo estacionamiento de Navantia ofrece 151 plazas gratuitas y podrá utilizarse hasta el 10 de enero",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/19/abierto-forma-provisional-durante-navidad-aparcamiento-esteiro-abrir-ferrol-mar/00031797691438053632135.htm",
+    "title": "La futura alianza naval de la Armada: así operará el eje Ferrol-Rota con las fragatas F-100 y las nuevas F-110",
+    "description": "Defensa antiaérea de largo alcance frente a guerra antisubmarina sigilosa: las claves de la convivencia entre las dos series de buques escolta",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/f-100-f-110-tandem-antiaereo-antisubmarino-defensa-naval/0003_202612F20C1991.htm",
     "time": "2026-12-19T13:23:01+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -153,9 +207,18 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "El PSdeG denuncia que alumnos de A Solaina tienen que ir con mantas por falta de calefacción",
-    "description": "El deficiente aislamiento del edificio limita la eficacia de los radiadores eléctricos",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/psdeg-denuncia-alumnos-solaina-ir-mantas-falta-calefaccion/0003_202612F20C4995.htm",
+    "title": "La caída de los divorcios y separaciones sigue en Ferrol: un 44 % menos en cuatro años",
+    "description": "Las mayores cifras se registraron en 2022, cuando había 125 en un trimestre; ahora son 70 en tres meses según los juzgados",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/caida-divorcios-separaciones-sigue-ferrol-44-cuatro-anos/0003_202612F20C4993.htm",
+    "time": "2026-12-19T13:23:01+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "En marcha las obras para construir el nuevo Eroski de la carretera de Cedeira, en Narón",
+    "description": "Todavía sin fecha de apertura, será el cuarto supermercado de esta vía",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/20/marcha-obras-construir-nuevo-eroski-carretera-cedeira/0003_202612F20C7992.htm",
     "time": "2026-12-19T13:23:01+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -211,42 +274,6 @@
     "description": "Nace una ventana digital para descubrir el santuario, el entorno o el folclore",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/cedeira/2026/12/19/teixido-salto-red-aldea-45-vecinos-seduce-cien-mil-viajeros/0003_202612F19C4991.htm",
     "time": "2026-12-19T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Qué hacer este fin de semana: pista de hielo en Ferrol y visita del Apalpador por toda la comarca",
-    "description": "Ferrolterra, Eume y Ortegal viven ya su Navidad con música, teatro, mercados, festivales solidarios e incluso rutas moteras; todo ello pendiente del temporal que llegará el sábado",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/18/fin-semana-zona-ferrol/00031797586120233474502.htm",
-    "time": "2026-12-18T14:47:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El comercio y la hostelería de As Pontes sortean por Navidad un viaje a Disneyland París y 54 vales de compra de 50 euros",
-    "description": "Cohempo lanza su campaña, para compras efectuadas hasta el 6 de enero",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/as-pontes-de-garcia-rodriguez/2026/12/18/cohempo-sortea-navidad-viaje-disneyland-paris-54-vales-compra/0003_202612F18C5992.htm",
-    "time": "2026-12-18T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Las obras de la ponte de Pedra, entre Pontedeume y Cabanas, en el aire",
-    "description": "Apenas se ha avanzado en el proyecto adjudicado en 2023 por 6,8 millones",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/pontedeume/2026/12/18/obras-ponte-pedra-pontedeume-cabanas-aire/0003_202612F18C5991.htm",
-    "time": "2026-12-18T03:55:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Condenada una ferrolana que solo pagó 253 euros de un préstamo bancario de 26.000",
-    "description": "Tendrá que devolver el resto de las cantidades como fiadora solidaria de la sociedad de su marido",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/17/condenada-ferrolana-solo-pago-253-euros-prestamo-bancario-26000/0003_202612F17C5_COPY992.htm",
-    "time": "2026-12-17T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -317,7 +344,7 @@
   {
     "title": "Agustín, Nené, padrino",
     "description": "",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/07/agustin-nene-padrino/0003_202611F7C4991.htm",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/30/agustin-nene-padrino/0003_202611F7C4991.htm",
     "time": "2026-11-06T11:46:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
