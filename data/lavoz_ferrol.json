@@ -1,5 +1,50 @@
 [
   {
+    "title": "Lucas Díaz: «Estareille eternamente agradecido ao Racing, portáronse de dez comigo»",
+    "description": "El guardameta, renovado para la próxima temporada tras una luxación acromioclavicular, sigue plenamente involucrado en el día a día del club ferrolano",
+    "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/22/lucas-diazestareille-eternamente-agradecido-ao-racing-portaron-dez-comigo/00031797948437630267977.htm",
+    "time": "2026-12-22T19:26:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Adiós a Julio Santos, el famoso vigilante que consiguió que retirasen los neumáticos de la Rubber de Fene",
+    "description": "Llegó a declararse en huelga de hambre para salvaguardar la seguridad de la vieja fábrica de recauchutado; fue, además, pionero buzo de Astano y uno de los fundadores de la Agrupación Socialista de Fene",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/22/adioa-julio-santos-famoso-vigilante-declaro-huelga-hambre-retirasen-neumaticos-rubber-fene/00031797962979605960612.htm",
+    "time": "2026-12-22T19:19:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "O Parrulo abre su campaña de abonados para el torneo de clausura",
+    "description": "El club ofrece distintas modalidades con precios desde los 30 euros e incluye el derbi ante el Noia de este domingo como regalo",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/22/parrulo-abre-campana-abonados-torneo-clausura/00031797955865593954649.htm",
+    "time": "2026-12-22T16:18:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El puerto exterior de Ferrol se estrena con la china Geely tras descargar 700 coches",
+    "description": "El portavehículos Grande Houston de Grimaldi recala por primera vez en Caneliñas, donde los automóviles aguardarán su distribución por carretera en una operación que no está vinculada a SAIC",
+    "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/22/puerto-exterior-ferrol-estrena-china-geely-tras-descargar-700-coches/00031797953095967982819.htm",
+    "time": "2026-12-22T15:40:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Año nuevo, horarios nuevos para el Racing Club Ferrol en A Malata",
+    "description": "El Real Avilés visitará a los de Javi Vázquez el sábado 9 de enero a las 18.45 horas",
+    "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/22/ano-nuevo-horarios-nuevos-racing-club-ferrol-malata/00031797950112077103956.htm",
+    "time": "2026-12-22T14:46:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
     "title": "A la venta las entradas para la visita del Racing al CD Coria",
     "description": "El precio unitario para los adultos es de 15 euros y de 10 en el caso de los jóvenes de entre 8 y 14 años",
     "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/22/venta-entradas-visita-racing-cd-coria/00031797949348613154837.htm",
@@ -11,7 +56,7 @@
   {
     "title": "Abierto el canal de desagüe de la laguna de A Frouxeira, a rebosar por la lluvia y el temporal de mar",
     "description": "La Xunta pretende evitar inundaciones en la red viaria próxima al humedal de Valdoviño, un espacio protegido del que se retiró este año el dique artificial",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/22/abierto-canal-desague-laguna-frouxeira-lluvias-temporales/00031797946854840799726.htm",
+    "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/22/abierto-canal-desague-laguna-frouxeira-lluvias-temporales/00031797946854840799726.htm",
     "time": "2026-12-22T13:46:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -21,7 +66,7 @@
     "title": "El comité de empresa de Navantia denuncia que se incumple el teletrabajo",
     "description": "CIG y MAS dicen que el plan industrial no está acordado",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/22/comite-empresa-navantia-denuncia-incumple-teletrabajo/00031797938038813676611.htm",
-    "time": "2026-12-22T11:34:01+00:00",
+    "time": "2026-12-22T11:34:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -31,15 +76,6 @@
     "description": "Regresa a su base en A Graña tras completar la campaña Caladero Nacional, en la que inspeccionó artes de pesca, capturas y zonas de veda junto a un inspector estatal.",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/22/dos-semanas-vigilando-flota-galicia-cantabrico-ultima-mision-patrullero-arnomendi-base-ferrol/00031797937139594984338.htm",
     "time": "2026-12-22T11:08:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Denuncian problemas de calefacción en la residencia de mayores de Caranza",
-    "description": "El PSdeG-PSOE llevará este asunto al Parlamento de Galicia",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/22/problemas-calefaccion-residencia-mayores-caranza/0003_202612F22C3993.htm",
-    "time": "2026-12-22T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -153,15 +189,6 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "El Baxi busca una victoria como regalo de Navidad en el derbi ante el Celta",
-    "description": "Lino López destaca la competitividad de las viguesas y espera un gran ambiente en el pabellón",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/baxi/00031797876770465364568.htm",
-    "time": "2026-12-21T18:47:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "Unai Ropero encuentra en los once metros el impulso que necesitaba",
     "description": "El racinguista reconoció haber atravesado un momento de dudas personales",
     "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/21/ropero/00031797869020407315569.htm",
@@ -175,24 +202,6 @@
     "description": "",
     "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/21/opinion/00031797869133032495945.htm",
     "time": "2026-12-21T18:41:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "A Malata registra su peor entrada de los dos últimos años",
-    "description": "Al encuentro frente al Zamora acudieron 2.239 espectadores",
-    "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/21/malata-asistencia/00031797869053679697807.htm",
-    "time": "2026-12-21T18:41:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El Navitrén recorre Narón desde O Alto hasta Xuvia y A Gándara",
-    "description": "Comenzó a circular este lunes y seguirá haciéndolo hasta el 4 de enero",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/22/navitren-recorre-naron-alto-xuvia-gandara/0003_202612F22C6991.htm",
-    "time": "2026-12-21T17:04:01+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -238,15 +247,6 @@
     "description": "Los nombres de las fragatas de la serie F-110 que construye Navantia siguen fieles a la tradición naval",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/21/ferrol-barcos/0003_202612F21C8991.htm",
     "time": "2026-12-20T21:38:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Sekou reaparece en vísperas de un mercado invernal decisivo",
-    "description": "El centrocampista volvió a jugar dieciséis jornadas después, mientras el Racing prepara refuerzos para el mes de enero",
-    "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/20/sekou/00031797789915017374886.htm",
-    "time": "2026-12-20T18:09:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
