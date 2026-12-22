@@ -1,7 +1,43 @@
 {
   "hours": 48,
-  "count": 750,
+  "count": 752,
   "items": [
+    {
+      "title": "A la venta las entradas para la visita del Racing al CD Coria",
+      "description": "El precio unitario para los adultos es de 15 euros y de 10 en el caso de los jóvenes de entre 8 y 14 años",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/22/venta-entradas-visita-racing-cd-coria/00031797949348613154837.htm",
+      "time": "2026-12-22T14:26:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Abierto el canal de desagüe de la laguna de A Frouxeira, a rebosar por la lluvia y el temporal de mar",
+      "description": "La Xunta pretende evitar inundaciones en la red viaria próxima al humedal de Valdoviño, un espacio protegido del que se retiró este año el dique artificial",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/22/abierto-canal-desague-laguna-frouxeira-lluvias-temporales/00031797946854840799726.htm",
+      "time": "2026-12-22T13:46:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El comité de empresa de Navantia denuncia que se incumple el teletrabajo",
+      "description": "CIG y MAS dicen que el plan industrial no está acordado",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/22/comite-empresa-navantia-denuncia-incumple-teletrabajo/00031797938038813676611.htm",
+      "time": "2026-12-22T11:34:01+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Dos semanas vigilando la flota en Galicia y el Cantábrico: así ha sido la última misión del patrullero Arnomendi, con base en Ferrol",
+      "description": "Regresa a su base en A Graña tras completar la campaña Caladero Nacional, en la que inspeccionó artes de pesca, capturas y zonas de veda junto a un inspector estatal.",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/22/dos-semanas-vigilando-flota-galicia-cantabrico-ultima-mision-patrullero-arnomendi-base-ferrol/00031797937139594984338.htm",
+      "time": "2026-12-22T11:08:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Las obras regresan al castillo de San Felipe en Ferrol después de siete meses paralizadas",
       "description": "El Concello contrató la nueva dirección de ejecución, lo que permite levantar la suspensión y retomar la rehabilitación para la futura cafetería",
@@ -6730,24 +6766,6 @@
       "description": "Los de Javi Vázquez aprovecharon el penalti para llevarse los tres puntos, pese a terminar sufriendo en los compases finales",
       "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/20/1x1-victoria-racing-club-ferrol-frente-zamora-cf/00031797779746816462314.htm",
       "time": "2026-12-20T15:26:01+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Resistencia y cotillón para el Racing, que cierra el 2026 con victoria frente al Zamora (1-0)",
-      "description": "Ropero transformó un penalti antes del descanso para un cuadro ferrolano que aguantó en inferioridad más de media hora y volvió a sumar de tres en casa dos meses después",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/20/racing-zamora/00031797763311671825253.htm",
-      "time": "2026-12-20T13:05:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Los coletazos de la borrasca Diane dejan un reguero de árboles y postes derribados y múltiples intervenciones nocturnas en la zona de Ferrol",
-      "description": "Una parte de la parroquia de Nogueirosa, en Pontedeume, permanece sin suministro eléctrico desde la madrugada",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/20/coletazos-borrasca-diane-dejan-reguero-arboles-tirados-postes-caidos-multiples-intervenciones-nocturnas-zona-ferrol/00031797756152429779552.htm",
-      "time": "2026-12-20T09:20:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
