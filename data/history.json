@@ -1,7 +1,52 @@
 {
   "hours": 48,
-  "count": 735,
+  "count": 732,
   "items": [
+    {
+      "title": "Arde un coche en plena AP-9 antes del túnel de Cabanas",
+      "description": "Aunque no ha habido que lamentar heridos, uno de los carriles de la autopista sentido A Coruña se encuentra cortado",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/23/arde-coche-plena-ap-9-tunel-cabanas/00031798045922580159235.htm",
+      "time": "2026-12-23T17:41:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Estreno de una ciudad sin muralla: «Quedó genial, se ve el mar de Ferrol»",
+      "description": "La apertura de Irmandiños redescubre la fachada marítima en una jornada «histórica»",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/24/estreno-ferrol-muralla/0003_202612F24C1992.htm",
+      "time": "2026-12-23T17:38:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Los espejos en los que mirarse del Racing para soñar con el ascenso",
+      "description": "Deportivo, Ceuta o Eldense también tenían 26 puntos a estas alturas de liga",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/24/espejos-mirarse-racing-sonar-ascenso/0003_202612F24P46991.htm",
+      "time": "2026-12-23T16:31:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Excarcelado el conductor de uno de los tres coches implicados en un accidente en Cabanas",
+      "description": "El choque se produjo a la altura de la curva do Gaiteiro",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cabanas/2026/12/23/excarcelado-conductor-tres-coches-implicados-accidente-cabanas/00031798041276180546958.htm",
+      "time": "2026-12-23T16:21:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La Copa, el sueño de Navidad de O Parrulo Ferrol",
+      "description": "El técnico Gerard Casas y los capitanes Orzáez, Novoa y Turbi brindan por un torneo de apertura para enmarcar que esperan coronar el domingo con una histórica clasificación",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/23/copa-sueno-navidad-parrulo-ferrol/00031798032669945223414.htm",
+      "time": "2026-12-23T14:22:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Jorge Suárez repite como candidato a la alcaldía por Ferrol en Común",
       "description": "Concurrirá por cuarta vez a las municipales, encabezando el frente de izquierdas que integran FeC, Esquerda Unida, Sumar, Podemos y Anova",
@@ -25,6 +70,15 @@
       "description": "Su dotación participó en un simulacro de abordaje con resistencia junto a fuerzas especiales y un helicóptero de la Armada",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/23/fragata-mendez-nunez-pone-prueba-capacidad-interceptar-trafico-armas-alta-mar/00031798023027052428265.htm",
       "time": "2026-12-23T11:02:01+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La fragata Méndez Núñez pone a prueba su capacidad para interceptar tráfico de armas en alta mar",
+      "description": "Su dotación participó en un simulacro de abordaje con resistencia junto a fuerzas especiales y un helicóptero de la Armada",
+      "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/23/fragata-mendez-nunez-pone-prueba-capacidad-interceptar-trafico-armas-alta-mar/00031798023027052428265.htm",
+      "time": "2026-12-23T11:02:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
@@ -6532,87 +6586,6 @@
       "description": "PP y PSOE votan a favor de esa mutación demanial a favor del Ministerio del Interior, mientras que BNG y Ferrol en Común se oponen; ahora se inicia un mes de información pública",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/22/pleno-aprueba-cesion-parcela-sanchez-aguilera-comisaria/0003_202612F22C4993.htm",
       "time": "2026-12-21T20:31:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Un peatón de 80 años resulta atropellado en la calle Nueva de Caranza",
-      "description": "Un conductor de edad avanzada sale herido en un accidente con vuelco en la autopista",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/peaton-80-anos-resulta-atropellado-calle-nueva-caranza/00031797881994576794152.htm",
-      "time": "2026-12-21T19:55:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Gerard Casas aclara sus críticas antes del duelo frente al Noia",
-      "description": "El técnico de O Parrulo reconoce la superioridad del Inter Movistar, pero mantiene que su equipo no se sintió respetado en Torrejón",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/parrulo/00031797876684780208268.htm",
-      "time": "2026-12-21T18:47:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El Baxi busca una victoria como regalo de Navidad en el derbi ante el Celta",
-      "description": "Lino López destaca la competitividad de las viguesas y espera un gran ambiente en el pabellón",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/baxi/00031797876770465364568.htm",
-      "time": "2026-12-21T18:47:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Unai Ropero encuentra en los once metros el impulso que necesitaba",
-      "description": "El racinguista reconoció haber atravesado un momento de dudas personales",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/21/ropero/00031797869020407315569.htm",
-      "time": "2026-12-21T18:41:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Un mercado para reaccionar",
-      "description": "",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/21/opinion/00031797869133032495945.htm",
-      "time": "2026-12-21T18:41:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "A Malata registra su peor entrada de los dos últimos años",
-      "description": "Al encuentro frente al Zamora acudieron 2.239 espectadores",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/21/malata-asistencia/00031797869053679697807.htm",
-      "time": "2026-12-21T18:41:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La Diputación de A Coruña recibe 5.871 solicitudes para las ayudas PEL del 2027",
-      "description": "La institución destina inicialmente 8,66 millones de euros a cuatro líneas compatibles, con topes de hasta 48.900 euros por beneficiario",
-      "url": "https://www.lavozdegalicia.es/noticia/coruna/oleiros/2026/12/21/diputacion-coruna-recibe-5871-solicitudes-ayudas-pel-2027/00031797869731114348596.htm",
-      "time": "2026-12-21T18:19:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El Navitrén recorre Narón desde O Alto hasta Xuvia y A Gándara",
-      "description": "Comenzó a circular este lunes y seguirá haciéndolo hasta el 4 de enero",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/22/navitren-recorre-naron-alto-xuvia-gandara/0003_202612F22C6991.htm",
-      "time": "2026-12-21T17:04:01+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La Compañía despide con el corazón a Juan Vidal",
-      "description": "Alumnos y profesores del colegio ferrolano se vuelcan con el profesor de Matemáticas y director durante tres décadas, que se jubila",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/compania-despide-corazon-juan-vidal/00031797868462430596439.htm",
-      "time": "2026-12-21T15:58:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
