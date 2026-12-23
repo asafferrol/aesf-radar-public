@@ -1,7 +1,43 @@
 {
   "hours": 48,
-  "count": 733,
+  "count": 735,
   "items": [
+    {
+      "title": "Jorge Suárez repite como candidato a la alcaldía por Ferrol en Común",
+      "description": "Concurrirá por cuarta vez a las municipales, encabezando el frente de izquierdas que integran FeC, Esquerda Unida, Sumar, Podemos y Anova",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/23/jorge-suarez-repite-candidato-alcaldia-ferrol-comun/00031798026384922184697.htm",
+      "time": "2026-12-23T12:46:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La iluminación de Tribuna y Preferencia, operativa para la visita del Real Avilés a A Malata",
+      "description": "El primer encuentro vespertino del Racing Club Ferrol contará con el soporte de las torretas perimetrales y de la iluminación de cubierta de esos dos sectores",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/23/iluminacion-tribuna-preferencia-operativa-visita-real-aviles-malata/00031798028683293308584.htm",
+      "time": "2026-12-23T12:31:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La fragata Méndez Núñez pone a prueba su capacidad para interceptar tráfico de armas en alta mar",
+      "description": "Su dotación participó en un simulacro de abordaje con resistencia junto a fuerzas especiales y un helicóptero de la Armada",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/23/fragata-mendez-nunez-pone-prueba-capacidad-interceptar-trafico-armas-alta-mar/00031798023027052428265.htm",
+      "time": "2026-12-23T11:02:01+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Un incendio destruye el interior de un garaje de Sequeiro, en Valdoviño",
+      "description": "El fuego se declaró de madrugada y no afectó a la vivienda",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/23/incendio-destruye-interior-garaje-sequeiro-valdovino/00031798018107853108928.htm",
+      "time": "2026-12-23T09:42:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Cerco navideño en Ferrol a la venta de alcohol a menores con policías de paisano",
       "description": "Hoy se activa un plan especial con patrullas a pie por la calle y visitas de seguridad a los comercios para prevenir hurtos y otros delitos",
@@ -96,6 +132,15 @@
       "title": "El PSOE denuncia el rechazo del PP a destinar 6,5 millones para rehabilitar el monasterio de Monfero",
       "description": "El Gobierno autonómico no admitió la enmienda del grupo socialista",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/monfero/2026/12/23/psoe-denuncia-rechazo-pp-rehabilitar-monasterio-monfero/0003_202612F23C4994.htm",
+      "time": "2026-12-23T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Rebeca Atencia, primatóloga de Ferrol, sobre su trabajo en África: «Un chimpancé me salvó de la muerte»",
+      "description": "La inspiró el guardabosques de Ferrol y ahora dirige en el Congo el Instituto Jane Goodall, con el centro de rehabilitación de chimpancés más grande de África",
+      "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/22/rebeca-atencia-primatologa-ferrol-sobre-trabajo-africa-chimpance-me-salvo-muerte/00031797955534506421329.htm",
       "time": "2026-12-23T04:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
@@ -6568,33 +6613,6 @@
       "description": "Alumnos y profesores del colegio ferrolano se vuelcan con el profesor de Matemáticas y director durante tres décadas, que se jubila",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/compania-despide-corazon-juan-vidal/00031797868462430596439.htm",
       "time": "2026-12-21T15:58:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Suspendido el servicio de tren entre Ferrol y A Coruña",
-      "description": "Renfe ha habilitado un transporte alternativo por carretera",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/21/interrumpida-circulacion-tren-ferrol-coruna/00031797852924084850797.htm",
-      "time": "2026-12-21T13:06:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El fuego de una cocina provoca un incendio en un piso de Narón",
-      "description": "Sucedió este domingo por la noche y los bomberos tardaron casi una hora en extinguirlo",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/21/fuego-cocina-provoca-incendio-piso-naron/00031797851282884584989.htm",
-      "time": "2026-12-21T11:30:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El Concello de Valdoviño convoca dos plazas de administrativo",
-      "description": "Creará también una lista de aspirantes para futuras coberturas como funcionario interino",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/21/concello-valdovino-saca-dos-plazas-administrativo/00031797850236758488936.htm",
-      "time": "2026-12-21T10:59:01+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
