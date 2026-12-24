@@ -1,5 +1,41 @@
 [
   {
+    "title": "Ferrol, de bote en bote entre la jarana del tardeo y la llegada de Papá Noel",
+    "description": "La ciudad se ha echado a la calle para vivir el día de Nochebuena",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/24/ferrol-bote-bote-jarana-tardeo-llegada-papa-noel/00031798135736545286642.htm",
+    "time": "2026-12-24T18:49:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Dos heridos en dos accidentes ocurridos en Valdoviño y Pontedeume",
+    "description": "Una persona sufrió lesiones en el choque de una furgoneta y un coche en la AC-566 y otra requirió asistencia tras una salida de vía en la N-651",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/24/dos-heridos-dos-accidentes-ocurridos-valdovino-pontedeume/00031798133246973940193.htm",
+    "time": "2026-12-24T17:33:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Elías Serantes, veciño de San Sadurniño, un belenista prodixioso con tan só 13 anos",
+    "description": "Este rapaz de Lamas montou un nacemento con máis de 200 figuras na capela de Santo Estevo do Camiño Arriba, en Lamas, a súa parroquia",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/san-sadurnino/2026/12/24/span-langglelias-serantes-vecino-san-sadurnino-belenista-prodixioso-so-13-anosspan/00031798129177712288114.htm",
+    "time": "2026-12-24T17:17:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Haras de Bordo, las cabañas turísticas de una pareja madrileña en Cerdido: «Ya hay reservas»",
+    "description": "Las construcciones, de madera, forman parte de un jardín de una hectárea con plantas de más de 150 especies de todo el mundo",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/cerdido/2026/12/24/haras-bordo-cabanas-turisticas-montadas-pareja-madrilena-cerdido-reservas/00031798117788659133398.htm",
+    "time": "2026-12-24T15:08:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
     "title": "Adeus a Pepe Carbón, referente da memoria de Cabanas e das Fragas",
     "description": "Carpinteiro e traballador de Astano, é un dos homes que mellor encarnaron a memoria da resistencia ao franquismo na posguerra",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/cabanas/2026/12/24/span-langgladeus-pepe-carbon-referente-da-memoria-cabanas-das-fragasspan/00031798110405092552537.htm",
@@ -27,36 +63,9 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "Renunciar a un puesto en Inditex para cumplir el sueño de montar una librería",
-    "description": "Tras 16 años en la multinacional textil, una enfermedad que la obligó a volver a aprender a caminar hizo que la ferrolana Maryi Malca cambiase de rumbo",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/23/renunciar-puesto-inditex-cumplir-sueno-montar-libreria/00031798046283880238431.htm",
-    "time": "2026-12-24T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "Soluciones de futuro para el embalse de As Forcadas: un trasvase desde el lago de As Pontes o agua del pantano del Eume",
     "description": "Esta semana ha sobrepasado el 50 % de ocupación por primera vez desde agosto",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/24/embalse-as-forcadas-sobrepasa-50-primera-vez-agosto/0003_202612F24C3994.htm",
-    "time": "2026-12-24T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El BNG critica la «lameira» del aparcamiento del Sánchez Aguilera",
-    "description": "La explanada se utiliza desde hace un año para el acopio de material de obra de la calle Rubalcava",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/24/bng-critica-lameira-aparcamiento-sanchez-aguilera/0003_202612F24C3992.htm",
-    "time": "2026-12-24T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Qué hacer en Nochebuena y en Navidad: las cabalgatas de Papá Noel toman Ferrolterra, Eume y Ortegal",
-    "description": "Para disfrutar también de la jornada de Navidad, los villancicos tomarán las calles y las atracciones como la pista de hielo abrirán sus puertas",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/23/nochebuena-navidad-cabalgatas-papa-noel-toman-ferrolterra-eume-ortegal/00031798040107999665990.htm",
     "time": "2026-12-24T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -72,19 +81,19 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "Ferrol vive la Navidad con tradición, música y solidaridad",
-    "description": "",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/24/ferrol-vive-navidad-tradicion-musica-solidaridad/0003_202612F24C8992.htm",
+    "title": "Renunciar a un puesto en Inditex para cumplir el sueño de montar una librería",
+    "description": "Tras 16 años en la multinacional textil, una enfermedad que la obligó a volver a aprender a caminar hizo que la ferrolana Maryi Malca cambiase de rumbo",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/23/renunciar-puesto-inditex-cumplir-sueno-montar-libreria/00031798046283880238431.htm",
     "time": "2026-12-24T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
   },
   {
-    "title": "Arde un coche en plena AP-9 antes del túnel de Cabanas",
-    "description": "Aunque no ha habido que lamentar heridos, uno de los carriles de la autopista sentido A Coruña se encuentra cortado",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/23/arde-coche-plena-ap-9-tunel-cabanas/00031798045922580159235.htm",
-    "time": "2026-12-23T17:41:00+00:00",
+    "title": "Ferrol vive la Navidad con tradición, música y solidaridad",
+    "description": "",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/24/ferrol-vive-navidad-tradicion-musica-solidaridad/0003_202612F24C8992.htm",
+    "time": "2026-12-24T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -103,15 +112,6 @@
     "description": "Deportivo, Ceuta o Eldense también tenían 26 puntos a estas alturas de liga",
     "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/24/espejos-mirarse-racing-sonar-ascenso/0003_202612F24P46991.htm",
     "time": "2026-12-23T16:31:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Excarcelado el conductor de uno de los tres coches implicados en un accidente en Cabanas",
-    "description": "El choque se produjo a la altura de la curva do Gaiteiro",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/cabanas/2026/12/23/excarcelado-conductor-tres-coches-implicados-accidente-cabanas/00031798041276180546958.htm",
-    "time": "2026-12-23T16:21:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
