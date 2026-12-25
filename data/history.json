@@ -1,7 +1,16 @@
 {
   "hours": 48,
-  "count": 440,
+  "count": 434,
   "items": [
+    {
+      "title": "Un incendio en Recimil obliga a movilizar a los bomberos de Ferrol en Nochebuena",
+      "description": "El fuego se originó en un transformador eléctrico y, aunque se sofocó rápidamente, la vivienda se llenó de una enorme cantidad de humo",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/25/incendio-recimil-obliga-movilizar-bomberos-nochebuena/00031798212569736497526.htm",
+      "time": "2026-12-25T15:51:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "O Parrulo Ferrol blinda su portería hasta el 2029 con la renovación de Caio César",
       "description": "El brasileño, que recaló en A Malata el pasado mercado invernal, apuntala el proyecto a largo plazo",
@@ -3895,69 +3904,6 @@
       "description": "La apertura de Irmandiños redescubre la fachada marítima en una jornada «histórica»",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/24/estreno-ferrol-muralla/0003_202612F24C1992.htm",
       "time": "2026-12-23T17:38:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Los espejos en los que mirarse del Racing para soñar con el ascenso",
-      "description": "Deportivo, Ceuta o Eldense también tenían 26 puntos a estas alturas de liga",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/24/espejos-mirarse-racing-sonar-ascenso/0003_202612F24P46991.htm",
-      "time": "2026-12-23T16:31:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Excarcelado el conductor de uno de los tres coches implicados en un accidente en Cabanas",
-      "description": "El choque se produjo a la altura de la curva do Gaiteiro",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cabanas/2026/12/23/excarcelado-conductor-tres-coches-implicados-accidente-cabanas/00031798041276180546958.htm",
-      "time": "2026-12-23T16:21:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La Copa, el sueño de Navidad de O Parrulo Ferrol",
-      "description": "El técnico Gerard Casas y los capitanes Orzáez, Novoa y Turbi brindan por un torneo de apertura para enmarcar que esperan coronar el domingo con una histórica clasificación",
-      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/23/copa-sueno-navidad-parrulo-ferrol/00031798032669945223414.htm",
-      "time": "2026-12-23T14:22:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Jorge Suárez repite como candidato a la alcaldía por Ferrol en Común",
-      "description": "Concurrirá por cuarta vez a las municipales, encabezando el frente de izquierdas que integran FeC, Esquerda Unida, Sumar, Podemos y Anova",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/23/jorge-suarez-repite-candidato-alcaldia-ferrol-comun/00031798026384922184697.htm",
-      "time": "2026-12-23T12:46:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La iluminación de Tribuna y Preferencia, operativa para la visita del Real Avilés a A Malata",
-      "description": "El primer encuentro vespertino del Racing Club Ferrol contará con el soporte de las torretas perimetrales y de la iluminación de cubierta de esos dos sectores",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/23/iluminacion-tribuna-preferencia-operativa-visita-real-aviles-malata/00031798028683293308584.htm",
-      "time": "2026-12-23T12:31:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La fragata Méndez Núñez pone a prueba su capacidad para interceptar tráfico de armas en alta mar",
-      "description": "Su dotación participó en un simulacro de abordaje con resistencia junto a fuerzas especiales y un helicóptero de la Armada",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/23/fragata-mendez-nunez-pone-prueba-capacidad-interceptar-trafico-armas-alta-mar/00031798023027052428265.htm",
-      "time": "2026-12-23T11:02:01+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La fragata Méndez Núñez pone a prueba su capacidad para interceptar tráfico de armas en alta mar",
-      "description": "Su dotación participó en un simulacro de abordaje con resistencia junto a fuerzas especiales y un helicóptero de la Armada",
-      "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/23/fragata-mendez-nunez-pone-prueba-capacidad-interceptar-trafico-armas-alta-mar/00031798023027052428265.htm",
-      "time": "2026-12-23T11:02:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
