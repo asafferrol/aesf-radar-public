@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T19:27:29.140918+00:00",
-  "count": 288,
+  "generated_at": "2026-12-26T22:56:59.865545+00:00",
+  "count": 291,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -13,9 +13,10 @@
       "name": "DOG · Xunta de Galicia"
     },
     "boe": {
-      "ok": true,
-      "count": 188,
-      "name": "BOE"
+      "ok": false,
+      "count": 0,
+      "name": "BOE",
+      "error": "<urlopen error timed out>"
     },
     "youtube": {
       "ok": true,
@@ -25,6 +26,33 @@
     }
   },
   "items": [
+    {
+      "title": "Adiós a Ramón Vázquez Mayo, gran precursor del kárate de Ferrolterra: «Su legado permanecerá»",
+      "description": "El fundador del emblemático club Renbukan de Ferrol, que presidió la Federación Galega durante un cuarto de siglo, falleció a los 85 años",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/26/adios-ramon-vazquez-mayo-gran-precursor-karate-ferrolterra-legado-permanecera/00031798322031746497912.htm",
+      "time": "2026-12-26T22:05:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Derbi «a pedir de boca» para un Parrulo que busca estar en la Copa",
+      "description": "Los ferrolanos conseguirán el pase directo si logran la victoria ante el Noia",
+      "url": "https://www.lavozdegalicia.es/noticia/barbanza/noia/2026/12/27/derbi-pedir-boca-parrulo-busca-estar-copa/0003_202612F27P42991.htm",
+      "time": "2026-12-26T20:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Varias convocatorias con el Racing y la cuenta pendiente del debut para la factoría sub-23 de la UD Somozas",
+      "description": "El lateral ferrolano Álex González es el jugador con más participación en el equipo que comanda Stili",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/26/varias-convocatorias-racing-cuenta-pendiente-debut-factoria-sub-23-somozas/00031798312261571952794.htm",
+      "time": "2026-12-26T19:50:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Radiografía a medio año de alianza entre el Racing Club Ferrol y la UD Somozas",
       "description": "Stili, responsable del banquillo del Manolo Candocia, hace un balance positivo de esta primera toma de contacto e insta a seguir dando pasos",
