@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T15:16:38.668922+00:00",
-  "count": 289,
+  "generated_at": "2026-12-26T19:27:29.140918+00:00",
+  "count": 288,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -25,6 +25,24 @@
     }
   },
   "items": [
+    {
+      "title": "Radiografía a medio año de alianza entre el Racing Club Ferrol y la UD Somozas",
+      "description": "Stili, responsable del banquillo del Manolo Candocia, hace un balance positivo de esta primera toma de contacto e insta a seguir dando pasos",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/26/radiografia-medio-ano-alianza-racing-club-ferrol-somozas/00031798311058006524282.htm",
+      "time": "2026-12-26T19:05:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Cuatro heridos en una salida de vía en Cariño",
+      "description": "El accidente tuvo lugar en el lugar de Reboredo, en la carretera DP-6121",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/carino/2026/12/26/cuatro-heridos-salida-via-carino/00031798304584687428187.htm",
+      "time": "2026-12-26T17:42:06+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Chus Mateo estrena el renovado pabellón 5 de FIMO en el arranque del Clínic Memorial César Manso",
       "description": "Las sesiones de baloncesto seguirán el domingo en Esteiro",
@@ -2598,33 +2616,6 @@
       "source": "BOE",
       "source_id": "boe",
       "type": "OFICIAL"
-    },
-    {
-      "title": "Ferrol, de bote en bote entre la jarana del tardeo y la llegada de Papá Noel",
-      "description": "La ciudad se ha echado a la calle para vivir el día de Nochebuena",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/24/ferrol-bote-bote-jarana-tardeo-llegada-papa-noel/00031798135736545286642.htm",
-      "time": "2026-12-24T18:49:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Dos heridos en dos accidentes ocurridos en Valdoviño y Pontedeume",
-      "description": "Una persona sufrió lesiones en el choque de una furgoneta y un coche en la AC-566 y otra requirió asistencia tras una salida de vía en la N-651",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/24/dos-heridos-dos-accidentes-ocurridos-valdovino-pontedeume/00031798133246973940193.htm",
-      "time": "2026-12-24T17:33:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Elías Serantes, veciño de San Sadurniño, un belenista prodixioso con tan só 13 anos",
-      "description": "Este rapaz de Lamas montou un nacemento con máis de 200 figuras na capela de Santo Estevo do Camiño Arriba, en Lamas, a súa parroquia",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/san-sadurnino/2026/12/24/span-langglelias-serantes-vecino-san-sadurnino-belenista-prodixioso-so-13-anosspan/00031798129177712288114.htm",
-      "time": "2026-12-24T17:17:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
     }
   ]
 }
