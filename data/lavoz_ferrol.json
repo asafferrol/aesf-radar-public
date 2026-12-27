@@ -1,5 +1,32 @@
 [
   {
+    "title": "Jon García y Fabio, los dos refuerzos de invierno con aureola de líder en el Racing",
+    "description": "La cesión del central vasco en el 2020 y la exitosa prueba del pivote canario son dos de las operaciones de enero que cuajaron en el combinado ferrolano",
+    "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/27/jon-garcia-fabio-dos-refuerzos-invierno-aureola-lider-racing/00031798383329887221360.htm",
+    "time": "2026-12-27T15:14:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Lino López antes de la visita a Girona: «Es más importante pensar en la estabilidad del club que cualquier otro objetivo»",
+    "description": "El entrenador del Baxi Ferrol destaca la dificultad de visitar a un Spar Girona reforzado y que también apura sus opciones coperas",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/27/lino-lopez-clasificacion-copa-jugamos-conseguir-victoria-de-estabilidad/00031798380006575885832.htm",
+    "time": "2026-12-27T14:19:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Tania Sabín, escritora afincada en Narón: «La depresión no siempre grita»",
+    "description": "La joven autora acaba de publicar «Años prestados», una novela en la que se sumerge en la salud mental",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/17/recorrido-derribar-estigma-salud-mental/0003_202612SL17F32991.htm",
+    "time": "2026-12-27T12:27:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
     "title": "El nuevo Ferrol que se abre al mar",
     "description": "El derribo de la muralla del Arsenal transformó la parte trasera de la ciudad en su renovada fachada",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/nuevo-ferrol-abre-mar/0003_202612G27P6991.htm",
@@ -27,18 +54,18 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "El puerto exterior de Ferrol gana pulso como plataforma internacional del motor",
-    "description": "Caneliñas acoge en seis meses dos descargas de vehículos de marcas chinas",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/puerto-exterior-gana-pulso-plataforma-internacional-motor/0003_202612F27C1992.htm",
+    "title": "La construcción en Ferrolterra, mucha carga de trabajo y poco personal: «Contratas solo lo que puedes atender»",
+    "description": "La falta de mano de obra frena a las empresas del sector y retrasa tanto las nuevas edificaciones como las reformas",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/construccion-acaba-ano-igual-empezo-carga-trabajo-personal/0003_202612F27C5991.htm",
     "time": "2026-12-27T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
   },
   {
-    "title": "La construcción en Ferrolterra, mucha carga de trabajo y poco personal: «Contratas solo lo que puedes atender»",
-    "description": "La falta de mano de obra frena a las empresas del sector y retrasa tanto las nuevas edificaciones como las reformas",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/construccion-acaba-ano-igual-empezo-carga-trabajo-personal/0003_202612F27C5991.htm",
+    "title": "El puerto exterior de Ferrol gana pulso como plataforma internacional del motor",
+    "description": "Caneliñas acoge en seis meses dos descargas de vehículos de marcas chinas",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/puerto-exterior-gana-pulso-plataforma-internacional-motor/0003_202612F27C1992.htm",
     "time": "2026-12-27T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -103,15 +130,6 @@
     "description": "Stili, responsable del banquillo del Manolo Candocia, hace un balance positivo de esta primera toma de contacto e insta a seguir dando pasos",
     "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/26/radiografia-medio-ano-alianza-racing-club-ferrol-somozas/00031798311058006524282.htm",
     "time": "2026-12-26T19:05:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Cuatro heridos en una salida de vía en Cariño",
-    "description": "El accidente tuvo lugar en el lugar de Reboredo, en la carretera DP-6121",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/carino/2026/12/26/cuatro-heridos-salida-via-carino/00031798304584687428187.htm",
-    "time": "2026-12-26T17:42:06+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -207,28 +225,10 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "El Racing Club Ferrol encarrila la cesión de Lucas Cañizares para reforzar la portería",
-    "description": "El guardameta de 24 años recalará procedente del Tondela, club perteneciente al Grupo Élite",
-    "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/23/racing-cierra-cesion-lucas-canizares-reforzar-porteria/00031798045911107649922.htm",
-    "time": "2026-12-24T08:42:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "Ferrol vive la Navidad con tradición, música y solidaridad",
     "description": "",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/24/ferrol-vive-navidad-tradicion-musica-solidaridad/0003_202612F24C8992.htm",
     "time": "2026-12-24T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Los espejos en los que mirarse del Racing para soñar con el ascenso",
-    "description": "Deportivo, Ceuta o Eldense también tenían 26 puntos a estas alturas de liga",
-    "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/24/espejos-mirarse-racing-sonar-ascenso/0003_202612F24P46991.htm",
-    "time": "2026-12-23T16:31:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"

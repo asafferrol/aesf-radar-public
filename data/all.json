@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T08:54:36.931828+00:00",
-  "count": 214,
+  "generated_at": "2026-12-27T15:48:39.510202+00:00",
+  "count": 216,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -25,6 +25,33 @@
     }
   },
   "items": [
+    {
+      "title": "Jon García y Fabio, los dos refuerzos de invierno con aureola de líder en el Racing",
+      "description": "La cesión del central vasco en el 2020 y la exitosa prueba del pivote canario son dos de las operaciones de enero que cuajaron en el combinado ferrolano",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/27/jon-garcia-fabio-dos-refuerzos-invierno-aureola-lider-racing/00031798383329887221360.htm",
+      "time": "2026-12-27T15:14:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Lino López antes de la visita a Girona: «Es más importante pensar en la estabilidad del club que cualquier otro objetivo»",
+      "description": "El entrenador del Baxi Ferrol destaca la dificultad de visitar a un Spar Girona reforzado y que también apura sus opciones coperas",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/27/lino-lopez-clasificacion-copa-jugamos-conseguir-victoria-de-estabilidad/00031798380006575885832.htm",
+      "time": "2026-12-27T14:19:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Tania Sabín, escritora afincada en Narón: «La depresión no siempre grita»",
+      "description": "La joven autora acaba de publicar «Años prestados», una novela en la que se sumerge en la salud mental",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/17/recorrido-derribar-estigma-salud-mental/0003_202612SL17F32991.htm",
+      "time": "2026-12-27T12:27:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "El nuevo Ferrol que se abre al mar",
       "description": "El derribo de la muralla del Arsenal transformó la parte trasera de la ciudad en su renovada fachada",
@@ -1938,15 +1965,6 @@
       "description": "El fuego se originó en un transformador eléctrico y, aunque se sofocó rápidamente, la vivienda se llenó de una enorme cantidad de humo",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/25/incendio-recimil-obliga-movilizar-bomberos-nochebuena/00031798212569736497526.htm",
       "time": "2026-12-25T15:51:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "O Parrulo Ferrol blinda su portería hasta el 2029 con la renovación de Caio César",
-      "description": "El brasileño, que recaló en A Malata el pasado mercado invernal, apuntala el proyecto a largo plazo",
-      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/25/parrulo-ferrol-blinda-porteria-2029-renovacion-caio-cesar/00031798188880046885851.htm",
-      "time": "2026-12-25T09:08:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
