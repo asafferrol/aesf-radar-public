@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T02:14:39.899874+00:00",
-  "count": 206,
+  "generated_at": "2026-12-27T08:54:36.931828+00:00",
+  "count": 214,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -25,6 +25,78 @@
     }
   },
   "items": [
+    {
+      "title": "El nuevo Ferrol que se abre al mar",
+      "description": "El derribo de la muralla del Arsenal transformó la parte trasera de la ciudad en su renovada fachada",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/nuevo-ferrol-abre-mar/0003_202612G27P6991.htm",
+      "time": "2026-12-27T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El PSOE critica la gestión de Rey Varela: « Só investiu 14 de cada 100 euros destinados a novos proxectos »",
+      "description": "Los socialistas lamentan que Ferrol sea «a cidade galega con peor nivel de execución orzamentaria»",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/27/psoe-critica-gestion-rey-varela-span-langglso-investiu-14-100-euros-novos-proxectosspan/0003_202612F27C2992.htm",
+      "time": "2026-12-27T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El proyecto Ferrol, Cidade do Deporte, avanza en Fimo",
+      "description": "El conselleiro Diego Calvo vio la obra rematada del pabellón 5",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/proyecto-ferrol-cidade-do-deporte-avanza-fimo/0003_202612F27C2991.htm",
+      "time": "2026-12-27T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El puerto exterior de Ferrol gana pulso como plataforma internacional del motor",
+      "description": "Caneliñas acoge en seis meses dos descargas de vehículos de marcas chinas",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/puerto-exterior-gana-pulso-plataforma-internacional-motor/0003_202612F27C1992.htm",
+      "time": "2026-12-27T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La construcción en Ferrolterra, mucha carga de trabajo y poco personal: «Contratas solo lo que puedes atender»",
+      "description": "La falta de mano de obra frena a las empresas del sector y retrasa tanto las nuevas edificaciones como las reformas",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/construccion-acaba-ano-igual-empezo-carga-trabajo-personal/0003_202612F27C5991.htm",
+      "time": "2026-12-27T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Ellos trabajan mientras el resto se divierte: «A garda de Nadal lévase peor se tes fillos»",
+      "description": "Empleados de profesiones sin festivos cuentan cómo pasan estas jornadas",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/trabajan-resto-divierte-garda-nadal-levase-peor-tes-fillos/0003_202612F27C3991.htm",
+      "time": "2026-12-27T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Nazareth Martín, organizadora del Festival Internacional de Cine de Ferrol: «Cuando vienes de fuera, ves un enorme potencial en Ferrol que no está explotado»",
+      "description": "Esta canaria, trabajadora en el hospital, organiza el primer festival de cine de la ciudad: será del 19 al 23 de abril",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/vienes-fuera-ves-enorme-potencial-ferrol-explotado/0003_202612F27C8993.htm",
+      "time": "2026-12-27T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El centro ferrolano acusa la falta de contenedores de papel a la espera de los nuevos",
+      "description": "El Concello recuerda que la recogida actual es puerta a puerta y anuncia que las calles transversales contarán con islas completas de cinco colectores",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/centro-ferrolano-acusa-falta-contenedores-papel-espera-nuevos/0003_202612F27C4991.htm",
+      "time": "2026-12-27T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Adiós a Ramón Vázquez Mayo, gran precursor del kárate de Ferrolterra: «Su legado permanecerá»",
       "description": "El fundador del emblemático club Renbukan de Ferrol, que presidió la Federación Galega durante un cuarto de siglo, falleció a los 85 años",
