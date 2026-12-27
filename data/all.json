@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T15:48:39.510202+00:00",
-  "count": 216,
+  "generated_at": "2026-12-27T20:11:26.734320+00:00",
+  "count": 214,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -25,6 +25,15 @@
     }
   },
   "items": [
+    {
+      "title": "El Noia pellizca a O Parrulo en un derbi de infarto en A Malata (2-2)",
+      "description": "Los de Palmas, que llegaron mermados por las bajas y tiraron de orgullo, tuvieron la victoria en un tanto anulado a Rubi sobre la bocina",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/27/parrulo-noia/00031798386546213940888.htm",
+      "time": "2026-12-27T18:58:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Jon García y Fabio, los dos refuerzos de invierno con aureola de líder en el Racing",
       "description": "La cesión del central vasco en el 2020 y la exitosa prueba del pivote canario son dos de las operaciones de enero que cuajaron en el combinado ferrolano",
@@ -1941,33 +1950,6 @@
       "source": "BOE",
       "source_id": "boe",
       "type": "OFICIAL"
-    },
-    {
-      "title": "Prólogo a un agitado mercado de invierno en las oficinas del Racing Club Ferrol",
-      "description": "A una semana de que se abra oficialmente la ventana de incorporaciones, y a pesar de que el club cuenta con fichas libres, se esperan entradas y salidas",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/25/prologo-agitado-mercado-invierno-oficinas-racing-club-ferrol/00031798219430346797715.htm",
-      "time": "2026-12-25T18:17:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El sol invita a pasar la Navidad en las playas de Ferrol",
-      "description": "El buen tiempo y las ganas de disfrutar de los regalos llenaron también los parques de la ciudad",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/26/dia-navidad-soleado-invito-pasear-playa/0003_202612F26C4991.htm",
-      "time": "2026-12-25T17:34:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Un incendio en Recimil obliga a movilizar a los bomberos de Ferrol en Nochebuena",
-      "description": "El fuego se originó en un transformador eléctrico y, aunque se sofocó rápidamente, la vivienda se llenó de una enorme cantidad de humo",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/25/incendio-recimil-obliga-movilizar-bomberos-nochebuena/00031798212569736497526.htm",
-      "time": "2026-12-25T15:51:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
     }
   ]
 }
