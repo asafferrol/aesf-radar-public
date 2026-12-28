@@ -1,7 +1,61 @@
 {
   "hours": 48,
-  "count": 460,
+  "count": 461,
   "items": [
+    {
+      "title": "La Policía identifica a dos individuos que intentaban okupar la casa San Román, en Narón",
+      "description": "La mansión indiana fue adquirida a finales del 2024 para ser convertida en alojamiento turístico y de celebraciones",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/28/policia-identifica-dos-individuos-intentaban-okupar-casa-san-roman-naron/00031798475730313967613.htm",
+      "time": "2026-12-28T16:48:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La Cofradía de Dolores recauda 3.311 euros en su cena cenéfica a favor de Cáritas Diocesana",
+      "description": "Se trata de la mayor cantidad reunida desde que se celebra la iniciativa",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/cofradia-dolores-recauda-3311-euros-cena-benefica-favor-caritas-diocesana/0003_202612F29C2991.htm",
+      "time": "2026-12-28T16:45:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Mingo, una «mosca cojonera» del gol al servicio del Racing",
+      "description": "El delantero, que ya entrenó este lunes en Ferrol, explica que no dudó en aceptar una cesión que ya valoró positivamente este mismo verano",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/28/mingo-mosca-cojonera-gol-racing/00031798474696072261846.htm",
+      "time": "2026-12-28T16:40:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Una persona de 72 años, trasladada al hospital tras sufrir un atropello en Ferrol",
+      "description": "El suceso se produjo este lunes en la carretera de la Trinchera",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/28/persona-72-anos-trasladada-hospitaltras-sufrir-atropello-ferrol/00031798471199892974571.htm",
+      "time": "2026-12-28T16:03:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Duelo universitario y una posible campanada del Baxi Ferrol",
+      "description": "Las de Lino López, que nunca ganaron en Fontajau, visitan este martes al SPAR Girona dependiendo de sí mismas para la Copa",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/28/duelo-universitario-posible-campanada-baxi-ferrol/00031798469524044784281.htm",
+      "time": "2026-12-28T15:33:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Así son las cuentas de O Parrulo Ferrol para un billete directo a la Copa de España",
+      "description": "A los de Casas les vale con un empate para acabar la apertura entre los seis primeros y, en caso contrario, quedaría la vía de acudir mediante los otros dos puestos que se juegan en eliminatorias",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/28/cuentas-parrulo-ferrol-billete-directo-copa-espana/00031798464256460277242.htm",
+      "time": "2026-12-28T13:33:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Lucas Cañizares cruza la pasarela del Tondela y recala en A Malata",
       "description": "El guardameta se suma a Mingo se convierte en la primera sinergia efectiva entre el Racing y el combinado luso desde que Élite tomó las riendas",
@@ -4089,55 +4143,10 @@
       "type": "NOTICIAS"
     },
     {
-      "title": "Adiós a Ramón Vázquez Mayo, gran precursor del kárate de Ferrolterra: «Su legado permanecerá»",
-      "description": "El fundador del emblemático club Renbukan de Ferrol, que presidió la Federación Galega durante un cuarto de siglo, falleció a los 85 años",
-      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/26/adios-ramon-vazquez-mayo-gran-precursor-karate-ferrolterra-legado-permanecera/00031798322031746497912.htm",
-      "time": "2026-12-26T22:05:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Derbi «a pedir de boca» para un Parrulo que busca estar en la Copa",
-      "description": "Los ferrolanos conseguirán el pase directo si logran la victoria ante el Noia",
-      "url": "https://www.lavozdegalicia.es/noticia/barbanza/noia/2026/12/27/derbi-pedir-boca-parrulo-busca-estar-copa/0003_202612F27P42991.htm",
-      "time": "2026-12-26T20:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Varias convocatorias con el Racing y la cuenta pendiente del debut para la factoría sub-23 de la UD Somozas",
-      "description": "El lateral ferrolano Álex González es el jugador con más participación en el equipo que comanda Stili",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/26/varias-convocatorias-racing-cuenta-pendiente-debut-factoria-sub-23-somozas/00031798312261571952794.htm",
-      "time": "2026-12-26T19:50:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Radiografía a medio año de alianza entre el Racing Club Ferrol y la UD Somozas",
-      "description": "Stili, responsable del banquillo del Manolo Candocia, hace un balance positivo de esta primera toma de contacto e insta a seguir dando pasos",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/26/radiografia-medio-ano-alianza-racing-club-ferrol-somozas/00031798311058006524282.htm",
-      "time": "2026-12-26T19:05:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Cuatro heridos en una salida de vía en Cariño",
-      "description": "El accidente tuvo lugar en el lugar de Reboredo, en la carretera DP-6121",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/carino/2026/12/26/cuatro-heridos-salida-via-carino/00031798304584687428187.htm",
-      "time": "2026-12-26T17:42:06+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Chus Mateo estrena el renovado pabellón 5 de FIMO en el arranque del Clínic Memorial César Manso",
-      "description": "Las sesiones de baloncesto seguirán el domingo en Esteiro",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/26/chus-mateo-estrena-renovado-pabellon-5-fimo-arranque-clinic-memorial-cesar-manso/00031798295361166188631.htm",
-      "time": "2026-12-26T14:46:00+00:00",
+      "title": "Quesos Hipólito, de 60.000 pesetas a seis millones de euros",
+      "description": "La marca ferrolana lleva cerca de 60 años comercializando productos elaborados en fábricas artesanales gallegas",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/quesos-hipolito-60000-pesetas-seis-millones-euros/0003_202612SM27P7991.htm",
+      "time": "2026-12-27T04:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
