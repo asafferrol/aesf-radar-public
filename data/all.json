@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T22:21:59.196775+00:00",
-  "count": 461,
+  "generated_at": "2026-12-29T04:16:26.377858+00:00",
+  "count": 501,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
-      "count": 49,
+      "count": 50,
       "name": "La Voz de Galicia · Ferrol"
     },
     "dog": {
       "ok": true,
-      "count": 39,
+      "count": 40,
       "name": "DOG · Xunta de Galicia"
     },
     "boe": {
@@ -25,6 +25,447 @@
     }
   },
   "items": [
+    {
+      "title": "El precio de la vivienda llega a triplicarse en Ferrolterra: «Piso que entra, piso que sale»",
+      "description": "La escasez de oferta y la alta demanda se traducen en incrementos que van del 25 al 200 %",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/29/precio-vivienda-triplica/0003_202612F29C1991.htm",
+      "time": "2026-12-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Cristina García Rey, deputada de Plans Provinciais: « O Plan Único é a principal ferramenta dos concellos pequenos para financiarse »",
+      "description": "A concelleira de Moeche propón incluír nos criterios de distribución dos fondos o avellentamento e a dispersión da poboación",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ortigueira/2026/12/29/span-langgl-plan-unico-e-principal-ferramenta-dos-concellos-pequenos-financiarsespan/0003_202612F29C6995.htm",
+      "time": "2026-12-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La plaza de Rosalía de Castro, en Ferrol, reabre este martes",
+      "description": "El Concello aprobó también la contratación de las obras en Porta de Neira, la demolición de edificios en Canido y la reapertura de los comedores sénior",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/29/reabre-plaza-rosalia-castro/0003_202612F29C3991.htm",
+      "time": "2026-12-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El belén de la Orden Tercera dona la recaudación del lunes a AFAL",
+      "description": "Este martes se conocerán los ganadores del V Concurso de Belenes Alfredo Martín",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/29/belen-orden-tercera-dona-recaudacion-lunes-afal/0003_202612F29C3994.htm",
+      "time": "2026-12-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La cita de Año Nuevo",
+      "description": "El Club Montaña Ferrol-Alpinista Abrente recibirá el 2027 con la tradicional subida a Chamorro",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/28/cita-ano-nuevo/00031798474617623536572.htm",
+      "time": "2026-12-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Microteatro en Canido",
+      "description": "La peluquería Paco acogió de nuevo una representación teatral",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/28/microteatro-canido/00031798474430816849861.htm",
+      "time": "2026-12-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "As Pontes lideró las ventas de MercaNaVila en la comarca con un volumen de ventas de 420.000 euros",
+      "description": "Los 47 comercios aplicaron a sus clientes descuentos por importe de 187.640 euros, aportados por la Diputación",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/as-pontes-lidero-ventas-mercanavila-comarca/0003_202612F29C5993.htm",
+      "time": "2026-12-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El astillero de Esteiro en los siglos XVIII y XIX",
+      "description": "Historia de una transformación industrial",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/astillero-esteiro-siglos-xviii-xix/0003_202612F29C4991.htm",
+      "time": "2026-12-29T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La playa Grande de Miño, más de un kilómetro con bateas destrozadas",
+      "description": "La empresa propietaria recuperó varios flotadores en el mar y las furnas",
+      "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/29/playa-grande-mino-kilometro-bateas-destrozadas/0003_202612H29C6991.htm",
+      "time": "2026-12-29T03:46:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "RESOLUCIÓN de 22 de diciembre de 2026 por la que se da publicidad al Acuerdo de 22 de diciembre del Consejo Rector de esta entidad por el que se nombra al gerente de Augas de Galicia.",
+      "description": "b) Nombramientos Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO143-221226-0004_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ORDEN de 27 de noviembre de 2026 por la que se establecen las bases reguladoras para la concesión de subvenciones, mediante tramitación anticipada y en régimen de concurrencia competitiva, para desarrollar áreas de estacionamiento seguras y protegidas para vehículos de transporte de mercancías (AESP) en la Comunidad Autónoma de Galicia, y se convocan estas para el año 2027 (código de procedimiento IF313A).",
+      "description": "III. Otras disposiciones Consellería de Presidencia, Justicia y Deportes",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG0759-031226-0005_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "EXTRACTO de la Orden de 27 de noviembre de 2026 por la que se establecen las bases reguladoras para la concesión de subvenciones, mediante tramitación anticipada y en régimen de concurrencia competitiva, para desarrollar áreas de estacionamiento seguras y protegidas para vehículos de transporte de mercancías (AESP) en la Comunidad Autónoma de Galicia, y se convocan estas para el año 2027 (código de procedimiento IF313A).",
+      "description": "III. Otras disposiciones Consellería de Presidencia, Justicia y Deportes",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG0759-031226-0006_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 15 de diciembre de 2026 por la que se da publicidad al Acuerdo del Consejo de Dirección que aprueba las bases reguladoras de las ayudas Fast Track Innova, y se convocan para los años 2027-2028 en régimen de concurrencia no competitiva (código de procedimiento IG408R).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-141226-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "EXTRACTO de la Resolución de 15 de diciembre de 2026 por la que se da publicidad al Acuerdo del Consejo de Dirección que aprueba las bases reguladoras de las ayudas Fast Track Innova, y se convocan para los años 2027-2028 en régimen de concurrencia no competitiva (código de procedimiento IG408R).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-141226-0002_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 15 de diciembre de 2026 por la que se da publicidad al Acuerdo del Consejo de Dirección que aprueba las bases reguladoras de las ayudas para activar la demanda empresarial de productos y servicios innovadores, programa Innovamercado, y se procede a su convocatoria para el año 2027 en régimen de concurrencia no competitiva (código de procedimiento IG408Q).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-141226-0003_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "EXTRACTO de la Resolución de 15 de diciembre de 2026 por la que se da publicidad al Acuerdo del Consejo de Dirección que aprueba las bases reguladoras de las ayudas para activar la demanda empresarial de productos y servicios innovadores, programa Innovamercado, y se procede a su convocatoria para el año 2027 en régimen de concurrencia no competitiva (código de procedimiento IG408Q).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-141226-0004_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 16 de diciembre de 2026 por la que se da publicidad al Acuerdo del Consejo de Dirección que aprueba las bases reguladoras de préstamos directos para la financiación empresarial en Galicia, y se procede a su convocatoria para los años 2027-2028 en régimen de concurrencia no competitiva (código de procedimiento IG408B).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-161226-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "EXTRACTO de la Resolución de 16 de diciembre de 2026 por la que se da publicidad al Acuerdo del Consejo de Dirección que aprueba las bases reguladoras de préstamos directos para la financiación empresarial en Galicia, y se procede a su convocatoria para los años 2027-2028 en régimen de concurrencia no competitiva (código de procedimiento IG408B).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-161226-0002_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 22 de diciembre de 2026 por la que se da publicidad al Acuerdo del Consejo de Dirección que aprueba las bases reguladoras de las ayudas para la atracción de empresas a Galicia, cofinanciadas por la Unión Europea en el marco del programa Galicia Feder 2021-2027, y se procede a su convocatoria en régimen de concurrencia no competitiva para los años 2027-2028-2029 (código de procedimiento IG408H).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-161226-0003_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "EXTRACTO de la Resolución de 22 de diciembre de 2026 por la que se da publicidad al Acuerdo del Consejo de Dirección que aprueba las bases reguladoras de las ayudas para la atracción de empresas a Galicia, cofinanciadas por la Unión Europea en el marco del programa Galicia Feder 2021-2027, y se procede a su convocatoria en régimen de concurrencia no competitiva para los años 2027-2028-2029 (código de procedimiento IG408H).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-161226-0004_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 22 de diciembre de 2026 por la que se da publicidad al Acuerdo del Consejo de Dirección que aprueba las bases reguladoras de las ayudas Innovación Galicia para proyectos de innovación industrial basados en inteligencia artificial, y se convocan para los ejercicios 2027-2028 en régimen de concurrencia competitiva (código de procedimiento IG407A).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-161226-0005_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "EXTRACTO de la Resolución de 22 de diciembre de 2026 por la que se da publicidad al Acuerdo del Consejo de Dirección que aprueba las bases reguladoras de las ayudas Innovación Galicia para proyectos de innovación industrial basados en inteligencia artificial, y se convocan para los ejercicios 2027-2028 en régimen de concurrencia competitiva (código de procedimiento IG407A).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-161226-0006_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 22 de diciembre de 2026 por la que se da publicidad al Acuerdo del Consejo de Dirección que aprueba las bases reguladoras de los préstamos parcialmente reembolsables para proyectos de inversión de las pymes y proyectos empresariales tractores de grandes empresas generadores de empleo, previstos en el instrumento financiero del Programa del Fondo de Transición Justa de España 2021-2027. Territorio P2 A Coruña, y se procede a su convocatoria para los años 2027-2028 en régimen de concurrencia competitiva (código de procedimiento IG408J).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-161226-0007_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "EXTRACTO de la Resolución de 22 de diciembre de 2026 por la que se da publicidad al Acuerdo del Consejo de Dirección que aprueba las bases reguladoras de los préstamos parcialmente reembolsables para proyectos de inversión de las pymes y proyectos empresariales tractores de grandes empresas generadores de empleo, previstos en el instrumento financiero del Programa del Fondo de Transición Justa de España 2021-2027. Territorio P2 A Coruña, y se procede a su convocatoria para los años 2027-2028 en régimen de concurrencia competitiva (código de procedimiento IG408J).",
+      "description": "III. Otras disposiciones Instituto Gallego de Promoción Económica",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-161226-0008_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 18 de diciembre de 2026 por la que se nombra personal funcionario de carrera del cuerpo facultativo superior de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo A1, escala de facultativos de archivos, bibliotecas y museos, especialidad de archivos, a una nueva persona aspirante que superó el proceso selectivo, convocado por la Resolución de 22 de diciembre de 2022 (Diario Oficial de Galicia número 244, de 26 de diciembre), y se le adjudica destino definitivo.",
+      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG0597-181226-0002_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 18 de diciembre de 2026 por la que se procede al nombramiento como personal funcionario de carrera en el cuerpo de ayudantes de carácter facultativo de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo C1, escala operativa del Servicio de Guardacostas de Galicia, especialidad de patrón/ona, de las personas aspirantes que aprobaron el proceso selectivo convocado por la Resolución de 14 de mayo de 2025 (Diario Oficial de Galicia número 98, de 23 de mayo), y se les adjudica destino definitivo.",
+      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG0597-181226-0004_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 18 de diciembre de 2026 por la que se procede al nombramiento como personal funcionario de carrera en el cuerpo de ayudantes de carácter facultativo de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo C1, escala operativa del Servicio de Guardacostas de Galicia, especialidad de mecánico/a, de las personas aspirantes que aprobaron el proceso selectivo convocado por la Resolución de 14 de mayo de 2025 (Diario Oficial de Galicia número 98, de 23 de mayo), y se les adjudica destino definitivo.",
+      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG0597-181226-0005_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 18 de diciembre de 2026 por la que se procede al nombramiento como personal funcionario de carrera del cuerpo auxiliar, subgrupo C2, escala auxiliar de archivos, bibliotecas y museos, especialidad de archivos y bibliotecas, de una nueva persona aspirante que superó el proceso selectivo convocado por la Resolución de 22 de diciembre de 2022 (Diario Oficial de Galicia número 244, de 26 de diciembre), y se le adjudica destino definitivo.",
+      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG0597-181226-0003_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 22 de diciembre de 2026, de la Dirección General de Empleo Público y Administración de Personal, por la que se aprueban y se hacen públicos los listados provisionales de personas admitidas y excluidas en el proceso selectivo para el ingreso, por el turno de acceso libre y promoción interna, en el cuerpo de ayudantes de carácter facultativo de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo C1, escala técnica de análisis de laboratorio, convocado por la Resolución de 3 de julio de 2026 (Diario Oficial de Galicia número 128, de 10 de julio).",
+      "description": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG0597-221226-0004_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 17 de diciembre de 2026, de la Gerencia del Área Sanitaria de A Coruña y Cee, por el que se da publicidad a la resolución de la misma fecha para la provisión, por el procedimiento de concurso de méritos, de un puesto de jefatura de grupo de personal estatutario de servicios generales del Servicio de Atención Primaria de Arteixo, del Área Sanitaria de A Coruña y Cee.",
+      "description": "IV. Oposiciones y concursos Servicio Gallego de Salud",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG0003-181226-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "RESOLUCIÓN de 28 de julio de 2026, del Departamento Territorial de A Coruña, por la que se concede la autorización administrativa previa y de construcción de una instalación de distribución eléctrica en el ayuntamiento de Santa Comba (expediente IN407A 2026/087-1)",
+      "description": "a) Administración autonómica Consellería de Economía e Industria",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG0763-290726-0014_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 14 de diciembre de 2026, del Departamento Territorial de Lugo, por el que se hace pública la propuesta de una línea de deslinde del monte vecinal en mano común Bouzón, Barquela y Serra de Rodís (Taboada) con propiedades particulares (expediente 2025_8DES).",
+      "description": "a) Administración autonómica Consellería del Medio Rural",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG0426-141226-0002_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 14 de diciembre de 2026, del Departamento Territorial de Lugo, por el que se hace pública la propuesta de una línea de deslinde del monte vecinal en mano común Ferroedo con propiedades particulares en el ayuntamiento de Pantón (expediente 2026_9DES).",
+      "description": "a) Administración autonómica Consellería del Medio Rural",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG0426-141226-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 2 de diciembre de 2026, del Departamento Territorial de Vigo, por el que se hace pública la transmisión de la titularidad del parque de cultivos marinos número 752-B.",
+      "description": "a) Administración autonómica Consellería del Mar",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG0427-071226-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 9 de octubre de 2026, del Servicio Territorial de la Zona Hidrográfica de Galicia Sur, por el que se somete a información pública una solicitud de novación de la concesión de aguas con clave DH.A36.08404, otorgada el 25 de septiembre de 2007, en el ayuntamiento de Caldas de Reis (expediente DH.A36.115870).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO143-141026-0002_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 12 de noviembre de 2026, del Servicio Territorial de la Zona Hidrográfica de Galicia Sur, por el que se somete a información pública la solicitud de obras en el ayuntamiento de Cuntis (expediente DH.W36.118770).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO143-131126-0016_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 27 de noviembre de 2026, del Servicio Territorial de la Zona Hidrográfica de Galicia Sur, por el que se somete a información pública una solicitud de concesión de aguas en el ayuntamiento de Cerdedo Cotobade (expediente DH.A36.118144).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO143-301126-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 1 de diciembre de 2026, del Servicio Territorial de la Zona Hidrográfica de Galicia Sur, por el que se somete a información pública una solicitud de concesión de aguas en el ayuntamiento de Cerdedo Cotobade (expediente DH.A36.110107).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO143-011226-0003_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 1 de diciembre de 2026, del Servicio Territorial de la Zona Hidrográfica de Galicia Sur, por el que se somete a información pública una solicitud de concesión de aguas en el ayuntamiento de Cerdedo Cotobade (expediente DH.A36.110113).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO143-011226-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 10 de diciembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se someten a información pública los expedientes de extinción por vencimiento de concesiones de aguas (expediente DH.B36.6902 y ocho más).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO143-141226-0002_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 10 de diciembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se somete a información pública el expediente de extinción por caducidad de concesiones de aguas (expediente E-1753-C).",
+      "description": "a) Administración autonómica Augas de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO143-141226-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de 11 de diciembre de 2026 por el que se notifican los acuerdos que fijan el justiprecio de varias fincas (expediente 2026000484 y diecinueve más).",
+      "description": "a) Administración autonómica Jurado de Expropiación de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioO3F2-111226-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO del periodo extraordinario de información pública del Plan especial de protección y ordenación del casco histórico de Betanzos (PEPOCH).",
+      "description": "b) Administración local Ayuntamiento de Betanzos",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioL109-221226-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de aprobación de las bases y de la convocatoria para el proceso selectivo de una plaza de auxiliar administrativo/a (grupo C, subgrupo C2), funcionario/a de carrera, sistema de oposición libre.",
+      "description": "b) Administración local Ayuntamiento de Castro de Rei",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioL410-041226-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de finalización de proceso selectivo y nombramiento de funcionaria de carrera.",
+      "description": "b) Administración local Ayuntamiento de Lousame",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioL142-041226-0002_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de convocatoria de una plaza de auxiliar de biblioteca.",
+      "description": "b) Administración local Ayuntamiento de Silleda",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioL252-041226-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO por el que se convoca el proceso selectivo para cubrir dos puestos de personal.",
+      "description": "c) Otros anuncios Fundación Pública Gallega Centro Tecnológico de Supercomputación de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG1547-221226-0001_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO de disolución de la cooperativa.",
+      "description": "c) Otros anuncios Arreda, S. Coop. Galega",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG2471-221226-1_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "ANUNCIO por el que se hace pública la convocatoria del proceso selectivo para el puesto de gerente.",
+      "description": "c) Otros anuncios Fundación Universidade de Santiago de Compostela, M.P.",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261229/AnuncioG2470-221226-1_es.html",
+      "time": "2026-12-28T23:00:00+00:00",
+      "source": "DOG · Xunta de Galicia",
+      "source_id": "dog",
+      "type": "OFICIAL"
+    },
     {
       "title": "La Policía identifica a dos individuos que intentaban okupar la casa San Román, en Narón",
       "description": "La mansión indiana fue adquirida a finales del 2024 para ser convertida en alojamiento turístico y de celebraciones",
@@ -4089,87 +4530,6 @@
       "description": "La joven autora acaba de publicar «Años prestados», una novela en la que se sumerge en la salud mental",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/17/recorrido-derribar-estigma-salud-mental/0003_202612SL17F32991.htm",
       "time": "2026-12-27T12:27:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El nuevo Ferrol que se abre al mar",
-      "description": "El derribo de la muralla del Arsenal transformó la parte trasera de la ciudad en su renovada fachada",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/nuevo-ferrol-abre-mar/0003_202612G27P6991.htm",
-      "time": "2026-12-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El PSOE critica la gestión de Rey Varela: « Só investiu 14 de cada 100 euros destinados a novos proxectos »",
-      "description": "Los socialistas lamentan que Ferrol sea «a cidade galega con peor nivel de execución orzamentaria»",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/27/psoe-critica-gestion-rey-varela-span-langglso-investiu-14-100-euros-novos-proxectosspan/0003_202612F27C2992.htm",
-      "time": "2026-12-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El proyecto Ferrol, Cidade do Deporte, avanza en Fimo",
-      "description": "El conselleiro Diego Calvo vio la obra rematada del pabellón 5",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/proyecto-ferrol-cidade-do-deporte-avanza-fimo/0003_202612F27C2991.htm",
-      "time": "2026-12-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El puerto exterior de Ferrol gana pulso como plataforma internacional del motor",
-      "description": "Caneliñas acoge en seis meses dos descargas de vehículos de marcas chinas",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/puerto-exterior-gana-pulso-plataforma-internacional-motor/0003_202612F27C1992.htm",
-      "time": "2026-12-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La construcción en Ferrolterra, mucha carga de trabajo y poco personal: «Contratas solo lo que puedes atender»",
-      "description": "La falta de mano de obra frena a las empresas del sector y retrasa tanto las nuevas edificaciones como las reformas",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/construccion-acaba-ano-igual-empezo-carga-trabajo-personal/0003_202612F27C5991.htm",
-      "time": "2026-12-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Ellos trabajan mientras el resto se divierte: «A garda de Nadal lévase peor se tes fillos»",
-      "description": "Empleados de profesiones sin festivos cuentan cómo pasan estas jornadas",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/trabajan-resto-divierte-garda-nadal-levase-peor-tes-fillos/0003_202612F27C3991.htm",
-      "time": "2026-12-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Nazareth Martín, organizadora del Festival Internacional de Cine de Ferrol: «Cuando vienes de fuera, ves un enorme potencial en Ferrol que no está explotado»",
-      "description": "Esta canaria, trabajadora en el hospital, organiza el primer festival de cine de la ciudad: será del 19 al 23 de abril",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/vienes-fuera-ves-enorme-potencial-ferrol-explotado/0003_202612F27C8993.htm",
-      "time": "2026-12-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El centro ferrolano acusa la falta de contenedores de papel a la espera de los nuevos",
-      "description": "El Concello recuerda que la recogida actual es puerta a puerta y anuncia que las calles transversales contarán con islas completas de cinco colectores",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/centro-ferrolano-acusa-falta-contenedores-papel-espera-nuevos/0003_202612F27C4991.htm",
-      "time": "2026-12-27T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Quesos Hipólito, de 60.000 pesetas a seis millones de euros",
-      "description": "La marca ferrolana lleva cerca de 60 años comercializando productos elaborados en fábricas artesanales gallegas",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/quesos-hipolito-60000-pesetas-seis-millones-euros/0003_202612SM27P7991.htm",
-      "time": "2026-12-27T04:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"

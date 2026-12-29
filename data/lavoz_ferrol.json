@@ -1,5 +1,86 @@
 [
   {
+    "title": "El precio de la vivienda llega a triplicarse en Ferrolterra: «Piso que entra, piso que sale»",
+    "description": "La escasez de oferta y la alta demanda se traducen en incrementos que van del 25 al 200 %",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/29/precio-vivienda-triplica/0003_202612F29C1991.htm",
+    "time": "2026-12-29T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Cristina García Rey, deputada de Plans Provinciais: « O Plan Único é a principal ferramenta dos concellos pequenos para financiarse »",
+    "description": "A concelleira de Moeche propón incluír nos criterios de distribución dos fondos o avellentamento e a dispersión da poboación",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ortigueira/2026/12/29/span-langgl-plan-unico-e-principal-ferramenta-dos-concellos-pequenos-financiarsespan/0003_202612F29C6995.htm",
+    "time": "2026-12-29T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "La plaza de Rosalía de Castro, en Ferrol, reabre este martes",
+    "description": "El Concello aprobó también la contratación de las obras en Porta de Neira, la demolición de edificios en Canido y la reapertura de los comedores sénior",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/29/reabre-plaza-rosalia-castro/0003_202612F29C3991.htm",
+    "time": "2026-12-29T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El belén de la Orden Tercera dona la recaudación del lunes a AFAL",
+    "description": "Este martes se conocerán los ganadores del V Concurso de Belenes Alfredo Martín",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/29/belen-orden-tercera-dona-recaudacion-lunes-afal/0003_202612F29C3994.htm",
+    "time": "2026-12-29T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "La cita de Año Nuevo",
+    "description": "El Club Montaña Ferrol-Alpinista Abrente recibirá el 2027 con la tradicional subida a Chamorro",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/28/cita-ano-nuevo/00031798474617623536572.htm",
+    "time": "2026-12-29T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Microteatro en Canido",
+    "description": "La peluquería Paco acogió de nuevo una representación teatral",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/28/microteatro-canido/00031798474430816849861.htm",
+    "time": "2026-12-29T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "As Pontes lideró las ventas de MercaNaVila en la comarca con un volumen de ventas de 420.000 euros",
+    "description": "Los 47 comercios aplicaron a sus clientes descuentos por importe de 187.640 euros, aportados por la Diputación",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/as-pontes-lidero-ventas-mercanavila-comarca/0003_202612F29C5993.htm",
+    "time": "2026-12-29T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El astillero de Esteiro en los siglos XVIII y XIX",
+    "description": "Historia de una transformación industrial",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/astillero-esteiro-siglos-xviii-xix/0003_202612F29C4991.htm",
+    "time": "2026-12-29T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "La playa Grande de Miño, más de un kilómetro con bateas destrozadas",
+    "description": "La empresa propietaria recuperó varios flotadores en el mar y las furnas",
+    "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/29/playa-grande-mino-kilometro-bateas-destrozadas/0003_202612H29C6991.htm",
+    "time": "2026-12-29T03:46:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
     "title": "La Policía identifica a dos individuos que intentaban okupar la casa San Román, en Narón",
     "description": "La mansión indiana fue adquirida a finales del 2024 para ser convertida en alojamiento turístico y de celebraciones",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/28/policia-identifica-dos-individuos-intentaban-okupar-casa-san-roman-naron/00031798475730313967613.htm",
@@ -90,18 +171,27 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "Tres días de cine infantil na Casa da Cultura de San Sadurniño",
-    "description": "A primeira proxección terá lugar este lunes",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/san-sadurnino/2026/12/28/span-langgltres-dias-cine-infantil-na-casa-da-cultura-spanspan-langglsan-sadurninospan/0003_202612F28C3993.htm",
+    "title": "Pedro J. Marcos Rodríguez: «Todavía estamos a tiempo de vacunarnos»",
+    "description": "El jefe de Neumología del Chuac recomienda aprovechar los últimos días de la campaña para tratar de protegerse",
+    "url": "https://www.lavozdegalicia.es/noticia/coruna/2026/12/28/pedro-j-marcos-rodriguez-tiempo-vacunarnos/0003_202612H28C3992.htm",
     "time": "2026-12-28T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
   },
   {
-    "title": "Baile para despedir el año en el Casino ferrolano, con Nuevo Plan",
-    "description": "La organización recuerda que la fiesta se desarrollará en las instalaciones de la calle Real,",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/28/baile-despedir-ano-casino-ferrolano-nuevo-plan/0003_202612F28C3992.htm",
+    "title": "Sara Pérez Polo: «Más que una causa que explique la caída de la zamburiña, serían muchas»",
+    "description": "La científica del Instituto de Investigacións Mariñas lidera el estudio para analizar la bajada de capturas del bivalvo en Ferrol",
+    "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/28/sara-perez-polo-causa-explique-caida-zamburina-serian-/0003_202612G28P20991.htm",
+    "time": "2026-12-28T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Navidad en las Fragas do Eume: «Es muy hermoso en esta época»",
+    "description": "Los visitantes del parque, asombrados por el caudal del río tras meses de sequía",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/28/navidad-fragas-do-eume-hermoso-epoca/0003_202612F28C1991.htm",
     "time": "2026-12-28T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -120,24 +210,6 @@
     "title": "Emprender a los 24, ser abuela a los 47 o aprobar una oposición a los 51: a ellos les cambió la vida este año",
     "description": "Tres personas que tuvieron un nuevo comienzo en el 2026 cuentan sus historias",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/23/emprender-24-abuela-47-aprobar-oposicion-51-cambio-vida-ano/00031798049801191446160.htm",
-    "time": "2026-12-28T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Sara Pérez Polo: «Más que una causa que explique la caída de la zamburiña, serían muchas»",
-    "description": "La científica del Instituto de Investigacións Mariñas lidera el estudio para analizar la bajada de capturas del bivalvo en Ferrol",
-    "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/28/sara-perez-polo-causa-explique-caida-zamburina-serian-/0003_202612G28P20991.htm",
-    "time": "2026-12-28T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Pedro J. Marcos Rodríguez: «Todavía estamos a tiempo de vacunarnos»",
-    "description": "El jefe de Neumología del Chuac recomienda aprovechar los últimos días de la campaña para tratar de protegerse",
-    "url": "https://www.lavozdegalicia.es/noticia/coruna/2026/12/28/pedro-j-marcos-rodriguez-tiempo-vacunarnos/0003_202612H28C3992.htm",
     "time": "2026-12-28T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -180,9 +252,9 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "El proyecto Ferrol, Cidade do Deporte, avanza en Fimo",
-    "description": "El conselleiro Diego Calvo vio la obra rematada del pabellón 5",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/proyecto-ferrol-cidade-do-deporte-avanza-fimo/0003_202612F27C2991.htm",
+    "title": "Nazareth Martín, organizadora del Festival Internacional de Cine de Ferrol: «Cuando vienes de fuera, ves un enorme potencial en Ferrol que no está explotado»",
+    "description": "Esta canaria, trabajadora en el hospital, organiza el primer festival de cine de la ciudad: será del 19 al 23 de abril",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/vienes-fuera-ves-enorme-potencial-ferrol-explotado/0003_202612F27C8993.htm",
     "time": "2026-12-27T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -198,15 +270,6 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "El puerto exterior de Ferrol gana pulso como plataforma internacional del motor",
-    "description": "Caneliñas acoge en seis meses dos descargas de vehículos de marcas chinas",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/puerto-exterior-gana-pulso-plataforma-internacional-motor/0003_202612F27C1992.htm",
-    "time": "2026-12-27T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "Bares, de las olas de casi 20 metros de 2022 a los 26,1 metros de Diane",
     "description": "La boya que Puertos tiene frente a Mañón ha registrado picos históricos",
     "url": "https://www.lavozdegalicia.es/noticia/somosmar/puertos/2026/12/26/bares-olas-20-metros-2022-261-metros-diane/0003_202612F26C3993.htm",
@@ -216,64 +279,10 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "Elías Serantes, veciño de San Sadurniño, un belenista prodixioso con tan só 13 anos",
-    "description": "Este rapaz de Lamas montou un nacemento con máis de 200 figuras na capela de Santo Estevo do Camiño Arriba, en Lamas, a súa parroquia",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/san-sadurnino/2026/12/24/span-langglelias-serantes-vecino-san-sadurnino-belenista-prodixioso-so-13-anosspan/00031798129177712288114.htm",
-    "time": "2026-12-24T17:17:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Entrega de productos de la campaña solidaria de la Antonio de Escaño",
-    "description": "La Escuela de la Armada ha colaborado con tres entidades sociales de Ferrol",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/23/entrega-productos-campana-solidaria-antonio-escano/00031798038793990430234.htm",
-    "time": "2026-12-24T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Ferrol vive la Navidad con tradición, música y solidaridad",
-    "description": "",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/24/ferrol-vive-navidad-tradicion-musica-solidaridad/0003_202612F24C8992.htm",
-    "time": "2026-12-24T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "El ciclo Domingos a Escena despidió su programación anual en Ferrol",
     "description": "",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/22/ciclo-domingos-escena-despidio-programacion-anual-ferrol/00031797957107538311341.htm",
     "time": "2026-12-23T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "La política ferrolana comparte mesa por Navidad",
-    "description": "",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/22/politica-ferrolana-comparte-mesa-navidad/00031797956461891643454.htm",
-    "time": "2026-12-23T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Adiós a Julio Santos, el famoso vigilante que consiguió que retirasen los neumáticos de la Rubber de Fene",
-    "description": "Llegó a declararse en huelga de hambre para salvaguardar la seguridad de la vieja fábrica de recauchutado; fue, además, pionero buzo de Astano y uno de los fundadores de la Agrupación Socialista de Fene",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/22/adioa-julio-santos-famoso-vigilante-declaro-huelga-hambre-retirasen-neumaticos-rubber-fene/00031797962979605960612.htm",
-    "time": "2026-12-22T19:19:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El puerto exterior de Ferrol se estrena con la china Geely tras descargar 700 coches",
-    "description": "El portavehículos Grande Houston de Grimaldi recala por primera vez en Caneliñas, donde los automóviles aguardarán su distribución por carretera en una operación que no está vinculada a SAIC",
-    "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/22/puerto-exterior-ferrol-estrena-china-geely-tras-descargar-700-coches/00031797953095967982819.htm",
-    "time": "2026-12-22T15:40:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
