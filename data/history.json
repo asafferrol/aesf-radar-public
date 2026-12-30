@@ -1,7 +1,70 @@
 {
   "hours": 48,
-  "count": 483,
+  "count": 485,
   "items": [
+    {
+      "title": "Baño de oro para Sergi Navarro en Pontevedra",
+      "description": "El deportista del Club Natación Ferrol logró tres títulos gallegos en espalda, con récord autonómico absoluto en los 100 metros",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/30/bano-oro-sergi-navarro-pontevedra/00031798646165559733535.htm",
+      "time": "2026-12-30T15:59:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Circula en sentido contrario por la AP-9 en Ferrol y termina chocando de frente con otro vehículo",
+      "description": "El accidente obligó a cortar la circulación en dos carriles y a desviar el tráfico",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/30/circula-sentido-contrario-ap-9-ferrol-termina-chocando-frente-vehiculo/00031798642368373649233.htm",
+      "time": "2026-12-30T15:13:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Lucas Cañizares, nuevo guardián del Racing: «Vengo a ser compañero y a sumar»",
+      "description": "A la espera de poder ser inscrito, el portero destaca que está encantado con el proyecto y con Ferrol",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/30/lucas-canizares-nuevo-arquero-racingvengo-companero-sumar/00031798642351595579585.htm",
+      "time": "2026-12-30T15:02:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Los socialistas ferrolanos critican la gestión urbanística de Rey Varela",
+      "description": "Califican la actuación del gobierno local de «deficiente»",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/31/socialistas-ferrolanos-critican-gestion-urbanistica-rey-varela/0003_202612F31C4992.htm",
+      "time": "2026-12-30T13:56:19+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Un brindis por el Baxi Ferrol y su resistencia en la élite del baloncesto",
+      "description": "El club despide un 2026 en el que volvió a abanderar a la ciudad en Europa y mira al nuevo año con un buen colchón para la salvación",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/30/brindis-baxi-ferrol-resistencia-elite-baloncesto/00031798633660317440933.htm",
+      "time": "2026-12-30T13:16:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Explorer 66 gana el Concurso de Escaparate Comercial de Navidad de Cites Ferrol",
+      "description": "El jurado premió la originalidad de la juguetería de la calle Magdalena, que repartirá vales de descuento de 5 euros entre sus clientes hasta el 31 de enero.",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/30/explorer-66-gana-concurso-escaparate-comercial-navidad-cites-ferrol/00031798635231951549254.htm",
+      "time": "2026-12-30T13:01:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Quesos Hipólito, de 60.000 pesetas a seis millones de euros",
+      "description": "La marca ferrolana lleva cerca de 60 años comercializando productos elaborados en fábricas artesanales gallegas",
+      "url": "https://www.lavozdegalicia.es/noticia/somosagro/ganaderia/2026/12/27/quesos-hipolito-60000-pesetas-seis-millones-euros/0003_202612SM27P7991.htm",
+      "time": "2026-12-30T10:05:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Las granjas de Ferrolterra arrastran los efectos de la sequía: « Agora hai pasto, pero só nacen herbas malas »",
       "description": "La producción de forrajes ha caído, la demanda se ha incrementado y los precios se han duplicado",
@@ -141,6 +204,15 @@
       "title": "Los socialistas suspenden la gestión del PP en Cerdido este año",
       "description": "Acusan al gobierno local de «deixar de lado o mantemento do municipio»",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/cerdido/2026/12/30/socialistas-suspenden-gestion-pp-cerdido-ano/0003_202612F30C6994.htm",
+      "time": "2026-12-30T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Las granjas de Ferrolterra arrastran los efectos de la sequía: « Agora hai pasto, pero só nacen herbas malas »",
+      "description": "La producción de forrajes ha caído, la demanda se ha incrementado y los precios se han duplicado",
+      "url": "https://www.lavozdegalicia.es/noticia/somosagro/ganaderia/2026/12/30/granjas-arrastran-efectos-sequia-span-langglso-nacen-herbas-malasspan/0003_202612F30C1991.htm",
       "time": "2026-12-30T04:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
@@ -4291,60 +4363,6 @@
       "description": "El delantero, que ya entrenó este lunes en Ferrol, explica que no dudó en aceptar una cesión que ya valoró positivamente este mismo verano",
       "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/28/mingo-mosca-cojonera-gol-racing/00031798474696072261846.htm",
       "time": "2026-12-28T16:40:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Una persona de 72 años, trasladada al hospital tras sufrir un atropello en Ferrol",
-      "description": "El suceso se produjo este lunes en la carretera de la Trinchera",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/28/persona-72-anos-trasladada-hospitaltras-sufrir-atropello-ferrol/00031798471199892974571.htm",
-      "time": "2026-12-28T16:03:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Duelo universitario y una posible campanada del Baxi Ferrol",
-      "description": "Las de Lino López, que nunca ganaron en Fontajau, visitan este martes al SPAR Girona dependiendo de sí mismas para la Copa",
-      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/28/duelo-universitario-posible-campanada-baxi-ferrol/00031798469524044784281.htm",
-      "time": "2026-12-28T15:33:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Así son las cuentas de O Parrulo Ferrol para un billete directo a la Copa de España",
-      "description": "A los de Casas les vale con un empate para acabar la apertura entre los seis primeros y, en caso contrario, quedaría la vía de acudir mediante los otros dos puestos que se juegan en eliminatorias",
-      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/28/cuentas-parrulo-ferrol-billete-directo-copa-espana/00031798464256460277242.htm",
-      "time": "2026-12-28T13:33:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Lucas Cañizares cruza la pasarela del Tondela y recala en A Malata",
-      "description": "El guardameta se suma a Mingo se convierte en la primera sinergia efectiva entre el Racing y el combinado luso desde que Élite tomó las riendas",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/28/lucas-canizares-cruza-pasarela-tondela-recala-malata/00031798446019949477395.htm",
-      "time": "2026-12-28T11:01:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Una sorpresa muy especial para Pepa Romero y su amor",
-      "description": "La periodista y presentadora ferrolana anuncia su boda en un pódcast",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/28/sorpresa-especial-pepa-romero-amor/00031798452374830258219.htm",
-      "time": "2026-12-28T10:10:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Mingo abre el mercado invernal del Racing Club Ferrol por todo lo alto",
-      "description": "El delantero, que llega en calidad de cedido procedente del Real Oviedo, dio el sí quiero tras estar a punto de firmar en verano",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/28/mingo-abre-mercado-invernal-racing-club-ferrol-alto/00031798444959914278169.htm",
-      "time": "2026-12-28T09:46:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
