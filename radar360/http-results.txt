@@ -1,1 +1,6 @@
-PASS: HTTP loopback /, /api/search and /api/health; no external network
+GET / 200
+GET /api/search 200
+GET /api/health 200
+GET /api/trace 200
+POST /api/watch 201
+GET /api/trace watch + seconds 200

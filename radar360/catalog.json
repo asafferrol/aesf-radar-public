@@ -1028,5 +1028,9 @@
       "archive": false,
       "note": "Instancias públicas API/RSS; pendiente de selección y verificación"
     }
-  ]
+  ],
+  "jetstream": {
+    "enabled": false,
+    "note": "Activar solo tras prueba de red, volumen y recursos de Ubuntu; requiere python3-websockets. No API de pago."
+  }
 }

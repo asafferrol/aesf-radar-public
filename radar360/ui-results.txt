@@ -1,5 +1,5 @@
-✔ respuestas de Ferrol no contaminan Heilbronn; señales abortadas (109.058799ms)
-✔ fallo parcial conserva resultados y no confirma vacío (10.48155ms)
+✔ respuestas de Ferrol no contaminan Heilbronn; señales abortadas (37.50172ms)
+✔ fallo parcial conserva resultados y no confirma vacío (8.802072ms)
 ℹ tests 2
 ℹ suites 0
 ℹ pass 2
@@ -7,4 +7,4 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 398.59672
+ℹ duration_ms 268.513935

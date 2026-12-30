@@ -21,8 +21,15 @@ test_rss (test_radar.Radar.test_rss) ... ok
 test_schema_error_not_zero (test_radar.Radar.test_schema_error_not_zero) ... ok
 test_sql_injection_literal (test_radar.Radar.test_sql_injection_literal) ... ok
 test_valid_empty (test_radar.Radar.test_valid_empty) ... ok
+test_exact_words_and_hashtags (test_watch_trace.Trace.test_exact_words_and_hashtags) ... ok
+test_first_seen_and_aggregation_dedupe (test_watch_trace.Trace.test_first_seen_and_aggregation_dedupe) ... ok
+test_invalid_watch_and_no_global_origin (test_watch_trace.Trace.test_invalid_watch_and_no_global_origin) ... ok
+test_provider_time_not_publication (test_watch_trace.Trace.test_provider_time_not_publication) ... ok
+test_runs_distinguish_error_from_empty (test_watch_trace.Trace.test_runs_distinguish_error_from_empty) ... ok
+test_slow_source_rotates_independently (test_watch_trace.Trace.test_slow_source_rotates_independently) ... ok
+test_stream_lineage_repost_delete_and_replay (test_watch_trace.Trace.test_stream_lineage_repost_delete_and_replay) ... ok
 
 ----------------------------------------------------------------------
-Ran 23 tests in 0.093s
+Ran 30 tests in 0.236s
 
 OK

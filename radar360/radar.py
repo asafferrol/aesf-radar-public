@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""AESF Radar GLOBAL — isolated private pilot; Python stdlib only."""
+"""AESF Radar GLOBAL — isolated private pilot; Python stdlib core; optional WebSocket dependency."""
 import argparse, concurrent.futures as cf, datetime as dt, email.utils, html
 from contextlib import contextmanager
 import http.server, json, os, re, sqlite3, threading, time, unicodedata
 import urllib.error, urllib.parse as up, urllib.request as ur
 import xml.etree.ElementTree as ET
 from pathlib import Path
+import watch_trace as wt
 
 HERE=Path(__file__).resolve().parent
 UTC=dt.timezone.utc
@@ -121,7 +122,13 @@ def collect_api(s,topic):
     k=s["kind"]; headers={}; q=topic
     if k=="gdelt":
         data=get_json(api_url("https://api.gdeltproject.org/api/v2/doc/doc",{"query":q,"mode":"artlist","maxrecords":50,"sort":"datedesc","format":"json","timespan":"7d"}))
-        return [item(s,r.get("title"),r.get("url"),r.get("seendate"),r.get("language"),r.get("domain")) for r in array(data,"articles") if isinstance(r,dict)]
+        out=[]
+        for r in array(data,"articles"):
+            if not isinstance(r,dict):continue
+            row=item(s,r.get("title"),r.get("url"),r.get("seendate"),r.get("language"),r.get("domain"))
+            if row:row.update(_date_kind="provider_index",_provider_time=row["time"])
+            out.append(row)
+        return out
     if k=="bluesky":
         data=get_json(api_url("https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts",{"q":q,"limit":25,"sort":"latest"}))
         out=[]
@@ -131,14 +138,26 @@ def collect_api(s,topic):
             parts=uri.split("/")
             if len(parts)<5 or not uri.startswith("at://"):out.append(None);continue
             langs=rec.get("langs",[])
-            out.append(item(s,rec.get("text") or "Publicación",f"https://bsky.app/profile/{up.quote(parts[2],safe=':')}/post/{up.quote(parts[-1],safe='')}",rec.get("createdAt") or r.get("indexedAt"),langs[0] if isinstance(langs,list) and langs else None))
+            row=item(s,rec.get("text") or "Publicación",f"https://bsky.app/profile/{up.quote(parts[2],safe=':')}/post/{up.quote(parts[-1],safe='')}",rec.get("createdAt"),langs[0] if isinstance(langs,list) and langs else None)
+            if row:
+                embed=rec.get("embed") or {}
+                quoted=embed.get("$type") in ("app.bsky.embed.record","app.bsky.embed.recordWithMedia")
+                row.update(_actor=parts[2],_action="reply" if rec.get("reply") else "quote" if quoted else "original",_match_text=rec.get("text",""),_provider_time=parse_time(r.get("indexedAt")),_date_kind="reported")
+            out.append(row)
         return out
     if k=="mastodon":
         # Mastodon public hashtag timeline, not a full-text firehose.
         hashtag=q.lstrip("#")
         if not re.fullmatch(r"[\w]{1,60}",hashtag,re.UNICODE): raise SourceError("Solo etiquetas individuales en este conector")
         data=get_json(api_url(s["host"]+"/api/v1/timelines/tag/"+up.quote(hashtag,safe=""),{"limit":20}))
-        return [item(s,r.get("content") or "Publicación",r.get("url"),r.get("created_at"),r.get("language")) for r in array(data) if isinstance(r,dict) and r.get("visibility")=="public"]
+        out=[]
+        for r in array(data):
+            if not isinstance(r,dict) or r.get("visibility")!="public":continue
+            row=item(s,r.get("content") or "Publicación",r.get("url"),r.get("created_at"),r.get("language"))
+            if row:
+                row.update(_actor=(r.get("account") or {}).get("acct"),_action="repost" if r.get("reblog") else "reply" if r.get("in_reply_to_id") else "original",_match_text=clean(r.get("content",""),10000))
+            out.append(row)
+        return out
     if k=="youtube":
         key=credential("YOUTUBE_API_KEY")
         data=get_json(api_url("https://www.googleapis.com/youtube/v3/search",{"key":key,"part":"snippet","type":"video","q":q,"maxResults":15,"order":"date"}))
@@ -225,7 +244,7 @@ CREATE TABLE IF NOT EXISTS meta(key TEXT PRIMARY KEY,value TEXT);
 def db(path):
     c=sqlite3.connect(path,timeout=15);c.row_factory=sqlite3.Row
     try:
-        c.execute("PRAGMA journal_mode=WAL");c.executescript(SCHEMA)
+        c.execute("PRAGMA journal_mode=WAL");c.executescript(SCHEMA+wt.SCHEMA)
         with c:yield c
     finally:c.close()
 def health(c):
@@ -237,14 +256,25 @@ def save_rows(c,s,rows,now):
           source=excluded.source,type=excluded.type,title=excluded.title,time=COALESCE(excluded.time,items.time),language=excluded.language,region=excluded.region,seen=excluded.seen,haystack=excluded.haystack""",
           (r["source_id"],r["url"],r["source"],r["type"],r["title"],r["time"],r["language"],r["region"],now,int(s.get("archive",False)),normalize(" ".join([r["title"],r["source"],r["language"],r["region"]]))))
 def capture_one(s,cfg,prev):
+    start=time.time()
     try:
         rows,bad,extra=collect(s,cfg,prev)
-        return rows,bad,extra,None
-    except SourceError as e: return [],0,{},e
-    except Exception: return [],0,{},SourceError("Error inesperado del conector")
+        return rows,bad,extra,None,start,time.time()
+    except SourceError as e:return [],0,{},e,start,time.time()
+    except Exception:return [],0,{},SourceError("Error inesperado del conector"),start,time.time()
 def cycle(path,cfg,*,now=None):
     now=time.time() if now is None else now
-    with db(path) as c: previous=health(c)
+    with db(path) as c:
+        previous=health(c)
+        # Interrupted attempts are preserved as explicit coverage gaps.
+        c.execute("UPDATE source_runs SET state='interrupted',detail='Proceso interrumpido: resultado no confirmado' WHERE state='queued'")
+        ws=wt.watches(c,False)
+        for w in cfg.get("default_watches",[]):
+            if wt.make_watch(w["label"],w["mode"],w["terms"])["id"] not in {x["id"] for x in ws}:
+                wt.add_watch(c,w["label"],w["mode"],w["terms"])
+        ws=wt.watches(c)
+    # Rotate monitored keywords through bounded scheduled API queries.
+    topics=list(dict.fromkeys(cfg["topics"]+[t for w in ws for t in w["terms"]]))
     scheduled=[]
     with db(path) as c:
         for s in cfg["sources"]:
@@ -253,13 +283,17 @@ def cycle(path,cfg,*,now=None):
             if reason:
                 put_health(c,s["id"],{**p,"id":s["id"],"name":s["name"],"state":"blocked","detail":reason,"language":s["language"],"region":s["region"]})
             elif p.get("state")=="blocked" or now>=p.get("next_due",0):
-                scheduled.append((s,p))
+                shift=p.get("topic_cursor",0)%max(len(topics),1)
+                selected=(topics[shift:]+topics[:shift])[:3]
+                source_cfg={**cfg,"topics":selected}
+                scope="RSS/canales" if s["kind"] in ("rss","youtube_rss") else "Consultas previstas: "+", ".join(selected)
+                scheduled.append((s,p,wt.queued(c,s["id"],time.time(),scope),source_cfg, (shift+len(selected))%max(len(topics),1)))
                 put_health(c,s["id"],{**p,"id":s["id"],"name":s["name"],"state":"pending","detail":"Consultando…","language":s["language"],"region":s["region"]})
         c.commit()
     with cf.ThreadPoolExecutor(max_workers=cfg["max_workers"]) as executor:
-        futures={executor.submit(capture_one,s,cfg,p):(s,p) for s,p in scheduled}
+        futures={executor.submit(capture_one,s,scfg,p):(s,p,rid,next_topic) for s,p,rid,scfg,next_topic in scheduled}
         for f in cf.as_completed(futures):
-            s,p=futures[f];rows,bad,extra,err=f.result()
+            s,p,rid,next_topic=futures[f];rows,bad,extra,err,started,finished=f.result()
             with db(path) as c:
                 h={**p,"id":s["id"],"name":s["name"],"language":s["language"],"region":s["region"],"last_attempt":iso(now)}
                 interval=s["minutes"]*60
@@ -276,11 +310,15 @@ def cycle(path,cfg,*,now=None):
                     if s["kind"]=="rss" and not s.get("archive") and not partial:
                         c.execute("DELETE FROM items WHERE source_id=? AND archive=0",(s["id"],))
                     save_rows(c,s,rows,now)
+                    wt.hit(c,s,rows,finished)
                     h.update(state="partial" if partial else "ok" if rows else "empty",detail=("Cobertura parcial: "+str(bad)+" registros inválidos; "+", ".join(extra.get("issues",[]))) if partial else str(len(rows))+" elementos recibidos",count=len(rows),last_success=iso(now),failures=0,next_due=now+max(interval,extra.get("retry",0)),etag=extra.get("etag"),modified=extra.get("modified"))
+                if not err:h["topic_cursor"]=next_topic
+                wt.finish(c,rid,started,finished,h["state"],len(rows) if rows is not None and not err else None,h["detail"])
                 put_health(c,s["id"],h);c.commit()
     with db(path) as c:
         # Expire private caches; keep eligible institutional metadata separately.
         c.execute("DELETE FROM items WHERE (archive=0 AND seen<?) OR (archive=1 AND seen<?)",(now-cfg["cache_hours"]*3600,now-cfg["history_days"]*86400))
+        wt.cleanup(c,now,cfg["cache_hours"],cfg["history_days"])
         c.execute("INSERT OR REPLACE INTO meta VALUES('last_cycle',?)",(iso(now),))
     return len(scheduled)
 def groups(query,cfg):
@@ -350,8 +388,22 @@ def serve(path,cfg,port):
             try:self.wfile.write(body)
             except (BrokenPipeError,ConnectionResetError):pass
         def json(self,status,obj):self.reply(status,json.dumps(obj,ensure_ascii=False).encode(),"application/json; charset=utf-8")
+        def permitted(self):
+            return self.headers.get("Sec-Fetch-Site")!="cross-site" and self.headers.get("Host","").split(":")[0] in ("127.0.0.1","localhost")
+        def do_POST(self):
+            if not self.permitted():return self.json(403,{"error":"Solo acceso local/túnel SSH"})
+            if self.path!="/api/watch":return self.json(404,{"error":"No existe"})
+            if self.headers.get("Origin") not in (None,"http://"+self.headers.get("Host","")):return self.json(403,{"error":"Origen inválido"})
+            try:
+                n=int(self.headers.get("Content-Length","0"))
+                if not 0<n<=4096 or self.headers.get("Content-Type","").split(";")[0]!="application/json":raise ValueError("Solicitud inválida")
+                p=json.loads(self.rfile.read(n))
+                with db(path) as c:
+                    w=wt.add_watch(c,p.get("label",""),p.get("mode","all"),p.get("terms",[]))
+                return self.json(201,w)
+            except (ValueError,TypeError,AttributeError,UnicodeError) as e:return self.json(400,{"error":"Seguimiento inválido o límite alcanzado"})
         def do_GET(self):
-            if self.headers.get("Sec-Fetch-Site")=="cross-site" or self.headers.get("Host","").split(":")[0] not in ("127.0.0.1","localhost"):
+            if not self.permitted():
                 return self.json(403,{"error":"Solo acceso local/túnel SSH"})
             u=up.urlsplit(self.path);p=up.parse_qs(u.query);q=p.get("q",[""])[0].strip();lang=p.get("lang",["all"])[0]
             if len(q)>120 or not re.fullmatch(r"(all|[a-z]{2,3})",lang):return self.json(400,{"error":"Consulta o idioma inválido"})
@@ -362,6 +414,11 @@ def serve(path,cfg,port):
             if u.path=="/api/live":
                 if not q:return self.json(400,{"error":"Escribe una consulta"})
                 return self.json(200,live_search(cfg,q))
+            if u.path=="/api/trace":
+                try:
+                    with db(path) as c:result=wt.trace(c,p.get("watch",[""])[0],int(p.get("resolution",["60"])[0]))
+                    return self.json(200,result)
+                except ValueError:return self.json(400,{"error":"Filtro de seguimiento inválido"})
             if u.path=="/api/health":
                 _,status,last=local_search(path,cfg,"",limit=1)
                 return self.json(200,{"last_cycle":last,"sources":status,"catalog_count":len(cfg["sources"])})
@@ -392,5 +449,8 @@ def main():
                 except Exception: print("Error de ciclo; se conserva DB existente",flush=True)
                 time.sleep(max(1,cfg["poll_interval_seconds"]-(time.monotonic()-started)))
         threading.Thread(target=loop,daemon=True).start()
+        if cfg.get("jetstream",{}).get("enabled"):
+            import jetstream
+            threading.Thread(target=jetstream.run,args=(path,cfg),daemon=True).start()
     serve(path,cfg,args.port)
 if __name__=="__main__":main()

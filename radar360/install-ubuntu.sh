@@ -14,7 +14,7 @@ import socket
 with socket.socket() as s:
     s.bind(("127.0.0.1",8765))
 PY
-/usr/bin/python3 -m unittest -v test_radar.py
+/usr/bin/python3 -m unittest -v test_radar.py test_watch_trace.py
 if [[ $# -gt 1 ]]; then echo "Solo un archivo de histórico opcional";exit 1;fi
 if [[ $# == 1 ]]; then
  [[ -f "$1" ]] || { echo "Histórico no encontrado";exit 1; }
@@ -27,7 +27,7 @@ fi
 id aesfradar360pilot >/dev/null 2>&1 || useradd --system --user-group --no-create-home --shell /usr/sbin/nologin aesfradar360pilot
 install -d -m 755 /opt/aesf-radar360-pilot /etc/aesf-radar360-pilot
 install -d -m 700 -o aesfradar360pilot -g aesfradar360pilot /var/lib/aesf-radar360-pilot
-install -m 644 radar.py index.html /opt/aesf-radar360-pilot/
+install -m 644 radar.py watch_trace.py jetstream.py index.html /opt/aesf-radar360-pilot/
 install -m 644 catalog.json /etc/aesf-radar360-pilot/
 install -m 600 /dev/null /etc/aesf-radar360-pilot/credentials.env
 if [[ $# == 1 ]]; then

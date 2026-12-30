@@ -8,6 +8,15 @@
 <body><main class="wrap"><header><div class="brand">◉ <b>AESF</b> RADAR 360 GLOBAL</div><div class="pilot">PILOTO PRIVADO</div></header>
 <section class="panel"><form id="form"><div class="search"><input id="q" type="search" maxlength="120" placeholder="Ferrol, Heilbronn, energía, housing…" aria-label="Consulta"><select id="lang" aria-label="Idioma"><option value="all">Todos los idiomas</option><option value="gl">Galego</option><option value="es">Español</option><option value="de">Deutsch</option><option value="en">English</option><option value="fr">Français</option><option value="pt">Português</option><option value="it">Italiano</option><option value="ar">العربية</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ru">Русский</option></select><button>Buscar</button></div><p><label><input id="live" type="checkbox"> Consultar también GDELT, Bluesky y Mastodon en directo (envía el término a esas APIs; sujeto a disponibilidad)</label></p></form><div role="status" id="status">Conectando al archivo privado…</div></section>
 <section class="panel"><div class="numbers" id="numbers"></div><details><summary>Disponibilidad de todas las fuentes</summary><p class="muted">Estado de la última captura de cada canal; no garantiza cobertura total ni actualidad de cada publicación. Los resultados almacenados pueden continuar disponibles durante una incidencia.</p><div id="sources" class="sources"></div></details><div id="liveSources"></div></section>
+<section class="panel" aria-labelledby="watch-title"><h2 id="watch-title">Seguimiento 360 · cronología y difusión</h2>
+<form id="watch-form" class="search"><input id="watch-terms" type="search" required maxlength="600" placeholder="#Hashtag, palabra, frase" aria-label="Términos separados por coma"><select id="watch-mode" aria-label="Coincidencia"><option value="all">Todos los términos</option><option value="any">Cualquier término</option><option value="phrase">Frase literal</option></select><button>Seguir</button></form>
+<p class="muted">Hasta 25 seguimientos privados. La búsqueda programada rota consultas; no equivale a todas las menciones. Los datos sociales se conservan 24 h en este piloto.</p>
+<div class="search"><select id="trace-watch" aria-label="Seguimiento"><option value="">Todos los seguimientos</option></select><select id="trace-resolution" aria-label="Resolución"><option value="1">Últimos 120 segundos</option><option value="60">Últimos 120 minutos</option></select></div>
+<p id="trace-status" role="status" class="muted">Conectando al registro…</p>
+<div id="trace-bars" style="height:84px;display:flex;align-items:end;gap:1px;border-bottom:1px solid var(--line)" aria-label="Detecciones por intervalo"></div>
+<p id="trace-count" class="muted"></p><details><summary>Histórico agregado: últimos 30 días (UTC)</summary><div id="trace-daily"></div></details><h2>Origen observable por fuente</h2><div id="trace-origins"></div><h2>Últimas coincidencias y acciones públicas</h2><div id="trace-events"></div>
+<details><summary>Registro de capturas, cortes y alcance de fuentes</summary><div id="trace-runs"></div></details>
+</section>
 <section id="results" aria-busy="false" aria-label="Resultados"></section></main>
 <script>
 const $=id=>document.getElementById(id);
@@ -50,4 +59,50 @@ async function search(term,lang,live){
 }
 $('form').addEventListener('submit',e=>{e.preventDefault();search($('q').value.trim(),$('lang').value,$('live').checked)});
 search('','all',false);
-</script></body></html>
+</script>
+<script>
+(() => {
+ let version=0, controller=null;
+ const t=(v)=>v?new Date(v).toLocaleString('es-ES',{dateStyle:'short',timeStyle:'medium'}):'Sin fecha';
+ const seconds=(n)=>n==null?'No calculable':(n/1000).toFixed(3)+' s';
+ const action={original:'Original',reply:'Respuesta',quote:'Cita',repost:'Republicación',unknown:'Tipo no confirmado'};
+ function row(r){
+   let a=node('article',null,'article'),l=node('a',r.title||'Publicación');const u=safeUrl(r.url);
+   if(u){l.href=u;l.target='_blank';l.rel='noopener noreferrer'}
+   a.append(node('div',r.source+' · '+(action[r.action]||'Tipo no confirmado')+' · '+(r.actor||'Cuenta no facilitada'),'meta'),l,
+     node('div','Publicación declarada: '+t(r.publication)+' · Detectada: '+t(r.detected_at||new Date(r.first_seen*1000).toISOString())+' · Latencia: '+seconds(r.publication_lag_ms)+' · '+r.method,'meta'));
+   return a
+ }
+ function render(d){
+   const select=$('trace-watch'),v=select.value;
+   select.replaceChildren(node('option','Todos los seguimientos'));select.options[0].value='';
+   for(const w of d.watches){const o=node('option',w.label);o.value=w.id;select.append(o)}
+   select.value=v;
+   const max=Math.max(1,...d.bins.map(b=>b.count)),total=d.bins.reduce((s,b)=>s+b.count,0);
+   $('trace-bars').replaceChildren(...d.bins.map(b=>{const el=node('div');el.style.cssText='flex:1;background:'+(b.count?'#4db8ff':'#394858')+';height:'+Math.max(3,100*b.count/max)+'%';el.title=t(b.at)+': '+b.count+' detecciones';return el}));
+   $('trace-count').textContent=total+' detecciones · '+d.coverage_note;
+   $('trace-daily').replaceChildren(...d.daily_counts.map(r=>node('div',r.date+' · '+r.count+' detecciones','meta')));
+   $('trace-origins').replaceChildren(...(d.earliest_observed_originals.length?d.earliest_observed_originals.map(row):[node('p',v?'Sin original fechado retenido en las fuentes disponibles.':'Selecciona un seguimiento.','muted')]));
+   $('trace-events').replaceChildren(...(d.events.length?d.events.map(row):[node('p','Sin coincidencias registradas. Consulta el estado y alcance de las fuentes.','muted')]));
+   const stream=d.stream.length?d.stream.map(r=>node('div',t(new Date(r.detected*1000).toISOString())+' · '+r.source_id+' · '+r.state+' · '+r.detail,'meta')):[node('p','Flujo Jetstream sin conexión confirmada (desactivado por defecto).','muted')];
+   $('trace-runs').replaceChildren(...stream,...d.runs.map(r=>node('div',t(new Date(r.queued*1000).toISOString())+' · '+r.source_id+' · '+r.state+' · '+(r.detail||'')+' · '+(r.count==null?'Cantidad no confirmada':r.count+' elementos'),'meta')));
+   $('trace-status').textContent='Archivo local actualizado: '+t(d.generated_at)+' · Refresco local cada segundo; no implica captura remota cada segundo.';
+ }
+ async function refresh(){
+   const my=++version;controller?.abort();const active=new AbortController();controller=active;const timeout=setTimeout(()=>active.abort(),8000);
+   try{const p=new URLSearchParams({watch:$('trace-watch').value,resolution:$('trace-resolution').value});
+       const data=await request('/api/trace?'+p,active.signal);if(my===version)render(data)}
+   catch(e){if(my===version)$('trace-status').textContent='Registro local no disponible; no se confirma cobertura.'}
+   finally{clearTimeout(timeout)}
+ }
+ $('watch-form').addEventListener('submit',async e=>{e.preventDefault();const button=e.target.querySelector('button');button.disabled=true;
+   try{const mode=$('watch-mode').value,txt=$('watch-terms').value.trim(),terms=mode==='phrase'?[txt]:txt.split(',').map(x=>x.trim()).filter(Boolean);
+       const r=await fetch('/api/watch',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({mode,terms})});
+       if(!r.ok)throw Error('Registro no aceptado');const w=await r.json();let opt=node('option',w.label);opt.value=w.id;$('trace-watch').append(opt);$('trace-watch').value=w.id;$('watch-terms').value='';await refresh()
+   }catch(e){$('trace-status').textContent=e.message}finally{button.disabled=false}
+ });
+ $('trace-watch').addEventListener('change',refresh);$('trace-resolution').addEventListener('change',refresh);
+ async function loop(){await refresh();setTimeout(loop,1000)}loop();
+})();
+</script>
+</body></html>
