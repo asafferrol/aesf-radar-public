@@ -1,0 +1,28 @@
+test_304_preserves_snapshot (test_radar.Radar.test_304_preserves_snapshot) ... ok
+test_all_blocked_no_network (test_radar.Radar.test_all_blocked_no_network) ... ok
+test_archive_survives_error_and_cache_expires (test_radar.Radar.test_archive_survives_error_and_cache_expires) ... ok
+test_atom (test_radar.Radar.test_atom) ... ok
+test_bad_rows (test_radar.Radar.test_bad_rows) ... ok
+test_bluesky (test_radar.Radar.test_bluesky) ... ok
+test_cache_replaces_not_archive (test_radar.Radar.test_cache_replaces_not_archive) ... ok
+test_catalog (test_radar.Radar.test_catalog) ... ok
+test_cost_guard (test_radar.Radar.test_cost_guard) ... ok
+test_cycle_error_preserves_other_sources (test_radar.Radar.test_cycle_error_preserves_other_sources) ... ok
+test_empty_vs_invalid_feed (test_radar.Radar.test_empty_vs_invalid_feed) ... ok
+test_gdelt (test_radar.Radar.test_gdelt) ... ok
+test_import_preserves_original (test_radar.Radar.test_import_preserves_original) ... ok
+test_live_cache_rate_limit (test_radar.Radar.test_live_cache_rate_limit) ... ok
+test_mastodon_public_only (test_radar.Radar.test_mastodon_public_only) ... ok
+test_meta_credentials_guard (test_radar.Radar.test_meta_credentials_guard) ... ok
+test_multilingual_aliases_language_and_dedupe (test_radar.Radar.test_multilingual_aliases_language_and_dedupe) ... ok
+test_partial_rows (test_radar.Radar.test_partial_rows) ... ok
+test_rate_limit_stops_other_topics (test_radar.Radar.test_rate_limit_stops_other_topics) ... ok
+test_rss (test_radar.Radar.test_rss) ... ok
+test_schema_error_not_zero (test_radar.Radar.test_schema_error_not_zero) ... ok
+test_sql_injection_literal (test_radar.Radar.test_sql_injection_literal) ... ok
+test_valid_empty (test_radar.Radar.test_valid_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.093s
+
+OK

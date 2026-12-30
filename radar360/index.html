@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>AESF RADAR 360 GLOBAL</title>
+<style>
+:root{color-scheme:dark;--bg:#05080d;--panel:#0c1119;--line:#263444;--text:#edf5ff;--muted:#a3b2c5;--cyan:#4db8ff;--green:#48d597;--amber:#f8cc77;--red:#ff9292}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,sans-serif}.wrap{max-width:1000px;margin:auto;padding:20px 14px 60px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}.brand{font-weight:900;font-size:23px;letter-spacing:-.7px}.brand b{color:var(--cyan)}.pilot{font-size:11px;color:var(--amber);font-weight:800}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}.search{display:flex;gap:8px;flex-wrap:wrap}input,select,button{padding:11px;border:1px solid var(--line);border-radius:9px;background:#111b29;color:var(--text);font:inherit}input[type=search]{flex:1;min-width:160px}button{background:#1479d6;border:0;font-weight:800;cursor:pointer}label{color:var(--muted);font-size:13px}#status{font-size:14px;color:var(--muted)}.numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:7px}.number{background:#111b29;border-radius:8px;padding:10px;font-size:12px;color:var(--muted)}.number b{font-size:21px;display:block;color:white}.sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:12px}.source{border:1px solid var(--line);padding:9px;border-radius:8px;overflow-wrap:anywhere;font-size:13px}.source b{display:block;color:var(--text)}.detail{display:block;color:var(--muted);font-size:12px}.ok,.empty{color:var(--green)}.partial,.pending,.blocked{color:var(--amber)}.error{color:var(--red)}summary{cursor:pointer;font-weight:700}.article{border-bottom:1px solid var(--line);padding:13px 0}.article a{color:var(--text);font-size:17px;font-weight:700;text-decoration:none}.article a:hover{text-decoration:underline;color:var(--cyan)}.meta{color:var(--muted);font-size:12px}.muted{color:var(--muted);font-size:13px}.spinner{color:var(--cyan)}h2{font-size:16px;margin:0 0 8px}#results[aria-busy=true]{opacity:.85}
+</style></head>
+<body><main class="wrap"><header><div class="brand">◉ <b>AESF</b> RADAR 360 GLOBAL</div><div class="pilot">PILOTO PRIVADO</div></header>
+<section class="panel"><form id="form"><div class="search"><input id="q" type="search" maxlength="120" placeholder="Ferrol, Heilbronn, energía, housing…" aria-label="Consulta"><select id="lang" aria-label="Idioma"><option value="all">Todos los idiomas</option><option value="gl">Galego</option><option value="es">Español</option><option value="de">Deutsch</option><option value="en">English</option><option value="fr">Français</option><option value="pt">Português</option><option value="it">Italiano</option><option value="ar">العربية</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ru">Русский</option></select><button>Buscar</button></div><p><label><input id="live" type="checkbox"> Consultar también GDELT, Bluesky y Mastodon en directo (envía el término a esas APIs; sujeto a disponibilidad)</label></p></form><div role="status" id="status">Conectando al archivo privado…</div></section>
+<section class="panel"><div class="numbers" id="numbers"></div><details><summary>Disponibilidad de todas las fuentes</summary><p class="muted">Estado de la última captura de cada canal; no garantiza cobertura total ni actualidad de cada publicación. Los resultados almacenados pueden continuar disponibles durante una incidencia.</p><div id="sources" class="sources"></div></details><div id="liveSources"></div></section>
+<section id="results" aria-busy="false" aria-label="Resultados"></section></main>
+<script>
+const $=id=>document.getElementById(id);
+let session=null;
+const labels={ok:'Disponible',empty:'Disponible · sin coincidencias',partial:'Parcial',error:'No disponible',blocked:'Pendiente / bloqueada',pending:'Consultando'};
+const isoLang={spanish:'es',german:'de',english:'en',french:'fr',portuguese:'pt',galician:'gl',arabic:'ar',chinese:'zh',japanese:'ja',russian:'ru',italian:'it'};
+function node(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.textContent=String(text);if(cls)e.className=cls;return e}
+function safeUrl(s){try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}}
+function sourceCard(s){const e=node('div',null,'source');e.append(node('b',s.name||s.id),node('span',labels[s.state]||s.state,s.state),node('span',s.detail||'','detail'));if(s.last_success)e.append(node('span','Último éxito: '+new Date(s.last_success).toLocaleString(),'detail'));return e}
+async function request(path,signal){const r=await fetch(path,{signal,cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
+function render(s){
+ if(session!==s||s.controller.signal.aborted)return;
+ const items=[...s.local.items,...s.liveData.items],unique=new Map();
+ items.forEach(r=>{const url=safeUrl(r.url),lang=String(r.language||'und').toLowerCase();if(url&&(s.lang==='all'||(isoLang[lang]||lang).split('-')[0]===s.lang)&&!unique.has(url))unique.set(url,r)});
+ const rows=[...unique.values()].sort((a,b)=>(Date.parse(b.time)||0)-(Date.parse(a.time)||0)).slice(0,150);
+ $('results').replaceChildren();$('results').setAttribute('aria-busy',String(s.pending>0));
+ $('sources').replaceChildren(...s.local.sources.map(sourceCard));
+ $('liveSources').replaceChildren(...(s.liveData.sources.length?[node('h2','Consulta en directo'),...s.liveData.sources.map(sourceCard)]:[]));
+ const counts={ok:0,empty:0,partial:0,error:0,blocked:0};s.local.sources.forEach(x=>counts[x.state]=(counts[x.state]||0)+1);
+ $('numbers').replaceChildren(...[['Consultadas correctamente',counts.ok+counts.empty],['Parciales / fallidas',counts.partial+counts.error],['Pendientes / bloqueadas',counts.blocked],['Resultados visibles',rows.length]].map(([k,v])=>{const n=node('div',null,'number');n.append(node('b',v),node('span',k));return n}));
+ const errors=[...s.local.sources,...s.liveData.sources].some(x=>['partial','error','blocked'].includes(x.state));
+ $('status').textContent=(s.term?'“'+s.term+'” · ':'')+rows.length+' resultados visibles · '+(s.pending?'Consultando…':errors?'Cobertura incompleta':'Consulta finalizada')+(s.local.last_cycle?' · Último ciclo: '+new Date(s.local.last_cycle).toLocaleString():' · Aún sin ciclo confirmado');
+ if(!rows.length){$('results').append(node('p',s.pending?'Buscando…':errors||!s.local.last_cycle?'Sin resultados visibles; cobertura no confirmada.':'Sin coincidencias en las fuentes consultadas.','muted'));return}
+ for(const r of rows){const a=node('article',null,'article'),l=node('a',r.title);l.href=safeUrl(r.url);l.target='_blank';l.rel='noopener noreferrer';a.append(node('div',[r.source,r.type,r.language,r.time?new Date(r.time).toLocaleString():'Sin fecha'].filter(Boolean).join(' · '),'meta'),l);$('results').append(a)}
+}
+async function search(term,lang,live){
+ const previous=session,controller=new AbortController();
+ const s={term,lang,controller,pending:live&&term?2:1,local:{items:[],sources:[],last_cycle:null},liveData:{items:[],sources:[]}};
+ session=s;previous?.controller.abort();render(s);
+ const params=new URLSearchParams({q:term,lang});
+ async function job(path,target){
+   const child=new AbortController(),cancel=()=>child.abort();let timer;
+   controller.signal.addEventListener('abort',cancel,{once:true});
+   const deadline=new Promise((_,reject)=>{timer=setTimeout(()=>{child.abort();reject(Error('Tiempo de espera agotado'))},45000)});
+   try{const data=await Promise.race([request(path+'?'+params,child.signal),deadline]);if(session===s&&!controller.signal.aborted)s[target]=data}
+   catch(e){if(session===s&&!controller.signal.aborted)s[target]={items:[],sources:[{name:target==='local'?'Archivo privado':'Consulta en directo',state:'error',detail:e.name==='AbortError'?'Tiempo de espera agotado':e.message}],last_cycle:null}}
+   finally{clearTimeout(timer);controller.signal.removeEventListener('abort',cancel);if(session===s&&!controller.signal.aborted){s.pending--;render(s)}}
+ }
+ const jobs=[job('/api/search','local')];if(live&&term)jobs.push(job('/api/live','liveData'));await Promise.allSettled(jobs)
+}
+$('form').addEventListener('submit',e=>{e.preventDefault();search($('q').value.trim(),$('lang').value,$('live').checked)});
+search('','all',false);
+</script></body></html>

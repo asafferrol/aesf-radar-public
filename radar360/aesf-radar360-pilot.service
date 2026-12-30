@@ -1,0 +1,23 @@
+[Unit]
+Description=AESF RADAR 360 GLOBAL - piloto privado aislado
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=aesfradar360pilot
+Group=aesfradar360pilot
+EnvironmentFile=-/etc/aesf-radar360-pilot/credentials.env
+ExecStart=/usr/bin/python3 /opt/aesf-radar360-pilot/radar.py daemon --config /etc/aesf-radar360-pilot/catalog.json --db /var/lib/aesf-radar360-pilot/radar.sqlite3 --port 8765
+Restart=always
+RestartSec=15
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/aesf-radar360-pilot
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+
+[Install]
+WantedBy=multi-user.target

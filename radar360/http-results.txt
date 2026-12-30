@@ -1,0 +1,1 @@
+PASS: HTTP loopback /, /api/search and /api/health; no external network
