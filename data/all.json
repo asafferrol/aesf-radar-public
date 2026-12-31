@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T17:36:51.633698+00:00",
-  "count": 426,
+  "generated_at": "2026-12-31T22:50:07.387212+00:00",
+  "count": 425,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
@@ -25,6 +25,15 @@
     }
   },
   "items": [
+    {
+      "title": "Ferrol despide el 2026 en el último tardeo del año",
+      "description": "El centro de la ciudad se llenó de gente celebrando una Nochevieja anticipada",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/31/ferrol-despide-2026-ultimo-tardeo-ano/00031798733140267698270.htm",
+      "time": "2026-12-31T19:01:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "La ONCE deja un premio de 10.000 euros en el centro comercial Odeón de Narón: «Se lo llevó una pareja que estaba de compras»",
       "description": "El boleto del «Rasca Millonario» agraciado se vendió el 23 de diciembre",
@@ -3840,24 +3849,6 @@
       "source": "BOE",
       "source_id": "boe",
       "type": "OFICIAL"
-    },
-    {
-      "title": "El Girona apaga el sueño copero del Baxi Ferrol con una exhibición (85-55)",
-      "description": "Las de Lino López fueron siempre a remolque por su falta de acierto exterior",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/baxi/00031798575861185502107.htm",
-      "time": "2026-12-29T20:50:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Migue Leal, «operado con éxito» de su lesión de ligamento cruzado",
-      "description": "El lateral, que rompió en el empate frente al Cacereño tras marcar un gol, inicia su proceso de recuperación",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/29/migue-lealoperado-exito-lesion-ligamento-cruzado/00031798566325735116256.htm",
-      "time": "2026-12-29T17:57:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
     }
   ]
 }
