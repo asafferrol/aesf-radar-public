@@ -1,7 +1,34 @@
 {
   "hours": 48,
-  "count": 429,
+  "count": 426,
   "items": [
+    {
+      "title": "La ONCE deja un premio de 10.000 euros en el centro comercial Odeón de Narón: «Se lo llevó una pareja que estaba de compras»",
+      "description": "El boleto del «Rasca Millonario» agraciado se vendió el 23 de diciembre",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/31/once-deja-premio-10000-euros-centro-comercial-odeon-naron-llevo-pareja-compras/00031798710523931522426.htm",
+      "time": "2026-12-31T15:14:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Narón cierra el año clave en el que alcanzó los 40.000 habitantes",
+      "description": "El INE certificó el crecimiento demográfico del concello, referente cultural; y la Xunta proyecta 92 viviendas públicas en la ciudad",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/31/naron-40000-almas/0003_202612F31E8992.htm",
+      "time": "2026-12-31T15:11:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Las cinco F-110 toman velocidad",
+      "description": "Con casi 4.900 millones de euros de presupuesto, el programa de la Armada española mantiene ya cuatro buques en distintas fases de construcción y prevé arrancar el quinto el próximo año",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/31/cinco-f-110-toman-velocidad/0003_202612F31E4991.htm",
+      "time": "2026-12-31T12:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "El área sanitaria suma 29 ingresos por gripe y 6 por covid ante un ligero repunte en Navidad",
       "description": "Según el informe de la Dirección Xeral de Saúde Pública, los casos por el virus de la influenza se contienen en Ferrol",
@@ -3805,60 +3832,6 @@
       "description": "El lateral, que rompió en el empate frente al Cacereño tras marcar un gol, inicia su proceso de recuperación",
       "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/29/migue-lealoperado-exito-lesion-ligamento-cruzado/00031798566325735116256.htm",
       "time": "2026-12-29T17:57:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Goles para coronar el proceso del Racing Club Ferrol",
-      "description": "Aumentar la eficacia anotadora, sacar músculo visitante y mantener la solidez defensiva son ingredientes clave para pelear por el ascenso",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/29/goles-coronar-proceso-racing-club-ferrol/00031798561833815719984.htm",
-      "time": "2026-12-29T16:46:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El «1x1» del Racing Club Ferrol antes del inicio del 2027",
-      "description": "Más luces que sombras en un vestuario en el que hay potencial por explotar en el tramo decisivo de competición",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/29/1x1-racing-club-ferrol-inicio-2027/00031798560381766167677.htm",
-      "time": "2026-12-29T16:25:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La plaza de Rosalía de Castro, en Ferrol, estrena su nueva imagen entre versos de la poeta: «É un día de alegría»",
-      "description": "La conselleira de Vivenda y los miembros de la corporación municipal participaron en un acto que congregó a decenas de vecinos",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/30/plaza-rosalia-estrena-nueva-imagen-e-dia-alegria/0003_202612F30C3992.htm",
-      "time": "2026-12-29T16:16:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El Chiquibásquet Nadal de Ares firma una décima edición de récord",
-      "description": "El campus finaliza mañana, miércoles, después de tres jornadas de convivencia y diversión alrededor del baloncesto",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/chiquibasket/00031798557078986182927.htm",
-      "time": "2026-12-29T16:06:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "O Parrulo Ferrol se juega en Murcia el billete para hacer historia",
-      "description": "El conjunto de Gerard Casas visita mañana a ElPozo con la clasificación para la Copa de España en sus manos",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/parrulo/00031798544337540105955.htm",
-      "time": "2026-12-29T12:12:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La Policía Local de Ferrol incorpora a dos nuevos agentes",
-      "description": "El alcalde, José Manuel Rey Varela, recibió este martes a los efectivos, procedentes de Cariño y Ortigueira",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/29/policia-local-ferrol-incorpora-dos-nuevos-agentes/00031798539198018130580.htm",
-      "time": "2026-12-29T10:20:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
