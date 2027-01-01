@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T03:20:59.113027+00:00",
-  "count": 247,
+  "generated_at": "2027-01-01T11:29:02.971581+00:00",
+  "count": 340,
   "sources": {
     "lavoz_ferrol": {
       "ok": true,
-      "count": 50,
+      "count": 49,
       "name": "La Voz de Galicia · Ferrol"
     },
     "dog": {
@@ -13,10 +13,9 @@
       "name": "DOG · Xunta de Galicia"
     },
     "boe": {
-      "ok": false,
-      "count": 0,
-      "name": "BOE",
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 106,
+      "name": "BOE"
     },
     "youtube": {
       "ok": true,
@@ -26,6 +25,996 @@
     }
   },
   "items": [
+    {
+      "title": "Arde por completo una casa en Ferrol, durante la noche de Fin de Año",
+      "description": "Se desconoce todavía cómo se originó el incendio",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2027/01/01/arde-completo-casa-ferrol-durante-noche-fin-ano/00031798802252152950703.htm",
+      "time": "2027-01-01T11:25:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El segundo bebé del año en Galicia nace en Ferrol: se llama Catalina y es de Fene",
+      "description": "La niña llegó al mundo con un peso de 3,39 kilos en la pasada madrugada",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2027/01/01/segundo-bebe-ano-galicia-nace-ferrol-llama-catalina-fene/00031798801097747240895.htm",
+      "time": "2027-01-01T11:08:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Ferrol lo da todo y más en Fin de Año: abarrote y bailoteo durante 24 horas",
+      "description": "El barrio de A Magdalena vivió otra noche de gloria precedida de un tardeo desbordante, con tranquilidad y seguridad policial; para esta tarde se espera más fiesta en algunos locales",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2027/01/01/ferrol-da-fin-ano-abarrote-bailoteo-durante-24-horas/00031798798044321686465.htm",
+      "time": "2027-01-01T10:44:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "La magia de asomarse al borde del mapa en el Ortegal",
+      "description": "Una atractiva travesía a pie entre acantilados y rías en el «norte del norte»",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/17/magia-asomarse-borde-mapa/0003_202612SL17F31991.htm",
+      "time": "2027-01-01T04:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Sumario",
+      "description": "Sumario del diario núm. 1, correspondiente al viernes 1 de enero de 2027. - Referencia: BOE-S-2027-1 - KBytes: 283",
+      "url": "https://www.boe.es/boe/dias/2027/01/01/",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Grado y su inscripción en el Registro de Universidades, Centros y Títulos.",
+      "description": "I. Disposiciones generales - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Títulos académicos - Referencia: BOE-A-2027-1 - KBytes: 199 - Páginas: 3",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-1",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Máster y su inscripción en el Registro de Universidades, Centros y Títulos.",
+      "description": "I. Disposiciones generales - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Títulos académicos - Referencia: BOE-A-2027-2 - KBytes: 202 - Páginas: 3",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-2",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Doctor o Doctora y su inscripción en el Registro de Universidades, Centros y Títulos.",
+      "description": "I. Disposiciones generales - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Títulos académicos - Referencia: BOE-A-2027-3 - KBytes: 199 - Páginas: 3",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-3",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Acuerdo de 19 de mayo de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se declara la jubilación voluntaria del Magistrado don Luis Miguel Rodríguez Fernández.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - CONSEJO GENERAL DEL PODER JUDICIAL - Situaciones - Referencia: BOE-A-2027-4 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-4",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Acuerdo de 8 de septiembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se declara la jubilación voluntaria anticipada de la Magistrada doña Cristina Fernández Gil.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - CONSEJO GENERAL DEL PODER JUDICIAL - Situaciones - Referencia: BOE-A-2027-5 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-5",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 13 de noviembre de 2026.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN - Destinos - Referencia: BOE-A-2027-6 - KBytes: 208 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-6",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 22 de diciembre de 2026, de la Delegación del Gobierno en la Comunidad Autónoma de Cataluña, por la que se dispone el cese de don Pere Parramón Rubio como Subdelegado del Gobierno en Girona.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA - Ceses - Referencia: BOE-A-2027-7 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-7",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 21 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 10 de noviembre de 2026.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA - Destinos - Referencia: BOE-A-2027-8 - KBytes: 225 - Páginas: 3",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-8",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 5 de noviembre de 2026.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Destinos - Referencia: BOE-A-2027-9 - KBytes: 205 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-9",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 17 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 26 de octubre de 2026, en el Instituto Nacional de las Artes Escénicas y de la Música.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE CULTURA - Destinos - Referencia: BOE-A-2027-10 - KBytes: 194 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-10",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 6 de noviembre de 2026.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA - Destinos - Referencia: BOE-A-2027-11 - KBytes: 215 - Páginas: 3",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-11",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Corrección de errores en la Resolución de 15 de diciembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se nombra personal estatutario fijo de la categoría de Titulado/a Sanitario: Médico/a de Emergencias.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE SANIDAD - Nombramientos - Referencia: BOE-A-2027-12 - KBytes: 193 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-12",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 20 de octubre de 2026.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA - Destinos - Referencia: BOE-A-2027-13 - KBytes: 201 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-13",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 22 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Catedrático de Universidad a don Josep María Ramón Muñoz.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2027-14 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-14",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 22 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Profesora Titular de Universidad a doña Ana Isabel Foulquié Rubio.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2027-15 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-15",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 22 de diciembre de 2026, de la Universidad de Murcia, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2027-16 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-16",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 22 de diciembre de 2026, de la Universidad del País Vasco/Euskal Herriko Unibertsitatea, por la que se nombra Profesora Titular de Universidad a doña Haizea González Barrio.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2027-17 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-17",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, de la Universidad de Alcalá, por la que se nombra Profesor Titular de Universidad a don Óscar Mauricio Bautista Aguilera.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2027-18 - KBytes: 188 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-18",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, de la Universidad de Alcalá, por la que se nombra Profesor Titular de Universidad a don Rafael Castillo Romero.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2027-19 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-19",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, de la Universidad de Granada, por la que se nombran Catedráticas de Universidad.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2027-20 - KBytes: 190 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-20",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, de la Universidad de Granada, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+      "description": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2027-21 - KBytes: 195 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-21",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Pozuelo de Alarcón (Madrid), referente a la convocatoria para proveer puesto de trabajo por el sistema de libre designación.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario - Referencia: BOE-A-2027-22 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-22",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Rivas-Vaciamadrid (Madrid), referente a la convocatoria para proveer puestos de trabajo por el sistema de libre designación.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario - Referencia: BOE-A-2027-23 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-23",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Palencia, referente a la convocatoria para proveer puesto de trabajo por el sistema de libre designación.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario - Referencia: BOE-A-2027-24 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-24",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Barakaldo (Bizkaia), referente a la convocatoria para proveer puestos de trabajo por el sistema de libre designación.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario - Referencia: BOE-A-2027-25 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-25",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Mijas (Málaga), referente a la convocatoria para proveer puesto de trabajo por el sistema de libre designación.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario - Referencia: BOE-A-2027-26 - KBytes: 186 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-26",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 15 de diciembre de 2026, de la Universidad de La Rioja, por la que se declara concluido el procedimiento y desierta plaza de Profesor Titular de Universidad.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2027-27 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-27",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, de la Universidad de Granada, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "description": "II. Autoridades y personal. - B. Oposiciones y concursos - UNIVERSIDADES - Cuerpos docentes universitarios - Referencia: BOE-A-2027-28 - KBytes: 262 - Páginas: 9",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-28",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se dejan sin efecto los acuerdos de especialización de los antiguos Juzgados de Familia que constituyen la actual Sección de Familia, Infancia y Capacidad del Tribunal de Instancia de Bilbao.",
+      "description": "III. Otras disposiciones - CONSEJO GENERAL DEL PODER JUDICIAL - Tribunales de Instancia - Referencia: BOE-A-2027-29 - KBytes: 188 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-29",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se dejan sin efecto los acuerdos de especialización de los antiguos Juzgados de Familia que constituyen la actual Sección de Familia, Infancia y Capacidad del Tribunal de Instancia de San Sebastián.",
+      "description": "III. Otras disposiciones - CONSEJO GENERAL DEL PODER JUDICIAL - Tribunales de Instancia - Referencia: BOE-A-2027-30 - KBytes: 188 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-30",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se dejan sin efecto los acuerdos de especialización de los antiguos Juzgados de Familia que constituyen la actual Sección de Familia, Infancia y Capacidad del Tribunal de Instancia de Barakaldo.",
+      "description": "III. Otras disposiciones - CONSEJO GENERAL DEL PODER JUDICIAL - Tribunales de Instancia - Referencia: BOE-A-2027-31 - KBytes: 188 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-31",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se modifican los acuerdos de especialización de las plazas de la Sección de Familia, Infancia y Capacidad de los Tribunales de Instancia de Lleida, Girona, Badalona, Granollers, Mataró, Sabadell y Terrassa.",
+      "description": "III. Otras disposiciones - CONSEJO GENERAL DEL PODER JUDICIAL - Tribunales de Instancia - Referencia: BOE-A-2027-32 - KBytes: 189 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-32",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se toma conocimiento del Acuerdo adoptado por la Sala de Gobierno del Tribunal Superior de Justicia de Andalucía, Ceuta y Melilla el 30 de noviembre de 2026, en relación con la actualización de la distribución de Consejerías.",
+      "description": "III. Otras disposiciones - CONSEJO GENERAL DEL PODER JUDICIAL - Tribunales Superiores de Justicia - Referencia: BOE-A-2027-33 - KBytes: 187 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-33",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre el Consorcio Centro Sefarad-Israel y la Federación de Comunidades Judías de España, para la organización de la VIII Cumbre de la Plataforma «Erensya».",
+      "description": "III. Otras disposiciones - MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN - Convenios - Referencia: BOE-A-2027-34 - KBytes: 213 - Páginas: 4",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-34",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-35 - KBytes: 250 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-35",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-36 - KBytes: 247 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-36",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-37 - KBytes: 249 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-37",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-38 - KBytes: 248 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-38",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-39 - KBytes: 249 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-39",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-40 - KBytes: 249 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-40",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-41 - KBytes: 248 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-41",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-42 - KBytes: 252 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-42",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación negativa del registrador de la propiedad de Quintanar de la Orden, suspendiendo la inscripción una escritura de compraventa.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-43 - KBytes: 236 - Páginas: 8",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-43",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la negativa de la registradora de la propiedad de Picassent n.º 1 a inscribir el apartado de un artículo de los estatutos de una comunidad aprobados en junta por unanimidad y elevados a público mediante escritura.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-44 - KBytes: 254 - Páginas: 13",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-44",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la negativa de la registradora de la propiedad de Tudela n.º 1 a inscribir una escritura titulada como «aceptación de herencia».",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-45 - KBytes: 270 - Páginas: 14",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-45",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Vigo n.º 2, por la que se suspende la inscripción de la asignación a una vivienda de una plaza de garaje y bodega en un acta de cesión de remate, sin que constaran especificados en el procedimiento de ejecución.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-46 - KBytes: 266 - Páginas: 14",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-46",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-47 - KBytes: 248 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-47",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-48 - KBytes: 249 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-48",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-49 - KBytes: 248 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-49",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-50 - KBytes: 248 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-50",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-51 - KBytes: 256 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-51",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-52 - KBytes: 249 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-52",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-53 - KBytes: 249 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-53",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-54 - KBytes: 254 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-54",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-55 - KBytes: 248 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-55",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-56 - KBytes: 250 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-56",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-57 - KBytes: 249 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-57",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-58 - KBytes: 250 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-58",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-59 - KBytes: 248 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-59",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-60 - KBytes: 248 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-60",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-61 - KBytes: 249 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-61",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-62 - KBytes: 249 - Páginas: 11",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-62",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la negativa de la registradora de la propiedad de Madrid n.º 52 a inscribir determinados extremos de un convenio regulador de divorcio y que afectan a una finca registral.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-63 - KBytes: 229 - Páginas: 8",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-63",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Sagunto n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-64 - KBytes: 212 - Páginas: 5",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-64",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Pastrana-Sacedón, por la que se deniega la inscripción de la representación gráfica georreferenciada catastral de una finca urbana y se da por concluido el expediente regulado en el artículo 199 de la Ley Hipotecaria.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-65 - KBytes: 257 - Páginas: 13",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-65",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra un asiento de inscripción practicada, tras la tramitación de un expediente del artículo 201.3.b) de la Ley Hipotecaria, firmada por el registrador de la propiedad de Palencia n.º 2.",
+      "description": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2027-66 - KBytes: 249 - Páginas: 12",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-66",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, del Consorcio de la Zona Franca de Vigo, por la que se publica el Convenio con la Asociación de Industriales Metalúrgicos de Galicia, para la promoción y participación en Mindtech 2027 y 2029.",
+      "description": "III. Otras disposiciones - MINISTERIO DE HACIENDA - Convenios - Referencia: BOE-A-2027-67 - KBytes: 223 - Páginas: 5",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-67",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de noviembre de 2026, de la Entidad Pública Empresarial ENAIRE, por la que se publica el Convenio con Ingeniería y Economía del Transporte, S.M.E., M.P., SA, y Servicios y Estudios para la Navegación Aérea y la Seguridad Aeronáutica, S.M.E., M.P., SA, para la participación conjunta en el Congreso Airspace World 2027, que se celebrará del 25 al 27 de mayo de 2027 en Lisboa (Portugal).",
+      "description": "III. Otras disposiciones - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Convenios - Referencia: BOE-A-2027-68 - KBytes: 226 - Páginas: 6",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-68",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 17 de diciembre de 2026, conjunta de las Subsecretarías de Transportes y Movilidad Sostenible y de Hacienda, sobre emisión y puesta en circulación de dos series de sellos de correo denominadas «Serie bàsica. - 2027. Bandera y Escudo. Principat d'Andorra» y «Museus. - 2027. Creu espinosa de Sant Serni de Nagol. Principat d'Andorra».",
+      "description": "III. Otras disposiciones - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Sellos de correos - Referencia: BOE-A-2027-69 - KBytes: 198 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-69",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 18 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se concede el ingreso en la Real Orden del Mérito Deportivo, en sus diferentes categorías.",
+      "description": "III. Otras disposiciones - MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES - Condecoraciones - Referencia: BOE-A-2027-70 - KBytes: 217 - Páginas: 5",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-70",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 15 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se publica el Convenio con el Centro de Formación Instituto Format, para la realización de acciones conjuntas que faciliten la formación e inserción laboral de los deportistas de alto nivel y alto rendimiento en el marco del Programa de Atención al Deportista.",
+      "description": "III. Otras disposiciones - MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES - Convenios - Referencia: BOE-A-2027-71 - KBytes: 243 - Páginas: 9",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-71",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 17 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Instituto de Educación Secundaria Rusadir de Melilla.",
+      "description": "III. Otras disposiciones - MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES - Convenios - Referencia: BOE-A-2027-72 - KBytes: 551 - Páginas: 57",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-72",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 17 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Instituto de Educación Secundaria Leopoldo Queipo de Melilla.",
+      "description": "III. Otras disposiciones - MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES - Convenios - Referencia: BOE-A-2027-73 - KBytes: 707 - Páginas: 81",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-73",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio con la Fundación Ángel Llorca, en materia de formación permanente del profesorado.",
+      "description": "III. Otras disposiciones - MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES - Convenios - Referencia: BOE-A-2027-74 - KBytes: 213 - Páginas: 4",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-74",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio con la Federación de Sindicatos Independientes de Enseñanza del Estado Español, en materia de formación permanente del profesorado.",
+      "description": "III. Otras disposiciones - MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES - Convenios - Referencia: BOE-A-2027-75 - KBytes: 212 - Páginas: 5",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-75",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 18 de diciembre de 2026, de la Dirección General del Agua, por la que se publica el Convenio con la Generalitat de Cataluña, para la financiación y construcción de las ITAM de Tordera II Foix.",
+      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Comunidad Autónoma de Cataluña. Convenio - Referencia: BOE-A-2027-76 - KBytes: 270 - Páginas: 9",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-76",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 15 de diciembre de 2026, de la Confederación Hidrográfica del Miño-Sil, O.A., por la que se publica el Convenio con la Asociación de Traídas de Agua, para la realización de un estudio sobre el régimen económico del uso del agua.",
+      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Convenios - Referencia: BOE-A-2027-77 - KBytes: 270 - Páginas: 10",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-77",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 2 de diciembre de 2026, de la Dirección General de Biodiversidad, Bosques y Desertificación, por la que se actualiza el Inventario español de zonas húmedas, integrando la modificación de la delimitación cartográfica de 27 humedales y la corrección de la adscripción provincial de 3 humedales de la Comunidad Autónoma de Andalucía.",
+      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Espacios naturales - Referencia: BOE-A-2027-78 - KBytes: 16295 - Páginas: 30",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-78",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 1 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Instalación de almacenamiento con baterías Aguasvivas, de 41,39 MW de potencia instalada, y para una parte de su infraestructura de evacuación, en la provincia de Zaragoza».",
+      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Impacto ambiental - Referencia: BOE-A-2027-79 - KBytes: 577 - Páginas: 12",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-79",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 15 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Sistema de almacenamiento energético BESS \"Las Capillas\", hibridado con el parque fotovoltaico \"Las Capillas\", en la provincia de Zamora».",
+      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Impacto ambiental - Referencia: BOE-A-2027-80 - KBytes: 1875 - Páginas: 17",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-80",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 26 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Recova Solar, SLU, autorización administrativa previa de modificaciones, autorización administrativa de construcción de las modificaciones y declaración de utilidad pública de las modificaciones para la instalación fotovoltaica Recova Solar Ampliación, de 50,40 MW de potencia instalada, y su infraestructura de evacuación, en Colmenar de Oreja (Madrid).",
+      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Instalaciones eléctricas - Referencia: BOE-A-2027-81 - KBytes: 290 - Páginas: 9",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-81",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Enel Green Power España, SL, de autorización administrativa previa y autorización administrativa de construcción de la instalación de almacenamiento por baterías «Moeche Storage», de 10,5 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con el parque eólico «Moeche», de 50,4 MW de potencia instalada, en Moeche (A Coruña).",
+      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Instalaciones eléctricas - Referencia: BOE-A-2027-82 - KBytes: 215 - Páginas: 5",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-82",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 4 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Iberdrola Renovables Andalucía, SAU, de autorización administrativa previa y autorización administrativa de construcción de la instalación híbrida fotovoltaica «FV HIB Ferreira 2», de 38,74 MW de potencia instalada, así como su infraestructura de evacuación, en la provincia de Granada.",
+      "description": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Instalaciones eléctricas - Referencia: BOE-A-2027-83 - KBytes: 223 - Páginas: 6",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-83",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 22 de diciembre de 2026, de la Secretaría de Estado de Derechos Sociales, por la que se corrigen errores en la de 26 de junio de 2026, por la que se inicia el procedimiento para la selección de operaciones de acompañamiento a recursos residenciales del sistema de protección a la infancia (medida 7.L.03) y de formación de profesionales (medida 7.L.04), a cofinanciar por el Fondo Social Europeo Plus (FSE+), el marco del Programa de Inclusión Social, Garantía Infantil y Lucha contra la Pobreza.",
+      "description": "III. Otras disposiciones - MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030 - Ayudas - Referencia: BOE-A-2027-84 - KBytes: 189 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-84",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 18 de diciembre de 2026 de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se publica el Convenio entre el Centro Andaluz de Investigación en Biología Molecular y Medicina Regenerativa, la Universidad de Valladolid y la Universidad del País Vasco/Euskal Herriko Unibertsitatea, para la ejecución del proyecto y el reparto de fondos con motivo de la IX convocatoria del Premio Jóvenes Investigadores de la Fundación AstraZeneca.",
+      "description": "III. Otras disposiciones - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Comunidades autónomas. Convenio - Referencia: BOE-A-2027-85 - KBytes: 314 - Páginas: 15",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-85",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 18 de diciembre de 2026, de la Presidencia de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se publica el Convenio con la Universidad de Zaragoza, la Universidad de Oviedo, la Universitat Autònoma de Barcelona, la Universidad de Santiago de Compostela, la Universidad de Castilla-La Mancha, la Universidad de Sevilla, la Universidad Autónoma de Madrid, la Universidad Complutense de Madrid, la Universidad del País Vasco/Euskal Herriko Unibersitatea, la Universidad de Alicante, la Universitat Jaume I, para dar continuidad y establecer el funcionamiento de la Red ORFEO-CINQA como Centro Virtual de Innovación en Química Avanzada.",
+      "description": "III. Otras disposiciones - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Comunidades autónomas. Convenio - Referencia: BOE-A-2027-86 - KBytes: 292 - Páginas: 17",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-86",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 19 de octubre de 2026, de la Universidad de Vic-Universidad Central de Catalunya, por la que se publica el plan de estudios de Máster Universitario en Asistencia y Gestión en las Emergencias Extrahospitalarias.",
+      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2027-87 - KBytes: 203 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-87",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 19 de octubre de 2026, de la Universidad de Vic-Universidad Central de Catalunya, por la que se publica el plan de estudios de Máster Universitario en Biomedical Research and Industry.",
+      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2027-88 - KBytes: 200 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-88",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 19 de octubre de 2026, de la Universidad de Vic-Universidad Central de Catalunya, por la que se publica el plan de estudios de Máster Universitario en Gestión de Datos y Transformación Empresarial.",
+      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2027-89 - KBytes: 200 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-89",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Resolución de 19 de noviembre de 2026, de la Universidad de Huelva, por la que se publica el plan de estudios de Máster Universitario en Atención a las Personas con Necesidades Específicas de Apoyo Educativo desde una Mirada Inclusiva.",
+      "description": "III. Otras disposiciones - UNIVERSIDADES - Planes de estudios - Referencia: BOE-A-2027-90 - KBytes: 217 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-90",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes de Aguas Subterráneas El Hondo de Almansa sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-1 - KBytes: 198 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-1",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes Margen Derecha del Río Bembézar sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-2 - KBytes: 199 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-2",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes Agramasón, Benalúa, Palomar y Ceque sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-3 - KBytes: 197 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-3",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Colectividad de Regantes número 7 de los Canales de Urgell sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-4 - KBytes: 197 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-4",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes del Trasvase Tajo-Segura comarcas Calasparra-Cieza sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-5 - KBytes: 197 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-5",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes de Fuencaliente, sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-6 - KBytes: 197 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-6",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes Fuente del Pantano de Tazona sobre convocatoria de Junta General Ordinaria.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-7 - KBytes: 199 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-7",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes y Usuarios de la Acequia de Aynadamar sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-8 - KBytes: 197 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-8",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes del Canal Imperial de Aragón de la Villa de Buñuel sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-9 - KBytes: 197 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-9",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes de Illana y Leganiel sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-10 - KBytes: 198 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-10",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes La Norieta sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-11 - KBytes: 197 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-11",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes del Heredamiento Regante de Molina de Segura sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-12 - KBytes: 202 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-12",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Usuarios de San Bartolomé (Taboexa, As Neves) sobre convocatoria de Junta General Ordinaria.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-13 - KBytes: 204 - Páginas: 2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-13",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes El Santillán sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-14 - KBytes: 198 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-14",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
+    {
+      "title": "Anuncio de la Comunidad de Regantes de Fuencaliente, Colectividad de Almazaruca sobre convocatoria de Junta.",
+      "description": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2027-15 - KBytes: 197 - Páginas: 1",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-15",
+      "time": "2026-12-31T23:00:00+00:00",
+      "source": "BOE",
+      "source_id": "boe",
+      "type": "OFICIAL"
+    },
     {
       "title": "Ferrol despide el 2026 en el último tardeo del año",
       "description": "El centro de la ciudad se llenó de gente celebrando una Nochevieja anticipada",
@@ -57,6 +1046,15 @@
       "title": "Las cinco F-110 toman velocidad",
       "description": "Con casi 4.900 millones de euros de presupuesto, el programa de la Armada española mantiene ya cuatro buques en distintas fases de construcción y prevé arrancar el quinto el próximo año",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/31/cinco-f-110-toman-velocidad/0003_202612F31E4991.htm",
+      "time": "2026-12-31T12:00:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "Las cinco F-110 toman velocidad",
+      "description": "Con casi 4.900 millones de euros de presupuesto, el programa de la Armada española mantiene ya cuatro buques en distintas fases de construcción y prevé arrancar el quinto el próximo año",
+      "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/31/cinco-f-110-toman-velocidad/0003_202612F31E4991.htm",
       "time": "2026-12-31T12:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
@@ -2083,168 +3081,6 @@
       "description": "El jurado premió la originalidad de la juguetería de la calle Magdalena, que repartirá vales de descuento de 5 euros entre sus clientes hasta el 31 de enero.",
       "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/30/explorer-66-gana-concurso-escaparate-comercial-navidad-cites-ferrol/00031798635231951549254.htm",
       "time": "2026-12-30T13:01:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Quesos Hipólito, de 60.000 pesetas a seis millones de euros",
-      "description": "La marca ferrolana lleva cerca de 60 años comercializando productos elaborados en fábricas artesanales gallegas",
-      "url": "https://www.lavozdegalicia.es/noticia/somosagro/ganaderia/2026/12/27/quesos-hipolito-60000-pesetas-seis-millones-euros/0003_202612SM27P7991.htm",
-      "time": "2026-12-30T10:05:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Las granjas de Ferrolterra arrastran los efectos de la sequía: « Agora hai pasto, pero só nacen herbas malas »",
-      "description": "La producción de forrajes ha caído, la demanda se ha incrementado y los precios se han duplicado",
-      "url": "https://www.lavozdegalicia.es/noticia/somosagro/2026/12/30/granjas-arrastran-efectos-sequia-span-langglso-nacen-herbas-malasspan/0003_202612F30C1991.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El PSOE de Ferrol denuncia falta de accesibilidad universal en las nuevas obras municipales",
-      "description": "Desde las filas socialistas subrayan que no se trata de infraestructuras antiguas o heredadas, sino de obras nuevas",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/30/psoe-ferrol-denuncia-falta-accesibilidad-universal-nuevas-obras-municipales/0003_202612F30C2992.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "O BNG de Narón presenta unha moción para a mellora do estadio de Río Seco",
-      "description": "Reclama unha ampliación dos vestiarios e unha reforma integral das instalacións",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/naron/2026/12/30/bng-naron-presenta-unha-mocion-mellora-do-estadio-rio-seco/0003_202612F30C5993.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "A veciñanza de Maniños e Perlío, premiada pola súa decoración de Nadal",
-      "description": "O Concello de Fene acaba de dar a coñecer as persoas e comunidades gañadoras do III Concurso de Decoración de Nadal",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/fene/2026/12/30/span-langgl-vecinanza-maninos-perlio-premiada-pola-sua-decoracion-nadal-span/0003_202612F30C5992.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La gallega que manda cartas a buzones de medio mundo: «No me esperaba que un \"mail club\" tuviese tan buena acogida»",
-      "description": "Paula Vilaboy, bióloga y divulgadora, lanzó en septiembre «El Jardín Secreto», que ya suma alrededor de un centenar de suscripciones",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/as-pontes-de-garcia-rodriguez/2026/12/30/pontesa-manda-cartas-buzones-medio-mundo/0003_202612F30C5991.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Pedro Blanco reivindica la inversión de 8,5 millones del Gobierno en Ferrol",
-      "description": "El delegado del Ejecutivo hizo un balance de la legislatura este martes en el Ateneo",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/30/pedro-blanco-reivindica-inversion-85-millones-gobierno-ferrol/0003_202612F30C3993.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Vicente Irisarri ya tiene retrato oficial",
-      "description": "El cuadro del exalcalde socialista lucirá en el salón de plenos del Concello de Ferrol",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/30/irisarri-retrato-oficial/0003_202612F30C4993.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Experiencia sinfónica",
-      "description": "Peque Coro In Crescendo del Conservatorio Xan Viaño de Ferrol actuó en el Auditorio de Galicia, en Santiago",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/experiencia-sinfonica/00031798560363279319165.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Magia espectacular en Narón",
-      "description": "El mago Pedro Volta organiza la décima edición del Galicia Magic Fest",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/magia-espectacular-naron/00031798560184284982844.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "La comisión de fiestas renace en el barrio de Canido",
-      "description": "Un grupo de vecinos se organiza para preparar las celebraciones comunitarias",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/comision-fiestas-renace-barrio-canido/00031798559777591891847.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Carmen Rodríguez, autora de « A fábrica de nubes »: «Las editoriales apuestan por contratar ilustradores, no IA»",
-      "description": "La creadora de Cariño presenta su primer relato e imparte un taller de dibujo este sábado, día 2, en DZine, en San Sadurniño, con la librería Brétema",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/san-sadurnino/2026/12/30/editoriales-apuestan-contratar-ilustradores-ia/0003_202612F30C6991.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Nace Ghenova Talent Lab, una iniciativa para acercar la ingeniería al sector naval",
-      "description": "La compañía ofrecerá sesiones formativas para promocionar los atractivos laborales de la industria y sus oportunidades",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/30/nace-ghenova-talent-lab-iniciativa-acercar-ingenieria-sector-naval/0003_202612F30C2991.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Medio centenar de belenes en el concurso Alfredo Martín",
-      "description": "El jurado entregó los premios a los mejores nacimientos",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/30/medio-centenar-belenes-concurso-alfredo-martin/0003_202612F30C4991.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El PP critica que Valdoviño aún no haya aprobado el presupuesto del año 2027",
-      "description": "Advierte de las consecuencias, como «el retraso en el pago a los proveedores»",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/valdovino/2026/12/30/pp-critica-valdovino-haya-aprobado-presupuesto-ano-2027/0003_202612F30C6992.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El PSOE reclama al gobierno local Cariño que cumpla el acuerdo plenario y pida una sección de la Escola de Idiomas",
-      "description": "Insta al ejecutivo municipal a iniciar los trámites con la Xunta de Galicia y avanza que estudiará la demanda real del servicio",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/carino/2026/12/30/psoe-reclama-carino-seccion-escola-idiomas/0003_202612F30C6993.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Los socialistas suspenden la gestión del PP en Cerdido este año",
-      "description": "Acusan al gobierno local de «deixar de lado o mantemento do municipio»",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/cerdido/2026/12/30/socialistas-suspenden-gestion-pp-cerdido-ano/0003_202612F30C6994.htm",
-      "time": "2026-12-30T04:00:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Las granjas de Ferrolterra arrastran los efectos de la sequía: « Agora hai pasto, pero só nacen herbas malas »",
-      "description": "La producción de forrajes ha caído, la demanda se ha incrementado y los precios se han duplicado",
-      "url": "https://www.lavozdegalicia.es/noticia/somosagro/ganaderia/2026/12/30/granjas-arrastran-efectos-sequia-span-langglso-nacen-herbas-malasspan/0003_202612F30C1991.htm",
-      "time": "2026-12-30T04:00:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
