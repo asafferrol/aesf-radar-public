@@ -1,7 +1,34 @@
 {
   "hours": 48,
-  "count": 340,
+  "count": 335,
   "items": [
+    {
+      "title": "Palazón dice adiós a O Parrulo Ferrol",
+      "description": "A falta de que el club comunique su marcha y la llegada del argentino Tobías Arce, el guardameta se despidió tras cinco meses",
+      "url": "https://www.lavozdegalicia.es/noticia/deportes/2027/01/01/palazon-dice-adios-parrulo-ferrol/00031798821450727134948.htm",
+      "time": "2027-01-01T16:46:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El Sorteo de Navidad de la ONCE deja 420.000 euros en As Pontes",
+      "description": "El estanco gestionado por Jesús Calvo López, en la avenida de Vilalba, repartió 14 cupones premiados con 30.000 euros cada uno",
+      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2027/01/01/sorteo-navidad-once-deja-420000-euros-as-pontes/00031798808195809643228.htm",
+      "time": "2027-01-01T13:09:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
+    {
+      "title": "El Racing Club Ferrol, a teñir el 2027 de verde esperanza",
+      "description": "El entrenador del Racing, Javi Vázquez, y los capitanes, Fabio y Bernal, reciben el año nuevo con optimismo y el ascenso como meta",
+      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2027/01/01/racing-club-ferrol-tenir-2027-verde-esperanza/00031798805619119368872.htm",
+      "time": "2027-01-01T12:29:00+00:00",
+      "source": "La Voz de Galicia · Ferrol",
+      "source_id": "lavoz_ferrol",
+      "type": "NOTICIAS"
+    },
     {
       "title": "Arde por completo una casa en Ferrol, durante la noche de Fin de Año",
       "description": "Se desconoce todavía cómo se originó el incendio",
@@ -2986,78 +3013,6 @@
       "description": "El guardameta negó a Rikelme dos dobles penaltis en un partido en el que los nervios y la victoria de Manzanares arrebataron a los de Casas el billete de Copa.",
       "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/30/parrulo-ferrol-elpozo/00031798653423638244736.htm",
       "time": "2026-12-30T21:24:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "El Racing, a Lasesarre el domingo 17 de enero a las 18.15 horas",
-      "description": "Los ferrolanos ya conocen la fecha para el estreno de la segunda vuelta ante el Barakaldo",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/30/racing-lasesarre-domingo-17-enero-1815-horas/00031798655644456378144.htm",
-      "time": "2026-12-30T18:38:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Activar la licencia de Mingo, una operación a contrarreloj para el Racing",
-      "description": "La ventana de inscripciones abre el 2 de enero y la Federación, afectada por un ciberataque, deberá dar luz verde a la baja de Migue y al alta del delantero para su estreno en Coria",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/30/activar-licencia-mingo-operacion-contrarreloj-racing/00031798652846301831326.htm",
-      "time": "2026-12-30T17:51:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Baño de oro para Sergi Navarro en Pontevedra",
-      "description": "El deportista del Club Natación Ferrol logró tres títulos gallegos en espalda, con récord autonómico absoluto en los 100 metros",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/30/bano-oro-sergi-navarro-pontevedra/00031798646165559733535.htm",
-      "time": "2026-12-30T15:59:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Circula en sentido contrario por la AP-9 en Ferrol y termina chocando de frente con otro vehículo",
-      "description": "El accidente obligó a cortar la circulación en dos carriles y a desviar el tráfico",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/30/circula-sentido-contrario-ap-9-ferrol-termina-chocando-frente-vehiculo/00031798642368373649233.htm",
-      "time": "2026-12-30T15:13:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Lucas Cañizares, nuevo guardián del Racing: «Vengo a ser compañero y a sumar»",
-      "description": "A la espera de poder ser inscrito, el portero destaca que está encantado con el proyecto y con Ferrol",
-      "url": "https://www.lavozdegalicia.es/noticia/oparacing/2026/12/30/lucas-canizares-nuevo-arquero-racingvengo-companero-sumar/00031798642351595579585.htm",
-      "time": "2026-12-30T15:02:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Los socialistas ferrolanos critican la gestión urbanística de Rey Varela",
-      "description": "Califican la actuación del gobierno local de «deficiente»",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/31/socialistas-ferrolanos-critican-gestion-urbanistica-rey-varela/0003_202612F31C4992.htm",
-      "time": "2026-12-30T13:56:19+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Un brindis por el Baxi Ferrol y su resistencia en la élite del baloncesto",
-      "description": "El club despide un 2026 en el que volvió a abanderar a la ciudad en Europa y mira al nuevo año con un buen colchón para la salvación",
-      "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/30/brindis-baxi-ferrol-resistencia-elite-baloncesto/00031798633660317440933.htm",
-      "time": "2026-12-30T13:16:00+00:00",
-      "source": "La Voz de Galicia · Ferrol",
-      "source_id": "lavoz_ferrol",
-      "type": "NOTICIAS"
-    },
-    {
-      "title": "Explorer 66 gana el Concurso de Escaparate Comercial de Navidad de Cites Ferrol",
-      "description": "El jurado premió la originalidad de la juguetería de la calle Magdalena, que repartirá vales de descuento de 5 euros entre sus clientes hasta el 31 de enero.",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/30/explorer-66-gana-concurso-escaparate-comercial-navidad-cites-ferrol/00031798635231951549254.htm",
-      "time": "2026-12-30T13:01:00+00:00",
       "source": "La Voz de Galicia · Ferrol",
       "source_id": "lavoz_ferrol",
       "type": "NOTICIAS"
