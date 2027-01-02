@@ -1,5 +1,14 @@
 [
   {
+    "title": "Nuevo incendio en el edificio okupa del Sánchez Aguilera en Ferrol",
+    "description": "El fuego se originó en el interior de las ruinas sin que se produjesen heridos",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2027/01/01/nuevo-incendio-edificio-okupa-sanchez-aguilera-ferrol/00031798832212358431657.htm",
+    "time": "2027-01-01T20:11:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
     "title": "Palazón dice adiós a O Parrulo Ferrol",
     "description": "A falta de que el club comunique su marcha y la llegada del argentino Tobías Arce, el guardameta se despidió tras cinco meses",
     "url": "https://www.lavozdegalicia.es/noticia/deportes/2027/01/01/palazon-dice-adios-parrulo-ferrol/00031798821450727134948.htm",
@@ -279,15 +288,6 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "O Coto, o barrio de As Somozas que todo o mundo visita no Nadal",
-    "description": "Os veciños deste barrio xúntanse para ambientar as vivendas e as rúas",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/as-somozas/2026/12/16/span-langgl-coto-barrio-as-somozas-mundo-visita-nadalspan/0003_202612F16C3993.htm",
-    "time": "2026-12-16T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "Las pioneras de Ferrol: ellas caminaron para que todas las demás pudiesen correr",
     "description": "La ciudad fue la primera en impulsar el matrimonio civil, como muestra el último libro de Esperanza Piñeiro",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/13/pioneras-ferrol-caminaron-demas-pudiesen-correr/0003_202612F13C7993.htm",
@@ -315,10 +315,10 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "La orquesta Olympus protagonizará la fiesta de Fin de Año en Fene",
-    "description": "La celebración en la plaza del Concello incluirá sesión de DJ Oski & Hugo, servicio de guardarropa y chocolate con churros gratis hasta las seis de la mañana",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/17/orquesta-olympus-protagonizara-fiesta-fin-ano-fene/00031794907192951613307.htm",
-    "time": "2026-11-17T09:29:00+00:00",
+    "title": "A represión franquista amósase no documental «Terror en Ferrolterra»",
+    "description": "O documental de Aser Álvarez preséntase este martes ás 19.00 no Ateneo Ferrolán",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/11/23/represion-franquista-amosase-documentalterror-ferrolterra/00031795461286901787411.htm",
+    "time": "2026-11-23T19:23:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
