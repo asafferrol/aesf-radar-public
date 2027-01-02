@@ -1,5 +1,68 @@
 [
   {
+    "title": "El tren y SAIC, los exámenes del Puerto de Ferrol para el 2027",
+    "description": "La conclusión de las obras del convoy y la activación de la factoría china marcarán el año recién estrenado",
+    "url": "https://www.lavozdegalicia.es/noticia/somosmar/2027/01/02/tren-saic-examenes-puerto/0003_202701F2C3991.htm",
+    "time": "2027-01-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "El hospital de Ferrol incorpora un sistema robótico para las cirugías más complejas de columna",
+    "description": "El CHUF se convierte en uno de los primeros hospitales públicos de España en contar con esta tecnología",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2027/01/02/chuf-incorpora-sistema-robotico-cirugias-complejas-columna/0003_202701F2C4991.htm",
+    "time": "2027-01-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "La Xunta limpia tres kilómetros del río Mera para reducir el riesgo de inundaciones",
+    "description": "Las actuaciones se prolongarán durante cuatro semanas",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ortigueira/2027/01/01/orti/00031798818475706322719.htm",
+    "time": "2027-01-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Condenado por abuso de autoridad a una marinera a bordo de la Blas de Lezo: «Mejoras con ropa civil»",
+    "description": "La víctima fue desembarcada en Vigo tras los incidentes. «Todos estos hechos motivaron una situación de desasosiego e intranquilidad en la marinero, que sobrellevó con una actitud seria y de hartazgo», dice el Tribunal Militar del Tribunal Supremo",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2027/01/02/condenado-abuso-autoridad-marinera-bordo-blas-bezo/0003_202701P2C3993.htm",
+    "time": "2027-01-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Subida a Chamorro con degustación de callos solidarios para estrenar el año en Ferrol",
+    "description": "Decenas de personas participaron en la caminata que se celebra cada 1 de enero para recibir al 2027",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2027/01/02/subida-chamorro-degustacion-callos-solidarios/0003_202701F2C8992.htm",
+    "time": "2027-01-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Récord de participantes en la San Silvestre de Neda",
+    "description": "Javier Campos Pacio fue el vencedor en la prueba absoluta y Lucía Piñón se impuso en la clasificación femenina",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/neda/2027/01/01/record-participantes-san-silvestre-neda/00031798829749515134194.htm",
+    "time": "2027-01-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "San Sadurniño da la bienvenida al año 2027 al son de sus jóvenes talentos musicales",
+    "description": "Siete intérpretes locales actuarán el domingo 3 de enero en la iglesia parroquial",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/san-sadurnino/2027/01/01/sansa/00031798818543794220812.htm",
+    "time": "2027-01-02T04:00:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
     "title": "Nuevo incendio en el edificio okupa del Sánchez Aguilera en Ferrol",
     "description": "El fuego se originó en el interior de las ruinas sin que se produjesen heridos",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2027/01/01/nuevo-incendio-edificio-okupa-sanchez-aguilera-ferrol/00031798832212358431657.htm",
@@ -90,15 +153,6 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "El área sanitaria suma 29 ingresos por gripe y 6 por covid ante un ligero repunte en Navidad",
-    "description": "Según el informe de la Dirección Xeral de Saúde Pública, los casos por el virus de la influenza se contienen en Ferrol",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/31/area-sanitaria-suma-29-ingresos-gripe-6-covid-ante-ligero-repunte-navidad/0003_202612F31C2994.htm",
-    "time": "2026-12-31T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "Nuevo éxito de Manuela",
     "description": "La amazona ferrolana se impuso en una prueba hípica en Asturias",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/30/nuevo-exito-manuela/00031798646474313459397.htm",
@@ -135,19 +189,10 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "Ferrol destinará un millón de euros al aglomerado de varias carreteras",
-    "description": "Las principales actuaciones suman 3,2 kilómetros",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/31/ferrol-destinara-millon-euros-aglomerado-varias-carreteras/0003_202612F31C3993.htm",
+    "title": "El área sanitaria suma 29 ingresos por gripe y 6 por covid ante un ligero repunte en Navidad",
+    "description": "Según el informe de la Dirección Xeral de Saúde Pública, los casos por el virus de la influenza se contienen en Ferrol",
+    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/31/area-sanitaria-suma-29-ingresos-gripe-6-covid-ante-ligero-repunte-navidad/0003_202612F31C2994.htm",
     "time": "2026-12-31T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Tres grandes reinas y un puerto: el desembarco de los cruceros de Cunard en Ferrol",
-    "description": "La histórica naviera británica debutará al fin en 2027 en los muelles locales",
-    "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/31/tres-grandes-reinas-puerto-desembarco-cunard-ferrol/0003_202612F31C4991.htm",
-    "time": "2026-12-31T03:50:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
@@ -156,6 +201,15 @@
     "title": "La planeadora quemada en Mañón, sin hélice ni motores dos semanas después: «Es muy fuerte tener que pagar para que se la lleven»",
     "description": "Malestar en el Concello porque nadie se ha hecho cargo aún de retirarla de la playa de Vilela",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/manon/2026/12/31/planeadora-vilela-helice-motores-dos-semanas-despues/0003_202612F31C1991.htm",
+    "time": "2026-12-31T03:50:00+00:00",
+    "source": "La Voz de Galicia · Ferrol",
+    "source_id": "lavoz_ferrol",
+    "type": "NOTICIAS"
+  },
+  {
+    "title": "Tres grandes reinas y un puerto: el desembarco de los cruceros de Cunard en Ferrol",
+    "description": "La histórica naviera británica debutará al fin en 2027 en los muelles locales",
+    "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/31/tres-grandes-reinas-puerto-desembarco-cunard-ferrol/0003_202612F31C4991.htm",
     "time": "2026-12-31T03:50:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
@@ -207,15 +261,6 @@
     "type": "NOTICIAS"
   },
   {
-    "title": "Los socialistas ferrolanos critican la gestión urbanística de Rey Varela",
-    "description": "Califican la actuación del gobierno local de «deficiente»",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/31/socialistas-ferrolanos-critican-gestion-urbanistica-rey-varela/0003_202612F31C4992.htm",
-    "time": "2026-12-30T13:56:19+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
     "title": "Explorer 66 gana el Concurso de Escaparate Comercial de Navidad de Cites Ferrol",
     "description": "El jurado premió la originalidad de la juguetería de la calle Magdalena, que repartirá vales de descuento de 5 euros entre sus clientes hasta el 31 de enero.",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/30/explorer-66-gana-concurso-escaparate-comercial-navidad-cites-ferrol/00031798635231951549254.htm",
@@ -238,51 +283,6 @@
     "description": "La compañía ofrecerá sesiones formativas para promocionar los atractivos laborales de la industria y sus oportunidades",
     "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/30/nace-ghenova-talent-lab-iniciativa-acercar-ingenieria-sector-naval/0003_202612F30C2991.htm",
     "time": "2026-12-30T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Vicente Irisarri ya tiene retrato oficial",
-    "description": "El cuadro del exalcalde socialista lucirá en el salón de plenos del Concello de Ferrol",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/30/irisarri-retrato-oficial/0003_202612F30C4993.htm",
-    "time": "2026-12-30T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "La plaza de Rosalía de Castro, en Ferrol, estrena su nueva imagen entre versos de la poeta: «É un día de alegría»",
-    "description": "La conselleira de Vivenda y los miembros de la corporación municipal participaron en un acto que congregó a decenas de vecinos",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/30/plaza-rosalia-estrena-nueva-imagen-e-dia-alegria/0003_202612F30C3992.htm",
-    "time": "2026-12-29T16:16:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El astillero de Esteiro en los siglos XVIII y XIX",
-    "description": "Historia de una transformación industrial",
-    "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/29/astillero-esteiro-siglos-xviii-xix/0003_202612F29C4991.htm",
-    "time": "2026-12-29T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "El precio de la vivienda llega a triplicarse en Ferrolterra: «Piso que entra, piso que sale»",
-    "description": "La escasez de oferta y la alta demanda se traducen en incrementos que van del 25 al 200 %",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/29/precio-vivienda-triplica/0003_202612F29C1991.htm",
-    "time": "2026-12-29T04:00:00+00:00",
-    "source": "La Voz de Galicia · Ferrol",
-    "source_id": "lavoz_ferrol",
-    "type": "NOTICIAS"
-  },
-  {
-    "title": "Ellos trabajan mientras el resto se divierte: «A garda de Nadal lévase peor se tes fillos»",
-    "description": "Empleados de profesiones sin festivos cuentan cómo pasan estas jornadas",
-    "url": "https://www.lavozdegalicia.es/noticia/ferrol/ferrol/2026/12/27/trabajan-resto-divierte-garda-nadal-levase-peor-tes-fillos/0003_202612F27C3991.htm",
-    "time": "2026-12-27T04:00:00+00:00",
     "source": "La Voz de Galicia · Ferrol",
     "source_id": "lavoz_ferrol",
     "type": "NOTICIAS"
